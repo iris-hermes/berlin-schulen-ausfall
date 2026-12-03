@@ -211,6 +211,13 @@ main {
   cursor: pointer;
   border-left: 3px solid transparent;
   -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* iOS wendet :hover beim Antippen an – das sieht wie eine Auswahl aus,
+   obwohl nur getippt wurde. Auf Touch-Geräten daher abschalten. */
+@media (hover: none) {
+  .row.sch:hover { background: transparent; border-left-color: transparent; }
 }
 
 .row.sch:hover, .row.sch.hl { background: var(--hover-row); border-left-color: var(--accent); }

@@ -2,13 +2,11 @@ name: Daten aktualisieren und veröffentlichen
 
 on:
   schedule:
-    # Die Quelle nennt "jährlich Ende Oktober" als Aktualisierungstermin,
-    # hält den aber nicht zuverlässig ein (2026/27 war Anfang Dezember 2026
-    # noch nicht online). Deshalb drei Läufe im Umfeld der Veröffentlichung.
-    # Committet wird nur, wenn sich die Daten tatsächlich geändert haben.
-    - cron: '20 5 15 11 *'   # 15. November,  05:20 UTC
-    - cron: '20 5 15 12 *'   # 15. Dezember
-    - cron: '20 5 15 1 *'    # 15. Januar
+    # Die Statistik für das Schuljahr X/X+1 (Stichtag 01.11.X) erscheint
+    # "jährlich Ende Oktober" des Folgejahres X+1, also nach Ende des
+    # Schuljahres. Der 15. November liegt damit zuverlässig hinter der
+    # Veröffentlichung des jeweils abgeschlossenen Schuljahres.
+    - cron: '20 5 15 11 *'   # 15. November, 05:20 UTC
   workflow_dispatch:
   push:
     branches: [main]

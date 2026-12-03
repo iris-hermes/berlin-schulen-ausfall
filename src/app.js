@@ -383,31 +383,8 @@
     scheduleApply();
   });
 
-  var lpTimer = null, lpFired = false;
-
-  listEl.addEventListener('pointerdown', function (e) {
-    if (e.pointerType === 'mouse') return;
-    var row = e.target.closest('.row.sch');
-    if (!row) return;
-    lpFired = false;
-    lpTimer = setTimeout(function () {
-      lpTimer = null;
-      lpFired = true;
-      toggleHidden(row.dataset.id);
-      if (navigator.vibrate) navigator.vibrate(12);
-    }, 550);
-  });
-
-  ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (ev) {
-    listEl.addEventListener(ev, function () {
-      if (lpTimer) { clearTimeout(lpTimer); lpTimer = null; }
-    });
-  });
-
-  listEl.addEventListener('click', function (e) {
-    var row = e.target.closest('.row');
-    if (!row) return;
-
+  // Eine Legendenzeile reagiert je nach Typ unterschiedlich.
+  function activateRow(row, shiftKey) {
     if (row.classList.contains('ref')) {
       var k = row.dataset.key;
       S.show[k] = !S.show[k];
@@ -415,16 +392,54 @@
       syncLegend();
       return;
     }
+    if (shiftKey) { toggleHidden(row.dataset.id); return; }
+    setIsolated(S.isolated === row.dataset.id ? null : row.dataset.id);
+  }
 
+  // Auf Touch-Geräten ist 'click' nicht verlässlich: Safari bricht die Geste
+  // bei der kleinsten Fingerbewegung als Scroll ab (pointercancel, kein click).
+  // Deshalb wird der Tap selbst ausgewertet – und zwar VOR dem click, der
+  // dann unterdrückt wird, damit nicht doppelt umgeschaltet wird.
+  var touchStart = null, suppressClick = false;
+
+  listEl.addEventListener('pointerdown', function (e) {
+    touchStart = {
+      row: e.target.closest('.row'),
+      onCheckbox: e.target.type === 'checkbox',
+      x: e.clientX, y: e.clientY, t: Date.now(), type: e.pointerType
+    };
+  });
+
+  listEl.addEventListener('pointerup', function (e) {
+    var start = touchStart;
+    touchStart = null;
+    if (!start || !start.row || start.type === 'mouse') return;
+    if (start.onCheckbox) return;                     // Häkchen regelt der Browser selbst
+    if (e.target.closest('.row') !== start.row) return;
+    if (Math.abs(e.clientX - start.x) > 10) return;    // gewischt, nicht getippt
+    if (Math.abs(e.clientY - start.y) > 10) return;    // gescrollt
+    if (Date.now() - start.t > 800) return;           // zu langsam für einen Tap
+
+    suppressClick = true;
+    setTimeout(function () { suppressClick = false; }, 500);
+    activateRow(start.row, false);
+  });
+
+  listEl.addEventListener('pointercancel', function () { touchStart = null; });
+
+  listEl.addEventListener('click', function (e) {
+    var row = e.target.closest('.row');
+    if (!row) return;
+
+    // Häkchen: Sichtbarkeit umschalten (Desktop und Touch)
     if (e.target.type === 'checkbox') {
       toggleHidden(row.dataset.id);
       return;
     }
-    if (lpFired) { lpFired = false; return; }
+    // Auf Touch bereits per pointerup erledigt
+    if (suppressClick) { e.preventDefault(); return; }
 
-    if (e.shiftKey) { toggleHidden(row.dataset.id); return; }
-
-    setIsolated(S.isolated === row.dataset.id ? null : row.dataset.id);
+    activateRow(row, e.shiftKey);
   });
 
   function toggleHidden(id) {

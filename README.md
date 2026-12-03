@@ -73,7 +73,7 @@ sieht in Mailprogrammen wie ein Fehler aus.
 | Zeiger über eine Linie → Werte-Overlay | Linie antippen oder Finger waagerecht ziehen |
 | Hover in der Legende → Linie wird hervorgehoben | – |
 | Klick in der Legende → nur diese Schule | Tipp auf die Legendenzeile |
-| Shift+Klick → nur diese Schule ausblenden | lange drücken auf die Zeile |
+| Shift+Klick → nur diese Schule ausblenden | Häkchen in der Zeile |
 | Häkchen → Sichtbarkeit umschalten | Häkchen |
 | „Alle" → alles zurücksetzen | „Alle" |
 
@@ -139,14 +139,16 @@ diesem Konto zugeschrieben.
 
 Danach läuft `.github/workflows/update.yml`:
 
-- **15. November, 15. Dezember und 15. Januar**: neu scrapen, Seite bauen,
-  CSV zurück ins Repo committen, deployen. Committet wird nur, wenn sich die
-  Daten wirklich geändert haben.
+- **jährlich am 15. November**: neu scrapen, Seite bauen, CSV zurück ins Repo
+  committen, deployen. Committet wird nur, wenn sich die Daten geändert haben.
 - **bei Push auf `main`**: nur bauen und deployen (kein Scrape)
 
-Drei Termine statt einem, weil die Quelle den angekündigten Termin
-(„Aktualisierung jährlich Ende Oktober") nicht zuverlässig einhält: das
-Schuljahr 2026/27 war Anfang Dezember 2026 noch nicht online.
+Zur Einordnung des Termins: die Statistik für das Schuljahr **X/X+1**
+(Stichtag 01.11.X) erscheint laut Quelle „jährlich Ende Oktober" des
+**Folgejahres X+1** – also nach Ende des Schuljahres. Das Schuljahr 2025/26
+war Anfang Dezember 2026 verfügbar, 2026/27 folgt Ende Oktober 2027. Der
+15. November liegt damit jeweils hinter der Veröffentlichung des gerade
+abgeschlossenen Schuljahres.
 
 Manuell auslösbar über *Actions → Daten aktualisieren und veröffentlichen → Run workflow*.
 
