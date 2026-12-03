@@ -1,4 +1,6 @@
 :root {
+  color-scheme: light dark;
+
   --bg: #fbfbfa;
   --panel: #fff;
   --ink: #1f2328;
@@ -8,9 +10,29 @@
   --school: #9aa4ae;
   --accent: #2563eb;
   --median: #b91c1c;
-  --schulart: #ea580c;
+  --schulart: #7c3aed;
   --berlin: #0e7490;
+  --hover-row: #f2f5f8;
+  --iso-row: #eaf1fe;
   --radius: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101215;
+    --panel: #171a1e;
+    --ink: #e6e9ec;
+    --ink-2: #a7b0b9;
+    --ink-3: #78828c;
+    --line: #272c33;
+    --school: #79838e;
+    --accent: #60a5fa;
+    --median: #f87171;
+    --schulart: #a78bfa;
+    --berlin: #22d3ee;
+    --hover-row: #1e2228;
+    --iso-row: #1b2431;
+  }
 }
 
 * { box-sizing: border-box; }
@@ -89,7 +111,7 @@ main {
   justify-content: space-between;
   gap: 14px;
   padding: 6px 6px 4px;
-  border-top: 1px solid #f2f3f4;
+  border-top: 1px solid var(--line);
   margin-top: 4px;
 }
 
@@ -114,7 +136,7 @@ main {
   border: 1px solid var(--line);
   border-bottom-width: 2px;
   border-radius: 4px;
-  background: #fff;
+  background: var(--panel);
 }
 
 .acts { display: flex; gap: 6px; flex: 0 0 auto; flex-wrap: wrap; justify-content: flex-end; }
@@ -126,12 +148,12 @@ main {
   padding: 5px 9px;
   border: 1px solid var(--line);
   border-radius: 7px;
-  background: #fff;
+  background: var(--panel);
   color: var(--ink-2);
   cursor: pointer;
   white-space: nowrap;
 }
-.acts button:hover { border-color: #c3c8cd; color: var(--ink); }
+.acts button:hover { border-color: var(--accent); color: var(--ink); }
 
 /* ---------- Legende ---------- */
 
@@ -160,14 +182,14 @@ main {
   padding: 6px 8px;
   border: 1px solid var(--line);
   border-radius: 7px;
-  background: #fff;
+  background: var(--panel);
   color: var(--ink);
   min-width: 0;
 }
 
 .tools input { flex: 1 1 auto; }
 .tools button { cursor: pointer; white-space: nowrap; }
-.tools button:hover { border-color: #c3c8cd; }
+.tools button:hover { border-color: var(--accent); }
 
 #legend .lg-body { overflow-y: auto; overscroll-behavior: contain; padding: 4px 0 10px; }
 
@@ -191,8 +213,8 @@ main {
   -webkit-tap-highlight-color: transparent;
 }
 
-.row.sch:hover, .row.sch.hl { background: #f2f5f8; border-left-color: var(--accent); }
-.row.sch.iso { background: #eaf1fe; border-left-color: var(--accent); }
+.row.sch:hover, .row.sch.hl { background: var(--hover-row); border-left-color: var(--accent); }
+.row.sch.iso { background: var(--iso-row); border-left-color: var(--accent); }
 .row.off { opacity: .42; }
 .row.sch.off .nm { text-decoration: line-through; }
 .row.ref.off { opacity: .38; }

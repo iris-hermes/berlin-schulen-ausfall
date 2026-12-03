@@ -63,6 +63,11 @@ geöffnet wird, unnötig.
 
 ## Bedienung
 
+Die Seite folgt automatisch dem Hell-/Dunkelmodus von System bzw. Browser
+(`prefers-color-scheme`) und schaltet live um, ohne Neuladen. Der Bild-Export
+ist dagegen immer hell – ein PNG mit dunklem Hintergrund druckt schlecht und
+sieht in Mailprogrammen wie ein Fehler aus.
+
 | Desktop | Mobil |
 |---|---|
 | Zeiger über eine Linie → Werte-Overlay | Linie antippen oder Finger waagerecht ziehen |
@@ -107,7 +112,7 @@ Bindestrichen. Der Login ist das, was in der URL steht, hier im Beispiel
 # 3. Lokal initialisieren – SHA-256, sonst scheitert der Push (siehe Fallstricke)
 git init --object-format=sha256
 git config --local user.name  "ih-bot"
-git config --local user.email "ih-bot@users.noreply.github.com"
+git config --local user.email "ih-bot@iris-hermes.invalid"
 git add .
 git commit -m "Unterrichtsausfall an Berliner Gemeinschaftsschulen"
 git branch -M main
@@ -122,10 +127,15 @@ git push -u origin main
 GitHub-Konto beteiligt. Auf der Platte liegt nur der `.pub`-Stub, signiert
 wird der Key in 1Password.
 
-Die `ih-bot@users.noreply.github.com`-Adresse ist bewusst keine echte
-GitHub-Identität: der Commit-Autor verlinkt auf kein Profil. Das ist auch für
-weitere öffentliche Projekte der Organisation so gedacht – der Bot bleibt als
-`ih-bot` erkennbar, aber ohne Personenbezug.
+Die Adresse `ih-bot@iris-hermes.invalid` verlinkt bewusst auf **kein** Profil.
+`.invalid` ist per RFC 2606 reserviert und löst nie auf, kann also keinem
+GitHub-Konto zugeordnet werden. Das ist auch für weitere öffentliche Projekte
+der Organisation so gedacht – der Bot bleibt als `ih-bot` erkennbar, aber ohne
+Personenbezug.
+
+Nicht `ih-bot@users.noreply.github.com` verwenden: das ist die noreply-Adresse
+des gleichnamigen, fremden GitHub-Kontos `ih-bot`, und Commits damit werden
+diesem Konto zugeschrieben.
 
 Danach läuft `.github/workflows/update.yml`:
 

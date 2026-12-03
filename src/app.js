@@ -8,13 +8,29 @@
   var NC = SCHULEN.length;
   var I_SCHOOLS = SCHULEN.map(function (_, i) { return i; });
 
-  var C = {
-    school: '#9aa4ae',
-    schoolHi: '#2563eb',
-    median: '#b91c1c',
-    schulart: '#ea580c',
-    berlin: '#0e7490'
+  // Farbschema – folgt der System-/Browser-Einstellung (prefers-color-scheme)
+  var THEME = {
+    light: {
+      paper: '#ffffff', ink: '#1f2328', grid: '#eef0f2', zero: '#d8dcdf',
+      tick: '#8b949e', ann: '#a2a9b0', spike: 'rgba(37,99,235,.55)',
+      school: '#9aa4ae', schoolHi: '#2563eb',
+      median: '#b91c1c', schulart: '#7c3aed', berlin: '#0e7490',
+      tipBg: 'rgba(23,25,29,.96)', tipBorder: 'rgba(255,255,255,.14)',
+      tipFg: '#f6f8fa'
+    },
+    dark: {
+      paper: '#171a1e', ink: '#e6e9ec', grid: 'rgba(255,255,255,.08)',
+      zero: 'rgba(255,255,255,.18)', tick: '#8b96a1', ann: '#7d8792',
+      spike: 'rgba(96,165,250,.6)',
+      school: '#79838e', schoolHi: '#60a5fa',
+      median: '#f87171', schulart: '#a78bfa', berlin: '#22d3ee',
+      tipBg: 'rgba(46,51,57,.98)', tipBorder: 'rgba(255,255,255,.16)',
+      tipFg: '#eef1f4'
+    }
   };
+
+  var mqDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  function pal() { return (mqDark && mqDark.matches) ? THEME.dark : THEME.light; }
 
   var FONT = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif';
 
@@ -93,7 +109,7 @@
     return {
       type: 'scatter', mode: 'lines', name: s.name,
       x: YEARS, y: s.v, connectgaps: false,
-      line: { color: C.school, width: 1, shape: 'linear' },
+      line: { color: pal().school, width: 1, shape: 'linear' },
       opacity: 0.45,
       hovertemplate: HOVER_SCHOOL,
       customdata: schoolCustom(s),
@@ -105,7 +121,7 @@
   traces.push({
     type: 'scatter', mode: 'lines', name: 'Median Gemeinschaftsschulen',
     x: YEARS, y: D.agg.median, connectgaps: false,
-    line: { color: C.median, width: 2.8 },
+    line: { color: pal().median, width: 2.8 },
     hovertemplate: HOVER_REF,
     customdata: refCustom('Median der Gemeinschaftsschulen', D.agg.median,
       'berechnet aus den Einzelschulen · robuster gegen Ausreißer')
@@ -113,7 +129,7 @@
   traces.push({
     type: 'scatter', mode: 'lines', name: 'Referenz Schulart (amtlich)',
     x: YEARS, y: D.refs.schulart, connectgaps: false,
-    line: { color: C.schulart, width: 2 },
+    line: { color: pal().schulart, width: 2 },
     hovertemplate: HOVER_REF,
     customdata: refCustom('Referenz Schulart (amtlich)', D.refs.schulart,
       'Mittelwert der Schulaufsicht für Gemeinschaftsschulen')
@@ -121,7 +137,7 @@
   traces.push({
     type: 'scatter', mode: 'lines', name: 'Referenz Berlin (amtlich)',
     x: YEARS, y: D.refs.berlin, connectgaps: false,
-    line: { color: C.berlin, width: 2 },
+    line: { color: pal().berlin, width: 2 },
     hovertemplate: HOVER_REF,
     customdata: refCustom('Referenz Berlin (amtlich)', D.refs.berlin,
       'Mittelwert aller allgemeinbildenden Schulen Berlins')
@@ -132,46 +148,48 @@
 
   // ---------- Layout ----------
 
+  var P = pal();
+
   var layout = {
     margin: { l: 52, r: 16, t: 8, b: 64 },
-    paper_bgcolor: 'rgba(0,0,0,0)',
-    plot_bgcolor: 'rgba(0,0,0,0)',
+    paper_bgcolor: P.paper,
+    plot_bgcolor: P.paper,
     showlegend: false,
-    font: { family: FONT, size: 12, color: '#1f2328' },
+    font: { family: FONT, size: 12, color: P.ink },
     hovermode: 'closest',
     hoverdistance: 28,
     dragmode: false,
     hoverlabel: {
-      bgcolor: 'rgba(23,25,29,.96)',
-      bordercolor: 'rgba(255,255,255,.14)',
-      font: { family: FONT, size: 12.5, color: '#f6f8fa' },
+      bgcolor: P.tipBg,
+      bordercolor: P.tipBorder,
+      font: { family: FONT, size: 12.5, color: P.tipFg },
       align: 'left'
     },
     annotations: [{
       xref: 'paper', yref: 'paper', x: 1, y: -0.105,
       xanchor: 'right', yanchor: 'top', showarrow: false,
       text: quelleText(),
-      font: { size: 10, color: '#a2a9b0' }
+      font: { size: 10, color: P.ann }
     }, {
       xref: 'paper', yref: 'paper', x: 0, y: -0.105,
       xanchor: 'left', yanchor: 'top', showarrow: false,
       text: '',
-      font: { size: 10, color: '#a2a9b0' }
+      font: { size: 10, color: P.ann }
     }],
     xaxis: {
       showgrid: false, zeroline: false,
-      tickfont: { size: 11, color: '#8b949e' },
+      tickfont: { size: 11, color: P.tick },
       showspikes: true, spikemode: 'across', spikesnap: 'data',
-      spikethickness: 1, spikedash: 'dot', spikecolor: 'rgba(37,99,235,.55)',
+      spikethickness: 1, spikedash: 'dot', spikecolor: P.spike,
       fixedrange: true, automargin: true
     },
     yaxis: {
-      showgrid: true, gridcolor: '#eef0f2', gridwidth: 1,
-      zeroline: true, zerolinecolor: '#d8dcdf',
+      showgrid: true, gridcolor: P.grid, gridwidth: 1,
+      zeroline: true, zerolinecolor: P.zero,
       rangemode: 'tozero',
       ticksuffix: ' %',
       dtick: 2,
-      tickfont: { size: 11, color: '#8b949e' },
+      tickfont: { size: 11, color: P.tick },
       fixedrange: true, automargin: true
     }
   };
@@ -214,14 +232,15 @@
 
   var restyleTimer = null;
 
-  function applyStyles() {
+  function applyStyles(P) {
+    P = P || pal();
     var focus = S.isolated || S.legendHover || S.hoverSchool;
     var vis = [], color = [], width = [], op = [];
     SCHULEN.forEach(function (s) {
       var on = !S.hidden.has(s.id) && (!S.isolated || S.isolated === s.id);
       var hi = focus === s.id;
       vis.push(on ? true : false);
-      color.push(hi ? C.schoolHi : C.school);
+      color.push(hi ? P.schoolHi : P.school);
       width.push(hi ? 2.6 : 1);
       op.push(hi ? 1 : (focus ? 0.10 : 0.45));
     });
@@ -238,6 +257,34 @@
     Object.keys(I_REFS).forEach(function (k) {
       Plotly.restyle(gd, { visible: S.show[k] }, [I_REFS[k]]);
     });
+  }
+
+  // Layout-Anteile, die vom Farbschema abhaengen
+  function themeRelayout(P) {
+    return {
+      paper_bgcolor: P.paper,
+      plot_bgcolor: P.paper,
+      'font.color': P.ink,
+      'hoverlabel.bgcolor': P.tipBg,
+      'hoverlabel.bordercolor': P.tipBorder,
+      'hoverlabel.font.color': P.tipFg,
+      'xaxis.tickfont.color': P.tick,
+      'xaxis.spikecolor': P.spike,
+      'yaxis.gridcolor': P.grid,
+      'yaxis.zerolinecolor': P.zero,
+      'yaxis.tickfont.color': P.tick,
+      'annotations[0].font.color': P.ann,
+      'annotations[1].font.color': P.ann
+    };
+  }
+
+  // Umschalten, wenn das System zwischen Hell und Dunkel wechselt
+  function applyTheme(P) {
+    P = P || pal();
+    Plotly.relayout(gd, themeRelayout(P));
+    Plotly.restyle(gd, { 'line.color': [P.median, P.schulart, P.berlin] },
+      [I_MEDIAN, I_SCHULART, I_BERLIN]);
+    applyStyles(P);
   }
 
   function scheduleApply() {
@@ -461,10 +508,15 @@
   var EXPORT_SUB = YEARS[0] + ' – ' + YEARS[N - 1] + ' · ' + NC + ' Schulen';
 
   function mitTitel(fn) {
-    Plotly.relayout(gd, {
+    var L = THEME.light;
+    var upd = themeRelayout(L);
+    Plotly.restyle(gd, { 'line.color': [L.median, L.schulart, L.berlin] },
+      [I_MEDIAN, I_SCHULART, I_BERLIN]);
+    applyStyles(L);
+    Plotly.relayout(gd, Object.assign(upd, {
       'title.text': EXPORT_TITLE,
       'title.x': 0, 'title.xanchor': 'left', 'title.y': 0.99, 'title.yanchor': 'top',
-      'title.font': { size: 15, color: '#1f2328' },
+      'title.font': { size: 15, color: L.ink },
       'margin.t': 36,
       'annotations[1].text': EXPORT_SUB,
       'showlegend': true,
@@ -473,11 +525,12 @@
       'legend.orientation': 'h',
       'legend.font': { size: 11, color: '#57606a' },
       'legend.bgcolor': 'rgba(255,255,255,0)'
-    }).then(fn).then(function () {
+    })).then(fn).then(function () {
       Plotly.relayout(gd, {
         'title.text': '', 'margin.t': 8,
         'annotations[1].text': '', 'showlegend': false
       });
+      applyTheme();
     });
   }
 
@@ -601,4 +654,10 @@
 
   window.addEventListener('resize', resizePlot);
   window.addEventListener('orientationchange', function () { setTimeout(resizePlot, 150); });
+
+  if (mqDark) {
+    var onScheme = function () { if (gd && gd.data) applyTheme(); };
+    if (mqDark.addEventListener) mqDark.addEventListener('change', onScheme);
+    else if (mqDark.addListener) mqDark.addListener(onScheme);
+  }
 })();

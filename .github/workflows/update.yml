@@ -44,7 +44,7 @@ jobs:
         if: github.event_name != 'push'
         run: |
           git config user.name  "ih-bot"
-          git config user.email "ih-bot@users.noreply.github.com"
+          git config user.email "ih-bot@iris-hermes.invalid"
           git add data/ dist/
           if git diff --cached --quiet; then
             echo "keine Änderungen"
