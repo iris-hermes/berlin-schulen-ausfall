@@ -100,20 +100,27 @@ Bindestrichen. Der Login ist das, was in der URL steht, hier im Beispiel
 #    Anzeigename:  Iris & Hermes
 #    Login:        iris-hermes      <- erscheint in der URL
 
-# 2. Lokal committen – ohne deinen Klarnamen in den Commits
-git init
+# 2. Repo "berlin-schulen-ausfall" in der Organisation anlegen:
+#    komplett leer (kein README, kein .gitignore) und öffentlich
+#    (Pages im Free-Plan gibt es nur für public Repos)
+
+# 3. Lokal initialisieren – SHA-256, sonst scheitert der Push (siehe Fallstricke)
+git init --object-format=sha256
 git config --local user.name  "ih-bot"
 git config --local user.email "ih-bot@users.noreply.github.com"
 git add .
-git commit -m "Unterrichtsausfall Berliner Gemeinschaftsschulen"
-
-# 3. Repo "berlin-schulen-ausfall" in der Organisation anlegen, dann pushen
-git remote add origin git@github.com:iris-hermes/berlin-schulen-ausfall.git
+git commit -m "Unterrichtsausfall an Berliner Gemeinschaftsschulen"
 git branch -M main
+git remote add origin github-ausfall:iris-hermes/berlin-schulen-ausfall.git
 git push -u origin main
 
 # 4. Im Repo: Settings -> Pages -> Source: "GitHub Actions"
 ```
+
+`github-ausfall:` ist ein `Host`-Alias aus `~/.ssh/config`, der auf einen
+**Deploy Key mit Schreibrecht** an genau diesem Repo zeigt – kein
+GitHub-Konto beteiligt. Auf der Platte liegt nur der `.pub`-Stub, signiert
+wird der Key in 1Password.
 
 Die `ih-bot@users.noreply.github.com`-Adresse ist bewusst keine echte
 GitHub-Identität: der Commit-Autor verlinkt auf kein Profil. Das ist auch für
@@ -156,6 +163,20 @@ pushen; der Deploy-Schritt läuft trotzdem.
   jeweiligen Schule.
 
 ## Bekannte Fallstricke
+
+- **Objektformat SHA-256 vs. SHA-1.** Neue GitHub-Repos werden mit SHA-256
+  angelegt, `git init` erzeugt lokal aber SHA-1. Der Push scheitert dann mit
+  `fatal: the receiving end does not support this repository's hash algorithm`.
+  Abhilfe: `git init --object-format=sha256` – oder einmalig
+  `git config --global init.defaultObjectFormat sha256`. Das Format der
+  Gegenseite zeigt
+  `GIT_TRACE_PACKET=1 git ls-remote <remote> 2>&1 | grep -o 'object-format=[a-z0-9]*'`.
+- **Deploy Keys sind in neuen Organisationen standardmäßig gesperrt** (seit
+  Oktober 2024 über Org-Policy gesteuert): *Org → Settings → Member privileges
+  → Deploy keys → Enabled*. Der Schalter gilt org-weit und muss **anbleiben** –
+  Zurücksetzen deaktiviert alle vorhandenen Deploy Keys. Ein Deploy Key kann
+  nur einem Repo zugeordnet werden; GitHub lehnt eine Wiederverwendung mit
+  „already in use in another repository" ab.
 
 - Die Schule wird serverseitig über ein **Session-Cookie** gesetzt. Vor jeder
   Schule muss deshalb einmal `Schulportrait.aspx?IDSchulzweig=<id>` abgerufen
