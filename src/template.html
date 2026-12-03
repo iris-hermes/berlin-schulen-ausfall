@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITEL}} – Schulverzeichnis-Daten</title>
+<meta name="description" content="Verlauf des Unterrichtsausfalls an Berliner Gemeinschaftsschulen im Vergleich zum amtlichen Mittelwert und zum Median der Schulen.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{TITEL}}">
+<meta property="og:description" content="{{UNTERTITEL}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex">
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <h1>{{TITEL}}</h1>
+  <p class="sub">{{UNTERTITEL}}</p>
+</header>
+
+<main>
+  <section class="card" id="chart-card">
+    <div id="chart-wrap"><div id="chart"></div></div>
+    <div class="chart-foot">
+      <p class="hint" id="hint">
+        <span class="d-only">Zeiger über eine Linie → Werte. In der Legende:
+        <b>Hover</b> hebt die Linie hervor, <b>Klick</b> zeigt nur diese Schule,
+        <kbd>Shift</kbd>+Klick blendet sie aus.</span>
+        <span class="m-only">Linie antippen oder Finger waagerecht ziehen → Werte.
+        Legende: <b>Tipp</b> = nur diese Schule, <b>lange drücken</b> = ausblenden,
+        Häkchen = Sichtbarkeit.</span>
+      </p>
+      <div class="acts">
+        <button type="button" data-dl="png">Bild (PNG)</button>
+        <button type="button" data-dl="svg">Bild (SVG)</button>
+        <button type="button" data-dl="csv">Daten (CSV)</button>
+      </div>
+    </div>
+  </section>
+
+  <aside class="card" id="legend">
+    <div class="lg-head">
+      <h2>Legende</h2>
+      <div class="tools">
+        <input id="search" type="search" placeholder="Schule suchen …" aria-label="Schule suchen">
+        <select id="sort" aria-label="Sortierung">
+          <option value="name">A–Z</option>
+          <option value="wert">Wert ↓</option>
+        </select>
+        <button type="button" id="reset" title="Alle wieder einblenden">Alle</button>
+      </div>
+    </div>
+    <div class="lg-body" id="legend-list"></div>
+  </aside>
+</main>
+
+<footer class="foot">
+  <p><b>Quelle:</b> Senatsverwaltung für Bildung, Jugend und Familie, Berliner Schulverzeichnis,
+     Schulporträt → „Management und Professionalität › Vertretungsunterricht“. Datenstand {{STAND}},
+     Seite erzeugt am {{ERZEUGT}}.</p>
+  <p><b>Lesart:</b> „Ausfall von Unterricht“ = Anteil der ersatzlos ausgefallenen Unterrichtsstunden
+     am Unterrichtsbedarf. Die amtlichen Referenzwerte (Schulart, Berlin) sind Mittelwerte der
+     Schulaufsicht; der <b>Median</b> ist aus den Einzelschulen dieser Seite berechnet und daher
+     robuster gegen Ausreißer. <b>n</b> = Zahl der Schulen mit Wert im jeweiligen Jahr – sie steigt
+     über die Jahre, weil nach und nach mehr Schulen in die Statistik aufgenommen wurden.</p>
+  <p><b>Hinweis:</b> Private Gemeinschaftsschulen und einzelne Schulzweige führen keine
+     Vertretungsstatistik im Schulporträt und fehlen daher. Diese Seite setzt keine Cookies,
+     lädt nichts nach außen und erhebt keine Nutzungsdaten.
+     <a href="vertretungen.csv">Rohdaten als CSV</a></p>
+</footer>
+
+<script>
+window.__DATA__ = {{DATA}};
+</script>
+<script>
+{{PLOTLY}}
+</script>
+<script>
+{{APP}}
+</script>
+
+</body>
+</html>

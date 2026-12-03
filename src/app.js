@@ -1,0 +1,604 @@
+(function () {
+  'use strict';
+
+  var D = window.__DATA__;
+  var YEARS = D.years;
+  var N = YEARS.length;
+  var SCHULEN = D.schools;
+  var NC = SCHULEN.length;
+  var I_SCHOOLS = SCHULEN.map(function (_, i) { return i; });
+
+  var C = {
+    school: '#9aa4ae',
+    schoolHi: '#2563eb',
+    median: '#b91c1c',
+    schulart: '#ea580c',
+    berlin: '#0e7490'
+  };
+
+  var FONT = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif';
+
+  var gd = document.getElementById('chart');
+  var wrap = document.getElementById('chart-wrap');
+  var listEl = document.getElementById('legend-list');
+  var legendEl = document.getElementById('legend');
+  var searchEl = document.getElementById('search');
+  var sortEl = document.getElementById('sort');
+  var resetBtn = document.getElementById('reset');
+
+  var S = {
+    hidden: new Set(),
+    isolated: null,
+    legendHover: null,
+    hoverSchool: null,
+    show: { median: true, schulart: true, berlin: true }
+  };
+
+  // ---------- Formatierung ----------
+
+  function fmt(v) { return v == null ? '–' : v.toFixed(1).replace('.', ',') + ' %'; }
+  function fmtPp(v) {
+    if (v == null) return '';
+    var s = v > 0 ? '+' : (v < 0 ? '−' : '±');
+    return s + Math.abs(v).toFixed(1).replace('.', ',') + ' Pp';
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+  function kurz(j) { return String(j).slice(2); }
+  function latest(v) {
+    for (var i = v.length - 1; i >= 0; i--) if (v[i] != null) return v[i];
+    return null;
+  }
+
+  // ---------- Daten -> Traces ----------
+
+  function schoolCustom(s) {
+    return YEARS.map(function (jahr, i) {
+      var v = s.v[i], prev = i > 0 ? s.v[i - 1] : null;
+      return [
+        esc(s.name) + (s.bsn ? ' <span style="opacity:.6">' + esc(s.bsn) + '</span>' : ''),
+        fmt(v),
+        v != null && prev != null ? fmtPp(v - prev) : '',
+        fmt(D.refs.schulart[i]),
+        fmt(s.rr ? s.rr[i] : null),
+        fmt(D.refs.berlin[i]),
+        fmt(D.agg.median[i]),
+        fmt(D.agg.mean[i]),
+        String(D.agg.n[i])
+      ];
+    });
+  }
+
+  var HOVER_SCHOOL =
+    '<b>%{customdata[0]}</b><br>' +
+    'Schuljahr %{x}<br>' +
+    '<b style="font-size:14px">Ausfall: %{customdata[1]}</b> ' +
+    '<span style="opacity:.7">%{customdata[2]}</span><br>' +
+    '<span style="font-size:11px;color:#a8b3bd">' +
+    'Schulart %{customdata[3]} · Bezirk %{customdata[4]} · Berlin %{customdata[5]}<br>' +
+    'Median GemS %{customdata[6]} · Mittel %{customdata[7]} (n=%{customdata[8]})' +
+    '</span><extra></extra>';
+
+  var HOVER_REF =
+    '<b>%{customdata[0]}</b><br>Schuljahr %{x}<br>' +
+    '<b style="font-size:14px">%{customdata[1]}</b>' +
+    '<span style="font-size:11px;color:#a8b3bd"><br>%{customdata[2]}</span><extra></extra>';
+
+  function refCustom(label, arr, note) {
+    return YEARS.map(function (jahr, i) { return [label, fmt(arr[i]), note]; });
+  }
+
+  var traces = SCHULEN.map(function (s) {
+    return {
+      type: 'scatter', mode: 'lines', name: s.name,
+      x: YEARS, y: s.v, connectgaps: false,
+      line: { color: C.school, width: 1, shape: 'linear' },
+      opacity: 0.45,
+      hovertemplate: HOVER_SCHOOL,
+      customdata: schoolCustom(s),
+      hoverlabel: { namelength: -1 },
+      showlegend: false
+    };
+  });
+
+  traces.push({
+    type: 'scatter', mode: 'lines', name: 'Median Gemeinschaftsschulen',
+    x: YEARS, y: D.agg.median, connectgaps: false,
+    line: { color: C.median, width: 2.8 },
+    hovertemplate: HOVER_REF,
+    customdata: refCustom('Median der Gemeinschaftsschulen', D.agg.median,
+      'berechnet aus den Einzelschulen · robuster gegen Ausreißer')
+  });
+  traces.push({
+    type: 'scatter', mode: 'lines', name: 'Referenz Schulart (amtlich)',
+    x: YEARS, y: D.refs.schulart, connectgaps: false,
+    line: { color: C.schulart, width: 2 },
+    hovertemplate: HOVER_REF,
+    customdata: refCustom('Referenz Schulart (amtlich)', D.refs.schulart,
+      'Mittelwert der Schulaufsicht für Gemeinschaftsschulen')
+  });
+  traces.push({
+    type: 'scatter', mode: 'lines', name: 'Referenz Berlin (amtlich)',
+    x: YEARS, y: D.refs.berlin, connectgaps: false,
+    line: { color: C.berlin, width: 2 },
+    hovertemplate: HOVER_REF,
+    customdata: refCustom('Referenz Berlin (amtlich)', D.refs.berlin,
+      'Mittelwert aller allgemeinbildenden Schulen Berlins')
+  });
+
+  var I_MEDIAN = NC, I_SCHULART = NC + 1, I_BERLIN = NC + 2;
+  var I_REFS = { median: I_MEDIAN, schulart: I_SCHULART, berlin: I_BERLIN };
+
+  // ---------- Layout ----------
+
+  var layout = {
+    margin: { l: 52, r: 16, t: 8, b: 64 },
+    paper_bgcolor: 'rgba(0,0,0,0)',
+    plot_bgcolor: 'rgba(0,0,0,0)',
+    showlegend: false,
+    font: { family: FONT, size: 12, color: '#1f2328' },
+    hovermode: 'closest',
+    hoverdistance: 28,
+    dragmode: false,
+    hoverlabel: {
+      bgcolor: 'rgba(23,25,29,.96)',
+      bordercolor: 'rgba(255,255,255,.14)',
+      font: { family: FONT, size: 12.5, color: '#f6f8fa' },
+      align: 'left'
+    },
+    annotations: [{
+      xref: 'paper', yref: 'paper', x: 1, y: -0.105,
+      xanchor: 'right', yanchor: 'top', showarrow: false,
+      text: quelleText(),
+      font: { size: 10, color: '#a2a9b0' }
+    }, {
+      xref: 'paper', yref: 'paper', x: 0, y: -0.105,
+      xanchor: 'left', yanchor: 'top', showarrow: false,
+      text: '',
+      font: { size: 10, color: '#a2a9b0' }
+    }],
+    xaxis: {
+      showgrid: false, zeroline: false,
+      tickfont: { size: 11, color: '#8b949e' },
+      showspikes: true, spikemode: 'across', spikesnap: 'data',
+      spikethickness: 1, spikedash: 'dot', spikecolor: 'rgba(37,99,235,.55)',
+      fixedrange: true, automargin: true
+    },
+    yaxis: {
+      showgrid: true, gridcolor: '#eef0f2', gridwidth: 1,
+      zeroline: true, zerolinecolor: '#d8dcdf',
+      rangemode: 'tozero',
+      ticksuffix: ' %',
+      dtick: 2,
+      tickfont: { size: 11, color: '#8b949e' },
+      fixedrange: true, automargin: true
+    }
+  };
+
+  // Auf schmalen Displays jedes 2. bzw. 3. Jahr beschriften
+  var tickStep = 0, quelleKurz = null;
+
+  // Quellenzeile: auf schmalen Displays kuerzer, damit sie nicht beschnitten wird
+  function quelleText() {
+    var w = wrap.clientWidth || 900;
+    var kurz = w < 620;
+    quelleKurz = kurz;
+    return kurz
+      ? 'Berliner Schulverzeichnis · ' + D.meta.stand
+      : 'Quelle: Berliner Schulverzeichnis · Datenstand ' + D.meta.stand +
+        ' · Werte in % des Unterrichtsbedarfs · n = Schulen mit Wert';
+  }
+
+  function tickConfig() {
+    var w = wrap.clientWidth || 900;
+    var step = w > 640 ? 1 : (w > 420 ? 2 : 3);
+    tickStep = step;
+    var vals = [], txt = [];
+    for (var i = 0; i < N; i += step) { vals.push(YEARS[i]); txt.push(kurz(YEARS[i])); }
+    if (vals[vals.length - 1] !== YEARS[N - 1]) {
+      vals.push(YEARS[N - 1]); txt.push(kurz(YEARS[N - 1]));
+    }
+    return { tickmode: 'array', tickvals: vals, ticktext: txt };
+  }
+
+  var config = {
+    displayModeBar: false,
+    responsive: true,
+    doubleClick: false,
+    scrollZoom: false,
+    displaylogo: false
+  };
+
+  // ---------- Highlight / Sichtbarkeit ----------
+
+  var restyleTimer = null;
+
+  function applyStyles() {
+    var focus = S.isolated || S.legendHover || S.hoverSchool;
+    var vis = [], color = [], width = [], op = [];
+    SCHULEN.forEach(function (s) {
+      var on = !S.hidden.has(s.id) && (!S.isolated || S.isolated === s.id);
+      var hi = focus === s.id;
+      vis.push(on ? true : false);
+      color.push(hi ? C.schoolHi : C.school);
+      width.push(hi ? 2.6 : 1);
+      op.push(hi ? 1 : (focus ? 0.10 : 0.45));
+    });
+    Plotly.restyle(gd, {
+      visible: vis,
+      'line.color': color,
+      'line.width': width,
+      opacity: op
+    }, I_SCHOOLS);
+    syncLegend();
+  }
+
+  function applyRefVisibility() {
+    Object.keys(I_REFS).forEach(function (k) {
+      Plotly.restyle(gd, { visible: S.show[k] }, [I_REFS[k]]);
+    });
+  }
+
+  function scheduleApply() {
+    if (restyleTimer) return;
+    restyleTimer = requestAnimationFrame(function () {
+      restyleTimer = null;
+      applyStyles();
+    });
+  }
+
+  // ---------- Legende ----------
+
+  var REFS = [
+    { key: 'median', cls: 'median', name: 'Median Gemeinschaftsschulen', note: 'berechnet, robust gegen Ausreißer', arr: function () { return D.agg.median; } },
+    { key: 'schulart', cls: 'schulart', name: 'Referenz Schulart', note: 'amtlicher Mittelwert', arr: function () { return D.refs.schulart; } },
+    { key: 'berlin', cls: 'berlin', name: 'Referenz Berlin', note: 'amtlicher Mittelwert', arr: function () { return D.refs.berlin; } }
+  ];
+
+  function refRow(r) {
+    return '<div class="row ref" data-key="' + r.key + '">' +
+      '<span class="sw ' + r.cls + '"></span>' +
+      '<span class="txt"><span class="nm">' + esc(r.name) + '</span>' +
+      '<span class="bs">' + esc(r.note) + '</span></span>' +
+      '<span class="vv">' + fmt(latest(r.arr())) + '</span></div>';
+  }
+
+  function buildLegend() {
+    var q = (searchEl.value || '').toLowerCase().trim();
+    var mode = sortEl.value;
+    var parts = [];
+
+    parts.push('<div class="lg-group">Referenzlinien</div>');
+    REFS.forEach(function (r) { parts.push(refRow(r)); });
+
+    var schulen = SCHULEN.slice();
+    schulen.sort(function (a, b) {
+      if (mode === 'wert') {
+        var va = latest(a.v), vb = latest(b.v);
+        if (va == null) return 1;
+        if (vb == null) return -1;
+        return vb - va;
+      }
+      return a.name.localeCompare(b.name, 'de');
+    });
+    if (q) {
+      schulen = schulen.filter(function (s) {
+        return (s.name + ' ' + (s.bsn || '') + ' ' + (s.bezirk || '')).toLowerCase().indexOf(q) >= 0;
+      });
+    }
+
+    parts.push('<div class="lg-group">Schulen (' + schulen.length + ')</div>');
+    schulen.forEach(function (s) {
+      var off = S.hidden.has(s.id);
+      parts.push(
+        '<div class="row sch' + (off ? ' off' : '') + '" data-id="' + s.id + '">' +
+        '<input type="checkbox" ' + (off ? '' : 'checked') + ' tabindex="-1" aria-label="Sichtbarkeit">' +
+        '<span class="txt"><span class="nm">' + esc(s.name) + '</span>' +
+        '<span class="bs">' + esc(s.bsn || '') + (s.bezirk ? ' · ' + esc(s.bezirk) : '') +
+        '</span></span>' +
+        '<span class="vv">' + fmt(latest(s.v)) + '</span></div>'
+      );
+    });
+
+    listEl.innerHTML = parts.join('');
+    syncLegend();
+  }
+
+  function syncLegend() {
+    var focus = S.isolated || S.legendHover || S.hoverSchool;
+    Array.prototype.forEach.call(listEl.querySelectorAll('.row.sch'), function (el) {
+      var id = el.dataset.id;
+      var off = S.hidden.has(id);
+      el.classList.toggle('hl', focus != null && id === focus);
+      el.classList.toggle('iso', S.isolated === id);
+      el.classList.toggle('off', off);
+      var cb = el.querySelector('input[type=checkbox]');
+      if (cb) cb.checked = !off;
+    });
+    Array.prototype.forEach.call(listEl.querySelectorAll('.row.ref'), function (el) {
+      el.classList.toggle('off', !S.show[el.dataset.key]);
+    });
+  }
+
+  listEl.addEventListener('pointerover', function (e) {
+    if (e.pointerType && e.pointerType !== 'mouse') return;
+    var row = e.target.closest('.row.sch');
+    if (!row) return;
+    S.legendHover = row.dataset.id;
+    scheduleApply();
+  });
+
+  listEl.addEventListener('pointerout', function (e) {
+    var row = e.target.closest('.row.sch');
+    if (!row) return;
+    S.legendHover = null;
+    scheduleApply();
+  });
+
+  var lpTimer = null, lpFired = false;
+
+  listEl.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse') return;
+    var row = e.target.closest('.row.sch');
+    if (!row) return;
+    lpFired = false;
+    lpTimer = setTimeout(function () {
+      lpTimer = null;
+      lpFired = true;
+      toggleHidden(row.dataset.id);
+      if (navigator.vibrate) navigator.vibrate(12);
+    }, 550);
+  });
+
+  ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (ev) {
+    listEl.addEventListener(ev, function () {
+      if (lpTimer) { clearTimeout(lpTimer); lpTimer = null; }
+    });
+  });
+
+  listEl.addEventListener('click', function (e) {
+    var row = e.target.closest('.row');
+    if (!row) return;
+
+    if (row.classList.contains('ref')) {
+      var k = row.dataset.key;
+      S.show[k] = !S.show[k];
+      applyRefVisibility();
+      syncLegend();
+      return;
+    }
+
+    if (e.target.type === 'checkbox') {
+      toggleHidden(row.dataset.id);
+      return;
+    }
+    if (lpFired) { lpFired = false; return; }
+
+    if (e.shiftKey) { toggleHidden(row.dataset.id); return; }
+
+    setIsolated(S.isolated === row.dataset.id ? null : row.dataset.id);
+  });
+
+  function toggleHidden(id) {
+    if (S.hidden.has(id)) S.hidden.delete(id); else S.hidden.add(id);
+    if (S.isolated === id && S.hidden.has(id)) S.isolated = null;
+    applyStyles();
+  }
+
+  function setIsolated(id) {
+    S.isolated = id;
+    if (id) S.hidden.delete(id);
+    S.hoverSchool = null;
+    applyStyles();
+    if (id) {
+      var s = SCHULEN.filter(function (x) { return x.id === id; })[0];
+      var focusId = s ? s.id : null;
+      Array.prototype.forEach.call(listEl.querySelectorAll('.row.sch'), function (el) {
+        el.classList.toggle('hl', el.dataset.id === focusId);
+      });
+    }
+    try {
+      if (id) {
+        var s2 = SCHULEN.filter(function (x) { return x.id === id; })[0];
+        history.replaceState(null, '', '#s=' + (s2 ? s2.bsn : ''));
+      } else {
+        history.replaceState(null, '', location.pathname + location.search);
+      }
+    } catch (err) { /* file:// */ }
+  }
+
+  searchEl.addEventListener('input', buildLegend);
+  sortEl.addEventListener('change', buildLegend);
+  resetBtn.addEventListener('click', function () {
+    S.hidden.clear();
+    S.isolated = null;
+    S.legendHover = null;
+    searchEl.value = '';
+    Object.keys(S.show).forEach(function (k) { S.show[k] = true; });
+    applyRefVisibility();
+    buildLegend();
+    applyStyles();
+    try { history.replaceState(null, '', location.pathname + location.search); } catch (err) {}
+  });
+
+  // ---------- Export ----------
+
+  function fileBase() {
+    return 'unterrichtsausfall-gemeinschaftsschulen-' + D.meta.stand.replace('/', '-');
+  }
+
+  function download(blob, name) {
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+  }
+
+  var Poll = {
+    // Plotly rendert das Bild selbst (inkl. aller Styles) und liefert eine data-URL.
+    exportImage: function (format, w, h, cb) {
+      return Plotly.toImage(gd, { format: format, width: w, height: h, scale: format === 'png' ? 2 : 1 })
+        .then(function (url) {
+          if (format === 'png') {
+            var bin = atob(url.split(',')[1]);
+            var buf = new Uint8Array(bin.length);
+            for (var i = 0; i < bin.length; i++) buf[i] = bin.charCodeAt(i);
+            cb(new Blob([buf], { type: 'image/png' }));
+          } else {
+            cb(new Blob([decodeURIComponent(url.split(',')[1])],
+              { type: 'image/svg+xml;charset=utf-8' }));
+          }
+        })
+        .catch(function () { exportFallback(format); });
+    }
+  };
+
+  // Titel + Untertitel nur für den Bild-Export einblenden, danach wieder entfernen
+  var EXPORT_TITLE = 'Unterrichtsausfall an Berliner ' + D.meta.schulart + 'n';
+  var EXPORT_SUB = YEARS[0] + ' – ' + YEARS[N - 1] + ' · ' + NC + ' Schulen';
+
+  function mitTitel(fn) {
+    Plotly.relayout(gd, {
+      'title.text': EXPORT_TITLE,
+      'title.x': 0, 'title.xanchor': 'left', 'title.y': 0.99, 'title.yanchor': 'top',
+      'title.font': { size: 15, color: '#1f2328' },
+      'margin.t': 36,
+      'annotations[1].text': EXPORT_SUB,
+      'showlegend': true,
+      'legend.x': 1, 'legend.xanchor': 'right',
+      'legend.y': 1.0, 'legend.yanchor': 'bottom',
+      'legend.orientation': 'h',
+      'legend.font': { size: 11, color: '#57606a' },
+      'legend.bgcolor': 'rgba(255,255,255,0)'
+    }).then(fn).then(function () {
+      Plotly.relayout(gd, {
+        'title.text': '', 'margin.t': 8,
+        'annotations[1].text': '', 'showlegend': false
+      });
+    });
+  }
+
+  function exportPng() {
+    var r = wrap.getBoundingClientRect();
+    mitTitel(function () {
+      return Poll.exportImage('png', Math.round(r.width), Math.round(r.height), function (blob) {
+        download(blob, fileBase() + '.png');
+      });
+    });
+  }
+
+  function exportFallback() {
+    window.alert('Der Bild-Export hat in diesem Browser nicht geklappt. ' +
+      'Bitte einen Screenshot verwenden.');
+  }
+
+  function exportSvg() {
+    var r = wrap.getBoundingClientRect();
+    mitTitel(function () {
+      return Poll.exportImage('svg', Math.round(r.width), Math.round(r.height), function (blob) {
+        download(blob, fileBase() + '.svg');
+      });
+    });
+  }
+
+  function exportCsv() {
+    var sichtbar = SCHULEN.filter(function (s) { return !S.hidden.has(s.id); });
+    var head = ['schulname', 'bsn', 'bezirk'].concat(YEARS);
+    var lines = [head.join(';')];
+    var de = function (v) { return v == null ? '' : String(v).replace('.', ','); };
+    sichtbar.forEach(function (s) {
+      lines.push([q(s.name), q(s.bsn || ''), q(s.bezirk || '')]
+        .concat(s.v.map(de)).join(';'));
+    });
+    lines.push(['MEDIAN Gemeinschaftsschulen', '', ''].concat(D.agg.median.map(de)).join(';'));
+    lines.push(['MITTELWERT Gemeinschaftsschulen', '', ''].concat(D.agg.mean.map(de)).join(';'));
+    lines.push(['n (Schulen mit Wert)', '', ''].concat(D.agg.n.map(String)).join(';'));
+    lines.push(['REFERENZ Schulart (amtlich)', '', ''].concat(D.refs.schulart.map(de)).join(';'));
+    lines.push(['REFERENZ Berlin (amtlich)', '', ''].concat(D.refs.berlin.map(de)).join(';'));
+    download(new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' }),
+      fileBase() + '.csv');
+  }
+
+  function q(s) {
+    s = String(s);
+    return /[";\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+  }
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-dl]');
+    if (!b) return;
+    var k = b.dataset.dl;
+    if (k === 'png') exportPng();
+    else if (k === 'svg') exportSvg();
+    else if (k === 'csv') exportCsv();
+  });
+
+  // ---------- Chart-Events ----------
+
+  // Plotly-Hover: welcher Trace liegt unter dem Zeiger? (fuer Legenden-Sync optional)
+  gd.addEventListener('plotly_hover', function (ev) {
+    var p = ev && ev.points && ev.points[0];
+    if (!p) return;
+    if (typeof p.curveNumber === 'number' && p.curveNumber < NC) {
+      S.hoverSchool = SCHULEN[p.curveNumber].id;
+      syncLegend();
+    } else if (S.hoverSchool) {
+      S.hoverSchool = null;
+      syncLegend();
+    }
+  });
+  gd.addEventListener('plotly_unhover', function () {
+    if (S.hoverSchool) { S.hoverSchool = null; syncLegend(); }
+  });
+
+  // ---------- Boot ----------
+
+  function resizePlot() {
+    if (!gd || !gd.data) return;
+    var w = wrap.clientWidth || 900;
+    var step = w > 640 ? 1 : (w > 420 ? 2 : 3);
+    var upd = {};
+    if (step !== tickStep) {
+      var tc = tickConfig();
+      upd['xaxis.tickvals'] = tc.tickvals;
+      upd['xaxis.ticktext'] = tc.ticktext;
+    }
+    var kurz = w < 620;
+    if (kurz !== quelleKurz) upd['annotations[0].text'] = quelleText();
+    if (Object.keys(upd).length) Plotly.relayout(gd, upd);
+    Plotly.Plots.resize(gd);
+  }
+
+  function render() {
+    var tc = tickConfig();
+    layout.xaxis.tickmode = tc.tickmode;
+    layout.xaxis.tickvals = tc.tickvals;
+    layout.xaxis.ticktext = tc.ticktext;
+    Plotly.newPlot(gd, traces, layout, config).then(function () {
+      applyRefVisibility();
+      applyStyles();
+      var m = /(?:^|[#&])s=([0-9A-Za-z]+)/.exec(location.hash || '');
+      if (m) {
+        for (var i = 0; i < SCHULEN.length; i++) {
+          if (SCHULEN[i].bsn === m[1]) { setIsolated(SCHULEN[i].id); break; }
+        }
+      }
+      if (window.ResizeObserver) {
+        new ResizeObserver(function () { resizePlot(); }).observe(wrap);
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function () { buildLegend(); render(); });
+  } else {
+    buildLegend();
+    render();
+  }
+
+  window.addEventListener('resize', resizePlot);
+  window.addEventListener('orientationchange', function () { setTimeout(resizePlot, 150); });
+})();

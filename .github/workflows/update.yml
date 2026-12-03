@@ -1,0 +1,69 @@
+name: Daten aktualisieren und veröffentlichen
+
+on:
+  schedule:
+    # Die Quelle aktualisiert die Zahlen jährlich Ende Oktober.
+    # Daher: 15. November, 05:20 UTC (= 06:20 MEZ).
+    - cron: '20 5 15 11 *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'build.py'
+      - 'scrape.py'
+      - '.github/workflows/update.yml'
+
+permissions:
+  contents: write      # neue CSV/Daten zurück ins Repo committen
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Daten scrapen (nur beim geplanten Lauf oder manuell)
+        if: github.event_name != 'push'
+        run: python3 scrape.py --schulart Gemeinschaftsschule
+
+      - name: Seite bauen
+        run: python3 build.py --schulart Gemeinschaftsschule --metrik ausfall_pct
+
+      - name: Daten zurückschreiben
+        if: github.event_name != 'push'
+        run: |
+          git config user.name  "ih-bot"
+          git config user.email "ih-bot@users.noreply.github.com"
+          git add data/ dist/
+          if git diff --cached --quiet; then
+            echo "keine Änderungen"
+          else
+            git commit -m "Daten aktualisiert ($(date +%F))"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
