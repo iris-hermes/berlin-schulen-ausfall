@@ -10,9 +10,13 @@ on:
     branches: [main]
     paths:
       - 'src/**'
+      - 'vendor/**'
+      - 'data/**'
       - 'build.py'
       - 'scrape.py'
       - '.github/workflows/update.yml'
+      # 'dist/**' absichtlich nicht: das schreibt der Workflow selbst,
+      # sonst würde jeder Bot-Commit einen neuen Lauf auslösen.
 
 permissions:
   contents: write      # neue CSV/Daten zurück ins Repo committen
