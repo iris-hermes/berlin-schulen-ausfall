@@ -12,6 +12,7 @@ Aufruf:
 """
 import argparse
 import csv
+import datetime
 import html
 import os
 import random
@@ -22,6 +23,7 @@ import time
 import urllib.error
 import urllib.request
 import http.cookiejar
+import json
 
 BASE = "https://www.bildung.berlin.de/Schulverzeichnis/"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -158,6 +160,18 @@ def main():
                 ohne_daten.append((sid, name, art))
             print("[%3d/%3d] %-50s %-9s %2d/%d Jahre" %
                   (n, len(ziele), name[:50], bsn or "-", haben, len(JAHRE)), flush=True)
+
+    meta = {
+        "abgerufen": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
+        "schulart": "alle" if args.all else args.schulart,
+        "schulen_gesamt": len(ziele),
+        "schulen_mit_daten": len(ziele) - len(ohne_daten),
+        "jahre": JAHRE,
+        "warnungen": len(warnungen),
+    }
+    with open(os.path.join(os.path.dirname(args.out), "meta.json"), "w", encoding="utf-8") as fh:
+        json.dump(meta, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
 
     print("\nfertig -> %s" % args.out)
     print("ohne Daten: %d %s" % (len(ohne_daten), ohne_daten[:10]))

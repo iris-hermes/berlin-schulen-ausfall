@@ -99,6 +99,14 @@ def baue(rows, schulart, metrik_key):
     }
 
 
+def de_datum(iso):
+    """2026-12-03T09:06:12+01:00 -> 03.12.2026"""
+    if not iso or len(iso) < 10:
+        return "unbekannt"
+    y, m, d = iso[:10].split("-")
+    return "%s.%s.%s" % (d, m, y)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--csv", default=os.path.join(HIER, "data", "vertretungen.csv"))
@@ -108,6 +116,14 @@ def main():
     args = ap.parse_args()
 
     daten = baue(lies(args.csv), args.schulart, args.metrik)
+
+    # Abrufzeitpunkt der Daten (schreibt scrape.py), sonst Build-Datum
+    meta_datei = os.path.join(os.path.dirname(args.csv), "meta.json")
+    abgerufen = None
+    if os.path.exists(meta_datei):
+        with open(meta_datei, encoding="utf-8") as fh:
+            abgerufen = json.load(fh).get("abgerufen")
+    daten["meta"]["abgerufen"] = abgerufen or daten["meta"]["erzeugt"]
 
     def lies_txt(p):
         with open(os.path.join(HIER, p), encoding="utf-8") as fh:
@@ -124,6 +140,7 @@ def main():
                            % (daten["meta"]["metrik"], daten["years"][0], daten["years"][-1],
                               len(daten["schools"]))),
         "{{STAND}}": daten["meta"]["stand"],
+        "{{ABGERUFEN}}": de_datum(daten["meta"]["abgerufen"]),
         "{{ERZEUGT}}": daten["meta"]["erzeugt"],
     }
     for k, v in ersatz.items():

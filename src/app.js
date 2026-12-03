@@ -109,7 +109,7 @@
     return {
       type: 'scatter', mode: 'lines', name: s.name,
       x: YEARS, y: s.v, connectgaps: false,
-      line: { color: pal().school, width: 1, shape: 'linear' },
+      line: { color: pal().school, width: 1, shape: 'spline', smoothing: 0.4 },
       opacity: 0.45,
       hovertemplate: HOVER_SCHOOL,
       customdata: schoolCustom(s),
@@ -121,7 +121,7 @@
   traces.push({
     type: 'scatter', mode: 'lines', name: 'Median Gemeinschaftsschulen',
     x: YEARS, y: D.agg.median, connectgaps: false,
-    line: { color: pal().median, width: 2.8 },
+    line: { color: pal().median, width: 2.8, shape: 'spline', smoothing: 0.4 },
     hovertemplate: HOVER_REF,
     customdata: refCustom('Median der Gemeinschaftsschulen', D.agg.median,
       'berechnet aus den Einzelschulen · robuster gegen Ausreißer')
@@ -129,7 +129,7 @@
   traces.push({
     type: 'scatter', mode: 'lines', name: 'Referenz Schulart (amtlich)',
     x: YEARS, y: D.refs.schulart, connectgaps: false,
-    line: { color: pal().schulart, width: 2 },
+    line: { color: pal().schulart, width: 2, shape: 'spline', smoothing: 0.4 },
     hovertemplate: HOVER_REF,
     customdata: refCustom('Referenz Schulart (amtlich)', D.refs.schulart,
       'Mittelwert der Schulaufsicht für Gemeinschaftsschulen')
@@ -137,7 +137,7 @@
   traces.push({
     type: 'scatter', mode: 'lines', name: 'Referenz Berlin (amtlich)',
     x: YEARS, y: D.refs.berlin, connectgaps: false,
-    line: { color: pal().berlin, width: 2 },
+    line: { color: pal().berlin, width: 2, shape: 'spline', smoothing: 0.4 },
     hovertemplate: HOVER_REF,
     customdata: refCustom('Referenz Berlin (amtlich)', D.refs.berlin,
       'Mittelwert aller allgemeinbildenden Schulen Berlins')

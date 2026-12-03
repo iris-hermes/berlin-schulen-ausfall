@@ -139,9 +139,14 @@ diesem Konto zugeschrieben.
 
 Danach läuft `.github/workflows/update.yml`:
 
-- **jährlich am 15. November** (die Quelle aktualisiert Ende Oktober):
-  neu scrapen, Seite bauen, CSV zurück ins Repo committen, deployen
+- **15. November, 15. Dezember und 15. Januar**: neu scrapen, Seite bauen,
+  CSV zurück ins Repo committen, deployen. Committet wird nur, wenn sich die
+  Daten wirklich geändert haben.
 - **bei Push auf `main`**: nur bauen und deployen (kein Scrape)
+
+Drei Termine statt einem, weil die Quelle den angekündigten Termin
+(„Aktualisierung jährlich Ende Oktober") nicht zuverlässig einhält: das
+Schuljahr 2026/27 war Anfang Dezember 2026 noch nicht online.
 
 Manuell auslösbar über *Actions → Daten aktualisieren und veröffentlichen → Run workflow*.
 
