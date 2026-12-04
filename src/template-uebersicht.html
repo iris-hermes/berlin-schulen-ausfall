@@ -30,12 +30,13 @@
     <div id="chart-wrap"><div id="chart"></div></div>
     <div class="chart-foot">
       <p class="hint" id="hint">
-        <span class="d-only">Jede Schulart ist ein Paar in einer Farbe:
-        <b>durchgezogen</b> der amtliche Wert, <b>gestrichelt</b> der Median ihrer Schulen.
-        Zeiger über eine Legendenzeile → das Paar tritt farbig hervor,
-        <b>Klick</b> heftet es fest, das <b>Häkchen</b> blendet es aus.</span>
+        <span class="d-only">Jede Schulart ist ein Paar: <b>durchgezogen</b> der amtliche
+        Wert, <b>gestrichelt</b> der Median ihrer Schulen. Zeiger über eine Legendenzeile →
+        das Paar tritt hervor, <b>Klick</b> heftet es fest (mehrere möglich, bis zu fünf in
+        eigenen Farben, ab der sechsten alle blau), das <b>Häkchen</b> blendet es aus.</span>
         <span class="m-only">Jede Schulart ist ein Paar: <b>durchgezogen</b> der amtliche Wert,
-        <b>gestrichelt</b> der Median ihrer Schulen. Zeile antippen → Paar tritt farbig hervor,
+        <b>gestrichelt</b> der Median ihrer Schulen. Zeile antippen → Paar bleibt hervorgehoben
+        (mehrere möglich, bis zu fünf in eigenen Farben, ab der sechsten alle blau),
         das <b>Häkchen</b> blendet es aus.</span>
       </p>
       <div class="acts">
@@ -75,6 +76,9 @@ window.__DATA__ = {{DATA}};
 </script>
 <script>
 {{PLOTLY}}
+</script>
+<script>
+{{PALETTE}}
 </script>
 <script>
 {{APP}}

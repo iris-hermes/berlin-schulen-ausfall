@@ -8,9 +8,14 @@
   var NA = ARTEN.length;
   var BERLIN = D.refs.berlin;
 
+  // Farben fuer hervorgehobene Schularten (src/palette.js): bis zu PICK_MAX
+  // Auswahlen in eigenen Farben, danach alles in der Akzentfarbe. 15 Schularten
+  // gleichzeitig in 15 Farben waeren nicht lesbar – deshalb bleiben nicht
+  // hervorgehobene Paare gedaempft grau.
+  var PICK = window.__PICK__ || { max: 5, light: ['#2563eb'], dark: ['#60a5fa'] };
+  var PICK_MAX = PICK.max || 5;
+
   // Farbschema – folgt der System-/Browser-Einstellung (prefers-color-scheme).
-  // 15 Schularten waeren als gleichzeitige Farben nicht lesbar; deshalb ist nur
-  // das jeweils hervorgehobene Paar farbig, alles andere bleibt gedaempft grau.
   var THEME = {
     light: {
       paper: '#ffffff', ink: '#1f2328', grid: '#eef0f2', zero: '#d8dcdf',
@@ -18,9 +23,7 @@
       mute: '#9aa4ae', berlin: '#4b5563',
       tipBg: 'rgba(23,25,29,.96)', tipBorder: 'rgba(255,255,255,.14)',
       tipFg: '#f6f8fa',
-      colors: ['#1d4ed8', '#b45309', '#7c3aed', '#0f766e', '#be123c',
-               '#4d7c0f', '#0369a1', '#a21caf', '#b91c1c', '#15803d',
-               '#c2410c', '#4338ca', '#0e7490', '#9d174d', '#57534e']
+      schoolHi: '#2563eb', pick: PICK.light
     },
     dark: {
       paper: '#171a1e', ink: '#e6e9ec', grid: 'rgba(255,255,255,.08)',
@@ -29,15 +32,12 @@
       mute: '#79838e', berlin: '#aeb8c2',
       tipBg: 'rgba(46,51,57,.98)', tipBorder: 'rgba(255,255,255,.16)',
       tipFg: '#eef1f4',
-      colors: ['#60a5fa', '#fbbf24', '#a78bfa', '#2dd4bf', '#fb7185',
-               '#a3e635', '#38bdf8', '#e879f9', '#f87171', '#4ade80',
-               '#fb923c', '#818cf8', '#22d3ee', '#f472b6', '#a8a29e']
+      schoolHi: '#60a5fa', pick: PICK.dark
     }
   };
 
   var mqDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
   function pal() { return (mqDark && mqDark.matches) ? THEME.dark : THEME.light; }
-  function farbe(i) { return pal().colors[i % pal().colors.length]; }
 
   var FONT = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif';
 
@@ -51,13 +51,14 @@
   var YM = D.meta.y || {};
   var yCap = (YM.max && YM.ueber > 0) ? YM.max : null;
 
-  // focus: dauerhaft hervorgehobene Schulart (Index) | hover: Vorschau aus der
-  // Legende. Ein Restyle direkt im Chart-Hover ist hier nicht moeglich: der
-  // Neuaufbau der Linien loest plotly_unhover aus und die Hervorhebung waere
-  // sofort wieder weg. Das Faerben uebernimmt daher die Legende.
+  // sel: dauerhaft hervorgehobene Schularten (Indizes, in Auswahlreihenfolge =
+  // Farbfolge) | hover: Vorschau aus der Legende. Ein Restyle direkt im
+  // Chart-Hover ist hier nicht moeglich: der Neuaufbau der Linien loest
+  // plotly_unhover aus und die Hervorhebung waere sofort wieder weg. Das
+  // Faerben uebernimmt daher die Legende.
   var S = {
     hidden: new Set(),
-    focus: null,
+    sel: [],
     hover: null,
     showBerlin: true,
     skala: yCap ? 'robust' : 'auto',
@@ -200,10 +201,17 @@
 
   // ---------- Styling ----------
 
+  // Reihenfolge der Auswahl = Reihenfolge der Farben; faellt eine Schulart weg,
+  // ruecken die folgenden Farben nach. null = nicht hervorgehoben.
+  function selColor(i, P) {
+    var r = S.sel.indexOf(i);
+    if (r < 0) return null;
+    return S.sel.length <= PICK_MAX ? P.pick[r] : P.schoolHi;
+  }
+
   function applyStyles(P) {
     P = P || pal();
-    var aktiv = S.hover !== null ? S.hover : S.focus;
-    var gedaempft = aktiv !== null;
+    var anySel = S.sel.length > 0;
     // Ohne Hervorhebung treten die Mediane (gestrichelt, bewegt) deutlicher
     // hervor als die amtlichen Werte (durchgezogen, fast waagerecht) – sonst
     // sehen 15 flache Linien wie Gitterlinien aus.
@@ -211,13 +219,16 @@
     var vis = [], color = [], width = [], op = [];
     ARTEN.forEach(function (a, i) {
       var on = !S.hidden.has(a.art);
-      var hi = (aktiv === i);
-      var c = hi ? farbe(i) : P.mute;
+      var c = selColor(i, P);
+      var hi = c !== null;
+      var prev = !hi && S.hover === i;      // Vorschau: noch nicht ausgewaehlt
+      var vorn = hi || prev;
+      var linie = hi ? c : (prev ? P.schoolHi : P.mute);
       vis.push(on, on);
-      color.push(c, c);
-      width.push(hi ? 2.6 : 1.3, hi ? 2.2 : 1.1);
-      op.push(on ? (hi ? 1 : (gedaempft ? 0.1 : opMute[0])) : 0,
-              on ? (hi ? 1 : (gedaempft ? 0.1 : opMute[1])) : 0);
+      color.push(linie, linie);
+      width.push(vorn ? 2.6 : 1.3, vorn ? 2.2 : 1.1);
+      op.push(on ? (vorn ? 1 : (anySel ? 0.1 : opMute[0])) : 0,
+              on ? (vorn ? 1 : (anySel ? 0.1 : opMute[1])) : 0);
     });
     Plotly.restyle(gd, {
       visible: vis, 'line.color': color, 'line.width': width, opacity: op
@@ -225,7 +236,7 @@
     Plotly.restyle(gd, {
       visible: S.showBerlin, 'line.color': [P.berlin]
     }, [I_BERLIN]);
-    syncLegend();
+    syncLegend(P);
   }
 
   function themeRelayout(P) {
@@ -279,14 +290,13 @@
     sortiert().forEach(function (o) {
       var a = o.a;
       var off = S.hidden.has(a.art);
-      var c = farbe(o.i);
       teile.push(
-        '<div class="row sch paar' + (off ? ' off' : '') + (S.focus === o.i ? ' hl' : '') +
+        '<div class="row sch paar' + (off ? ' off' : '') +
         '" data-i="' + o.i + '" data-art="' + esc(a.art) + '" title="' + esc(a.art) + '">' +
         '<span class="cb" role="checkbox" tabindex="0" aria-checked="' + (off ? 'false' : 'true') +
         '" aria-label="Sichtbarkeit"></span>' +
-        '<span class="sw2" style="color:' + c + '">' +
-        '<i style="background:' + c + '"></i><i class="d"></i></span>' +
+        // Farbe setzt syncLegend: eigener Ton bei Auswahl, sonst gedaempft
+        '<span class="sw2"><i></i><i class="d"></i></span>' +
         '<span class="txt"><span class="nm">' + esc(a.kurz) + '</span>' +
         '<span class="bs">' + esc(a.gruppe === 'beruflich' ? 'beruflich' : 'allgemeinbildend') +
         ' · ' + a.schulzahl + ' Schulen</span></span>' +
@@ -299,16 +309,22 @@
     syncLegend();
   }
 
-  function syncLegend() {
-    var aktiv = S.hover !== null ? S.hover : S.focus;
+  function syncLegend(P) {
+    P = P || pal();
     var rows = listEl.querySelectorAll('.row.sch');
     var sichtbar = 0;
     Array.prototype.forEach.call(rows, function (el) {
       var i = Number(el.dataset.i);
       var off = S.hidden.has(el.dataset.art);
       if (!off) sichtbar++;
-      el.classList.toggle('hl', aktiv === i);
+      var c = selColor(i, P);
+      el.classList.toggle('hl', c !== null || S.hover === i);
       el.classList.toggle('off', off);
+      // Chip und Zeilenfarbe folgen der Auswahl; Vorschau (Hover) bleibt blau.
+      if (c) el.style.setProperty('--hl', c);
+      else el.style.removeProperty('--hl');
+      var sw = el.querySelector('.sw2');
+      if (sw) sw.style.color = c || P.mute;
       var cb = el.querySelector('.cb');
       if (cb) cb.setAttribute('aria-checked', off ? 'false' : 'true');
     });
@@ -327,18 +343,26 @@
 
   // ---------- Interaktion ----------
 
-  function setFocus(i) {
-    S.focus = (S.focus === i) ? null : i;
-    if (S.focus !== null && S.hidden.has(ARTEN[S.focus].art)) S.hidden.delete(ARTEN[S.focus].art);
+  function toggleSel(i) {
+    var r = S.sel.indexOf(i);
+    if (r >= 0) {
+      S.sel.splice(r, 1);
+    } else {
+      S.sel.push(i);
+      if (S.hidden.has(ARTEN[i].art)) S.hidden.delete(ARTEN[i].art);
+    }
     applyStyles();
     updateHash();
   }
 
-  function toggleHidden(art) {
-    if (S.hidden.has(art)) S.hidden.delete(art);
-    else {
+  function toggleHidden(i) {
+    var art = ARTEN[i].art;
+    if (S.hidden.has(art)) {
+      S.hidden.delete(art);
+    } else {
       S.hidden.add(art);
-      if (S.focus !== null && ARTEN[S.focus].art === art) S.focus = null;
+      var r = S.sel.indexOf(i);
+      if (r >= 0) S.sel.splice(r, 1);
     }
     applyStyles();
     updateHash();
@@ -350,7 +374,7 @@
       if (einigeSichtbar) S.hidden.add(a.art);
       else S.hidden.delete(a.art);
     });
-    if (einigeSichtbar) S.focus = null;
+    if (einigeSichtbar) S.sel = [];
     applyStyles();
     updateHash();
   }
@@ -364,7 +388,7 @@
       applyStyles();
       return;
     }
-    toggleHidden(row.dataset.art);
+    toggleHidden(Number(row.dataset.i));
   }
 
   function activateRow(row) {
@@ -373,7 +397,7 @@
       applyStyles();
       return;
     }
-    setFocus(Number(row.dataset.i));
+    toggleSel(Number(row.dataset.i));
   }
 
   listEl.addEventListener('pointerover', function (e) {
@@ -442,8 +466,11 @@
 
   function updateHash() {
     try {
-      if (S.focus !== null) {
-        history.replaceState(null, '', '#a=' + encodeURIComponent(ARTEN[S.focus].kurz));
+      if (S.sel.length) {
+        var k = S.sel.map(function (i) {
+          return encodeURIComponent(ARTEN[i].kurz);
+        }).join(',');
+        history.replaceState(null, '', '#a=' + k);
       } else {
         history.replaceState(null, '', location.pathname + location.search);
       }
@@ -457,7 +484,7 @@
 
   resetBtn.addEventListener('click', function () {
     S.hidden.clear();
-    S.focus = null;
+    S.sel = [];
     S.hover = null;
     S.showBerlin = true;
     S.sort = 'wert';
@@ -532,10 +559,28 @@
   function exportNote() {
     return 'Datenstand ' + D.meta.stand + ' · durchgezogen = amtlich, ' +
       'gestrichelt = Median der Schulen' +
+      (S.sel.length > PICK_MAX
+        ? ' · ' + S.sel.length + ' Schularten hervorgehoben (alle in einer Farbe)' : '') +
       (S.skala === 'robust' ? ' · Skala 0–' + yCap + ' %' : '');
   }
 
   var EXPORT_TOP = 62, EXPORT_BOTTOM = 76;
+
+  // Die waagerechte Bild-Legende bricht je nach Namenslaenge unterschiedlich
+  // um. Statt das zu raten, wird sie nach dem Rendern gemessen und der
+  // Fussraum danach bemessen – sonst ueberdeckt sie die Datenstand-Zeile.
+  function legendeNachziehen() {
+    var lg = gd.querySelector('g.legend');
+    var lh = lg ? lg.getBoundingClientRect().height : 18;
+    var h = wrap.getBoundingClientRect().height || 340;
+    var rand = EXPORT_BOTTOM + Math.max(0, lh - 18);
+    var plotH = Math.max(80, h - EXPORT_TOP - rand);
+    return Plotly.relayout(gd, {
+      'margin.b': rand,
+      'legend.y': -10 / plotH,
+      'annotations[0].y': -(10 + lh + 12) / plotH
+    });
+  }
 
   function noteAnno(text, y, color) {
     return {
@@ -545,15 +590,24 @@
     };
   }
 
-  // Legende im Bild: das hervorgehobene Paar (mit Schulart-Namen) oder, ohne
-  // Hervorhebung, ein Paar als Muster mit allgemeiner Beschriftung.
-  function legendPaar() {
-    var i = S.focus !== null ? S.focus : 0;
-    return {
-      idx: i,
-      ref: S.focus !== null ? 'Referenz ' + ARTEN[i].kurz : 'Referenz Schulart (amtlich)',
-      med: S.focus !== null ? 'Median ' + ARTEN[i].kurz : 'Median der Schulart (gestrichelt)'
-    };
+  // Legende im Bild: je hervorgehobener Schulart ein Paar in ihrer Farbe. Ab
+  // PICK_MAX+1 sind alle Paare blau – dann bleibt es beim Musterpaar, sonst
+  // waere die Zuordnung im Bild nicht lesbar.
+  function legendPaare() {
+    if (S.sel.length === 0 || S.sel.length > PICK_MAX) {
+      return [{
+        idx: 0,
+        ref: 'Referenz Schulart (amtlich)',
+        med: 'Median der Schulart (gestrichelt)'
+      }];
+    }
+    return S.sel.map(function (i) {
+      return {
+        idx: i,
+        ref: 'Referenz ' + ARTEN[i].kurz,
+        med: 'Median ' + ARTEN[i].kurz
+      };
+    });
   }
 
   function mitTitel(fn) {
@@ -562,6 +616,9 @@
     // Das komplette annotations-Array wird unten gesetzt; ein zusätzlicher
     // Zugriff auf annotations[0].font.color im selben Aufruf lehnt Plotly ab.
     delete upd['annotations[0].font.color'];
+    applyStyles(THEME.light);
+    // Die Bild-Farben sollen nicht in die sichtbare Legende lecken
+    syncLegend(pal());
 
     var h = wrap.getBoundingClientRect().height || 340;
     var plotH = Math.max(80, h - EXPORT_TOP - EXPORT_BOTTOM);
@@ -581,12 +638,13 @@
       }
     ];
 
-    var paar = legendPaar();
+    var paare = legendPaare();
     var show = [], namen = [];
-    for (var i = 0; i < 2 * NA; i++) {
-      show.push(i === I_REF(paar.idx) || i === I_MED(paar.idx));
-      namen.push(i === I_REF(paar.idx) ? paar.ref : (i === I_MED(paar.idx) ? paar.med : ''));
-    }
+    for (var i = 0; i < 2 * NA; i++) { show.push(false); namen.push(''); }
+    paare.forEach(function (p) {
+      show[I_REF(p.idx)] = true; namen[I_REF(p.idx)] = p.ref;
+      show[I_MED(p.idx)] = true; namen[I_MED(p.idx)] = p.med;
+    });
 
     Plotly.restyle(gd, { showlegend: show, name: namen }, ALL_TRACES.slice(0, 2 * NA));
     Plotly.restyle(gd, { showlegend: [S.showBerlin] }, [I_BERLIN]);
@@ -600,26 +658,27 @@
       'legend.orientation': 'h',
       'legend.font': { size: 11, color: '#57606a' },
       'legend.bgcolor': 'rgba(255,255,255,0)'
-    })).then(fn).then(function () {
-      Plotly.restyle(gd, { showlegend: show.map(function () { return false; }) },
-        ALL_TRACES.slice(0, 2 * NA));
-      Plotly.relayout(gd, {
-        'margin.t': 8,
-        'annotations': [noteAnno(quelleText(), -0.105, pal().ann)],
-        'showlegend': false
+    }))
+      .then(legendeNachziehen)
+      .then(fn)
+      .then(function () { zuruecksetzen(show); })
+      .catch(function (err) {
+        zuruecksetzen(show);
+        window.alert('Bild-Export fehlgeschlagen: ' + (err && err.message ? err.message : err));
       });
-      applyTheme();
-    }).catch(function (err) {
-      Plotly.restyle(gd, { showlegend: show.map(function () { return false; }) },
-        ALL_TRACES.slice(0, 2 * NA));
-      Plotly.relayout(gd, {
-        'margin.t': 8,
-        'annotations': [noteAnno(quelleText(), -0.105, pal().ann)],
-        'showlegend': false
-      });
-      applyTheme();
-      window.alert('Bild-Export fehlgeschlagen: ' + (err && err.message ? err.message : err));
+  }
+
+  // Live-Layout wiederherstellen (auch margin.b, das der Export vergroessert)
+  function zuruecksetzen(show) {
+    Plotly.restyle(gd, { showlegend: show.map(function () { return false; }) },
+      ALL_TRACES.slice(0, 2 * NA));
+    Plotly.relayout(gd, {
+      'margin.t': 8,
+      'margin.b': 64,
+      'annotations': [noteAnno(quelleText(), -0.105, pal().ann)],
+      'showlegend': false
     });
+    applyTheme();
   }
 
   function exportFallback() {
@@ -705,10 +764,17 @@
       applyStyles();
       var m = /(?:^|[#&])a=([^&]+)/.exec(location.hash || '');
       if (m) {
-        var gesucht = decodeURIComponent(m[1]);
-        for (var i = 0; i < NA; i++) {
-          if (ARTEN[i].kurz === gesucht || ARTEN[i].art === gesucht) { S.focus = i; break; }
-        }
+        // Mehrfachauswahl als Kommaliste; ein Einzelwert bleibt gueltig.
+        m[1].split(',').forEach(function (teil) {
+          var gesucht = decodeURIComponent(teil).trim();
+          if (!gesucht) return;
+          for (var i = 0; i < NA; i++) {
+            if (ARTEN[i].kurz === gesucht || ARTEN[i].art === gesucht) {
+              if (S.sel.indexOf(i) < 0) S.sel.push(i);
+              break;
+            }
+          }
+        });
         applyStyles();
       }
       if (window.ResizeObserver) {

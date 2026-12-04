@@ -237,13 +237,21 @@ main {
 }
 
 .row.sch:hover { background: var(--hover-row); border-left-color: var(--accent); }
-.row.sch.hl { background: var(--iso-row); border-left-color: var(--accent); }
-.row.sch.hl .nm { color: var(--accent); font-weight: 600; }
+/* Auswahlfarbe: --hl setzt app.js je Zeile. Bis zu fünf hervorgehobene
+   Schulen tragen eigene Farben, darüber fällt alles auf den Akzent zurück. */
+.row.sch.hl { background: var(--iso-row); border-left-color: var(--hl, var(--accent)); }
+.row.sch.hl .nm { color: var(--hl, var(--accent)); font-weight: 600; }
 .row.off { opacity: .42; }
 .row.sch.off .nm { text-decoration: line-through; }
 .row.ref.off { opacity: .38; }
 
 .row .sw { width: 11px; height: 11px; border-radius: 3px; background: var(--school); }
+
+/* Schulseiten: Farbchip der hervorgehobenen Schule. Die Spalte ist immer
+   reserviert, damit beim Hervorheben nichts verrutscht. */
+.row.sch:not(.paar) { grid-template-columns: 18px 11px minmax(0, 1fr) auto; }
+.row .sw.hl-sw { background: transparent; visibility: hidden; }
+.row.hl .sw.hl-sw { visibility: visible; }
 
 /* Übersichtsseite: ein Paar = eine Farbe, Unterschied ist die Strichart.
    Diese Zeilen haben vier Spalten (Häkchen, Strichmuster, Text, Wert). */
@@ -257,7 +265,13 @@ main {
   gap: 3px;
   justify-content: center;
 }
-.sw2 i { display: block; height: 2px; border-radius: 1px; }
+/* Nicht ausgewählte Paare bleiben zurückhaltend, damit die Farbchips der
+   Auswahl sofort ins Auge fallen. */
+.row.paar:not(.hl) .sw2 { opacity: .5; }
+
+/* Farbe kommt aus style.color des Wrappers: durchgezogen = Fläche,
+   gestrichelt = Rahmen, beides in currentColor. */
+.sw2 i { display: block; height: 2px; border-radius: 1px; background: currentColor; }
 .sw2 i.d { height: 0; border-top: 2px dashed currentColor; }
 
 .row .sw.berlin-neutral { background: #374151; }

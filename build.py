@@ -455,6 +455,7 @@ def main():
     html = lies_txt(vorlage)
     ersatz = {
         "{{CSS}}": lies_txt("src/style.css"),
+        "{{PALETTE}}": lies_txt("src/palette.js"),
         "{{APP}}": lies_txt(app),
         "{{PLOTLY}}": lies_txt("vendor/plotly-basic.min.js"),
         "{{DATA}}": json.dumps(daten, ensure_ascii=False, separators=(",", ":")),

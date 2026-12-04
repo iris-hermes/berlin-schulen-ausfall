@@ -253,13 +253,21 @@ main {
 }
 
 .row.sch:hover { background: var(--hover-row); border-left-color: var(--accent); }
-.row.sch.hl { background: var(--iso-row); border-left-color: var(--accent); }
-.row.sch.hl .nm { color: var(--accent); font-weight: 600; }
+/* Auswahlfarbe: --hl setzt app.js je Zeile. Bis zu fünf hervorgehobene
+   Schulen tragen eigene Farben, darüber fällt alles auf den Akzent zurück. */
+.row.sch.hl { background: var(--iso-row); border-left-color: var(--hl, var(--accent)); }
+.row.sch.hl .nm { color: var(--hl, var(--accent)); font-weight: 600; }
 .row.off { opacity: .42; }
 .row.sch.off .nm { text-decoration: line-through; }
 .row.ref.off { opacity: .38; }
 
 .row .sw { width: 11px; height: 11px; border-radius: 3px; background: var(--school); }
+
+/* Schulseiten: Farbchip der hervorgehobenen Schule. Die Spalte ist immer
+   reserviert, damit beim Hervorheben nichts verrutscht. */
+.row.sch:not(.paar) { grid-template-columns: 18px 11px minmax(0, 1fr) auto; }
+.row .sw.hl-sw { background: transparent; visibility: hidden; }
+.row.hl .sw.hl-sw { visibility: visible; }
 
 /* Übersichtsseite: ein Paar = eine Farbe, Unterschied ist die Strichart.
    Diese Zeilen haben vier Spalten (Häkchen, Strichmuster, Text, Wert). */
@@ -273,7 +281,13 @@ main {
   gap: 3px;
   justify-content: center;
 }
-.sw2 i { display: block; height: 2px; border-radius: 1px; }
+/* Nicht ausgewählte Paare bleiben zurückhaltend, damit die Farbchips der
+   Auswahl sofort ins Auge fallen. */
+.row.paar:not(.hl) .sw2 { opacity: .5; }
+
+/* Farbe kommt aus style.color des Wrappers: durchgezogen = Fläche,
+   gestrichelt = Rahmen, beides in currentColor. */
+.sw2 i { display: block; height: 2px; border-radius: 1px; background: currentColor; }
 .sw2 i.d { height: 0; border-top: 2px dashed currentColor; }
 
 .row .sw.berlin-neutral { background: #374151; }
@@ -389,10 +403,12 @@ footer.foot b { color: var(--ink-2); font-weight: 600; }
       <p class="hint" id="hint">
         <span class="d-only">Zeiger über eine Linie → Werte. In der Legende:
         <b>Hover</b> hebt hervor, <b>Klick</b> heftet die Hervorhebung fest,
-        das <b>Häkchen</b> blendet die Schule aus.</span>
+        das <b>Häkchen</b> blendet die Schule aus. Bis zu fünf hervorgehobene
+        Schulen tragen eigene Farben, ab der sechsten sind alle blau.</span>
         <span class="m-only">Linie antippen oder Finger waagerecht ziehen → Werte.
         Legende: <b>Tipp</b> hebt eine Schule dauerhaft hervor (die anderen bleiben grau),
-        das <b>Häkchen</b> blendet sie aus.</span>
+        das <b>Häkchen</b> blendet sie aus. Bis zu fünf hervorgehobene Schulen tragen
+        eigene Farben, ab der sechsten sind alle blau.</span>
       </p>
       <div class="acts">
         <button type="button" id="skala" hidden>Skala</button>
@@ -483,6 +499,28 @@ return Plotly;
 }));
 </script>
 <script>
+// Farben fuer hervorgehobene Elemente (Schulen bzw. Schularten).
+//
+// Bis zu MAX Auswahlen bekommen je eine eigene Farbe; darueber ist keine
+// Palette mehr unterscheidbar, deshalb faellt dann alles auf die Akzentfarbe
+// zurueck. Platz 1 IST die Akzentfarbe: eine einzelne Hervorhebung sieht
+// dadurch aus wie vor der Farbwahl, und der Rueckfall ab MAX+1 nutzt dieselbe
+// Farbe.
+//
+// Rot, Violett und Petrol fehlen bewusst – sie sind auf den Schulseiten schon
+// an Median, Schulart- und Berlin-Referenz vergeben.
+(function () {
+  'use strict';
+
+  window.__PICK__ = {
+    max: 5,
+    light: ['#2563eb', '#ea580c', '#15803d', '#be185d', '#a16207'],
+    dark: ['#60a5fa', '#fb923c', '#4ade80', '#f472b6', '#facc15']
+  };
+})();
+
+</script>
+<script>
 (function () {
   'use strict';
 
@@ -494,12 +532,17 @@ return Plotly;
   var I_SCHOOLS = SCHULEN.map(function (_, i) { return i; });
   var ART = D.meta.plural || D.meta.schulart;   // z. B. "Gymnasien"
 
+  // Farben fuer hervorgehobene Schulen (src/palette.js): bis zu PICK_MAX
+  // Auswahlen in eigenen Farben, danach alles in der Akzentfarbe.
+  var PICK = window.__PICK__ || { max: 5, light: ['#2563eb'], dark: ['#60a5fa'] };
+  var PICK_MAX = PICK.max || 5;
+
   // Farbschema – folgt der System-/Browser-Einstellung (prefers-color-scheme)
   var THEME = {
     light: {
       paper: '#ffffff', ink: '#1f2328', grid: '#eef0f2', zero: '#d8dcdf',
       tick: '#8b949e', ann: '#a2a9b0', spike: 'rgba(37,99,235,.55)',
-      school: '#9aa4ae', schoolHi: '#2563eb',
+      school: '#9aa4ae', schoolHi: '#2563eb', pick: PICK.light,
       median: '#b91c1c', schulart: '#7c3aed', berlin: '#0e7490',
       tipBg: 'rgba(23,25,29,.96)', tipBorder: 'rgba(255,255,255,.14)',
       tipFg: '#f6f8fa'
@@ -508,7 +551,7 @@ return Plotly;
       paper: '#171a1e', ink: '#e6e9ec', grid: 'rgba(255,255,255,.08)',
       zero: 'rgba(255,255,255,.18)', tick: '#8b96a1', ann: '#7d8792',
       spike: 'rgba(96,165,250,.6)',
-      school: '#79838e', schoolHi: '#60a5fa',
+      school: '#79838e', schoolHi: '#60a5fa', pick: PICK.dark,
       median: '#f87171', schulart: '#a78bfa', berlin: '#22d3ee',
       tipBg: 'rgba(46,51,57,.98)', tipBorder: 'rgba(255,255,255,.16)',
       tipFg: '#eef1f4'
@@ -724,15 +767,36 @@ return Plotly;
 
   var restyleTimer = null;
 
+  // Reihenfolge der Auswahl = Reihenfolge der Farben. Die Menge behaelt die
+  // Einfuegereihenfolge, deshalb genuegt die Position darin: faellt eine Schule
+  // weg, ruecken die folgenden Farben nach.
+  function hlRank(id) {
+    var r = -1, i = 0;
+    S.highlighted.forEach(function (x) {
+      if (r >= 0) return;
+      if (x === id) r = i;
+      i++;
+    });
+    return r;
+  }
+
+  // null = nicht hervorgehoben; ab PICK_MAX+1 gibt es keine eigenen Farben mehr
+  function hlColor(id, P) {
+    var r = hlRank(id);
+    if (r < 0) return null;
+    return S.highlighted.size <= PICK_MAX ? P.pick[r] : P.schoolHi;
+  }
+
   function applyStyles(P) {
     P = P || pal();
     var hover = S.legendHover || S.hoverSchool;
     var vis = [], color = [], width = [], op = [];
     SCHULEN.forEach(function (s) {
       var on = !S.hidden.has(s.id);
-      var hi = S.highlighted.has(s.id) || hover === s.id;
+      var sel = hlColor(s.id, P);
+      var hi = sel !== null || hover === s.id;
       vis.push(on ? true : false);
-      color.push(hi ? P.schoolHi : P.school);
+      color.push(sel !== null ? sel : (hi ? P.schoolHi : P.school));
       width.push(hi ? 2.4 : 1);
       op.push(!on ? 0 : (hi ? 1 : (hover ? 0.12 : 0.45)));
     });
@@ -742,7 +806,7 @@ return Plotly;
       'line.width': width,
       opacity: op
     }, I_SCHOOLS);
-    syncLegend();
+    syncLegend(P);
   }
 
   function applyRefVisibility() {
@@ -838,6 +902,8 @@ return Plotly;
         '<div class="row sch' + (off ? ' off' : '') + (hl ? ' hl' : '') + '" data-id="' + s.id + '">' +
         '<span class="cb" role="checkbox" tabindex="0" aria-checked="' + (off ? 'false' : 'true') +
         '" aria-label="Sichtbarkeit"></span>' +
+        // Chip-Spalte ist immer da (kein Layoutsprung), sichtbar nur bei Auswahl
+        '<span class="sw hl-sw" aria-hidden="true"></span>' +
         '<span class="txt"><span class="nm">' + esc(s.label || s.name) + '</span>' +
         '<span class="bs">' + esc(s.sub || '') + '</span></span>' +
         '<span class="vv">' + fmt(latest(s.v)) + '</span></div>'
@@ -848,7 +914,8 @@ return Plotly;
     syncLegend();
   }
 
-  function syncLegend() {
+  function syncLegend(P) {
+    P = P || pal();
     var hover = S.legendHover;
     var rows = listEl.querySelectorAll('.row.sch');
     var sichtbar = 0;
@@ -856,8 +923,14 @@ return Plotly;
       var id = el.dataset.id;
       var off = S.hidden.has(id);
       if (!off) sichtbar++;
-      el.classList.toggle('hl', S.highlighted.has(id) || hover === id);
+      var c = hlColor(id, P);
+      el.classList.toggle('hl', c !== null || hover === id);
       el.classList.toggle('off', off);
+      // Chip und Zeilenfarbe folgen der Auswahl; Vorschau (Hover) bleibt blau.
+      if (c) el.style.setProperty('--hl', c);
+      else el.style.removeProperty('--hl');
+      var sw = el.querySelector('.sw.hl-sw');
+      if (sw) sw.style.background = c || '';
       var cb = el.querySelector('.cb');
       if (cb) cb.setAttribute('aria-checked', off ? 'false' : 'true');
     });
@@ -1064,12 +1137,30 @@ return Plotly;
   var EXPORT_SUB = D.meta.metrik + ' · ' + YEARS[0] + ' bis ' + YEARS[N - 1] +
     ' · ' + NC + ' Schulen · Quelle: Berliner Schulverzeichnis';
   function exportNote() {
+    var n = S.highlighted.size;
     return 'Datenstand ' + D.meta.stand +
       ' · Werte in % des Unterrichtsbedarfs · n = Schulen mit Wert' +
+      (n > PICK_MAX ? ' · ' + n + ' Schulen hervorgehoben (alle in einer Farbe)' : '') +
       (S.skala === 'robust' ? ' · Skala 0–' + yCap + ' %' : '');
   }
 
   var EXPORT_TOP = 62, EXPORT_BOTTOM = 76;
+
+  // Die waagerechte Bild-Legende bricht je nach Namenslaenge unterschiedlich
+  // um. Statt das zu raten, wird sie nach dem Rendern gemessen und der
+  // Fussraum danach bemessen – sonst ueberdeckt sie die Datenstand-Zeile.
+  function legendeNachziehen() {
+    var lg = gd.querySelector('g.legend');
+    var lh = lg ? lg.getBoundingClientRect().height : 18;
+    var h = wrap.getBoundingClientRect().height || 340;
+    var rand = EXPORT_BOTTOM + Math.max(0, lh - 18);
+    var plotH = Math.max(80, h - EXPORT_TOP - rand);
+    return Plotly.relayout(gd, {
+      'margin.b': rand,
+      'legend.y': -10 / plotH,
+      'annotations[0].y': -(10 + lh + 12) / plotH
+    });
+  }
 
   function noteAnno(text, y, color) {
     return {
@@ -1090,6 +1181,14 @@ return Plotly;
     Plotly.restyle(gd, { 'line.color': [L.median, L.schulart, L.berlin] },
       [I_MEDIAN, I_SCHULART, I_BERLIN]);
     applyStyles(L);
+    // Die Bild-Farben sollen nicht in die sichtbare Legende lecken
+    syncLegend(pal());
+
+    // Bild-Legende: die hervorgehobenen Schulen in ihrer Farbe. Ab PICK_MAX+1
+    // sind alle blau – dann bleibt es bei der generischen Referenz-Legende.
+    var auswahl = [];
+    S.highlighted.forEach(function (id) { auswahl.push(id); });
+    var mitSchulen = auswahl.length > 0 && auswahl.length <= PICK_MAX;
 
     // Pixel-Abstände in Papier-Einheiten umrechnen (1 = Oberkante Plotfläche)
     var h = wrap.getBoundingClientRect().height || 340;
@@ -1112,14 +1211,12 @@ return Plotly;
       }
     ];
 
-    // Ist genau eine Schule hervorgehoben, bekommt sie im Bild einen
-    // Legendeneintrag; bei mehreren bleibt die Legende bei den Referenzen.
-    var eine = SCHULEN.filter(function (s) {
-      return S.highlighted.has(s.id) && !S.hidden.has(s.id);
-    });
-    var einzelne = eine.length === 1 ? eine[0] : null;
+    // Jede hervorgehobene Schule bekommt einen Legendeneintrag in ihrer Farbe
+    // (der Trace-Name ist der Schulanzeigename); sonst nur die Referenzen.
     Plotly.restyle(gd, {
-      showlegend: SCHULEN.map(function (s) { return s === einzelne; })
+      showlegend: SCHULEN.map(function (s) {
+        return mitSchulen && auswahl.indexOf(s.id) >= 0;
+      })
     }, I_SCHOOLS);
 
     Plotly.relayout(gd, Object.assign(upd, {
@@ -1131,29 +1228,29 @@ return Plotly;
       'legend.orientation': 'h',
       'legend.font': { size: 11, color: '#57606a' },
       'legend.bgcolor': 'rgba(255,255,255,0)'
-    })).then(fn).then(function () {
-      Plotly.restyle(gd, {
-        showlegend: SCHULEN.map(function () { return false; })
-      }, I_SCHOOLS);
-      Plotly.relayout(gd, {
-        'margin.t': 8,
-        'annotations': [noteAnno(quelleText(), -0.105, pal().ann)],
-        'showlegend': false
+    }))
+      .then(legendeNachziehen)
+      .then(fn)
+      .then(zuruecksetzen)
+      .catch(function (err) {
+        // Layout zurücksetzen und den Fehler sichtbar machen, statt still nichts zu tun
+        zuruecksetzen();
+        window.alert('Bild-Export fehlgeschlagen: ' + (err && err.message ? err.message : err));
       });
-      applyTheme();
-    }).catch(function (err) {
-      // Layout zurücksetzen und den Fehler sichtbar machen, statt still nichts zu tun
-      Plotly.restyle(gd, {
-        showlegend: SCHULEN.map(function () { return false; })
-      }, I_SCHOOLS);
-      Plotly.relayout(gd, {
-        'margin.t': 8,
-        'annotations': [noteAnno(quelleText(), -0.105, pal().ann)],
-        'showlegend': false
-      });
-      applyTheme();
-      window.alert('Bild-Export fehlgeschlagen: ' + (err && err.message ? err.message : err));
+  }
+
+  // Live-Layout wiederherstellen (auch margin.b, das der Export vergroessert)
+  function zuruecksetzen() {
+    Plotly.restyle(gd, {
+      showlegend: SCHULEN.map(function () { return false; })
+    }, I_SCHOOLS);
+    Plotly.relayout(gd, {
+      'margin.t': 8,
+      'margin.b': 64,
+      'annotations': [noteAnno(quelleText(), -0.105, pal().ann)],
+      'showlegend': false
     });
+    applyTheme();
   }
 
   function exportPng() {

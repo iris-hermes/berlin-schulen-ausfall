@@ -32,10 +32,12 @@
       <p class="hint" id="hint">
         <span class="d-only">Zeiger über eine Linie → Werte. In der Legende:
         <b>Hover</b> hebt hervor, <b>Klick</b> heftet die Hervorhebung fest,
-        das <b>Häkchen</b> blendet die Schule aus.</span>
+        das <b>Häkchen</b> blendet die Schule aus. Bis zu fünf hervorgehobene
+        Schulen tragen eigene Farben, ab der sechsten sind alle blau.</span>
         <span class="m-only">Linie antippen oder Finger waagerecht ziehen → Werte.
         Legende: <b>Tipp</b> hebt eine Schule dauerhaft hervor (die anderen bleiben grau),
-        das <b>Häkchen</b> blendet sie aus.</span>
+        das <b>Häkchen</b> blendet sie aus. Bis zu fünf hervorgehobene Schulen tragen
+        eigene Farben, ab der sechsten sind alle blau.</span>
       </p>
       <div class="acts">
         <button type="button" id="skala" hidden>Skala</button>
@@ -75,6 +77,9 @@ window.__DATA__ = {{DATA}};
 </script>
 <script>
 {{PLOTLY}}
+</script>
+<script>
+{{PALETTE}}
 </script>
 <script>
 {{APP}}
