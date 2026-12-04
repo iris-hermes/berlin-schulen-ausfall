@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Baut aus der Scrape-CSV eine einzelne, self-contained HTML-Datei.
 
-    python3 build.py --schulart Gemeinschaftsschule --out dist/index.html
+    python3 build.py --schulart Gemeinschaftsschule --out dist/gemeinschaftsschulen.html
     python3 build.py --schulart Gymnasien            --out dist/gymnasien.html
     python3 build.py --modus uebersicht              --out dist/uebersicht.html
 """
@@ -25,7 +25,7 @@ METRIKEN = {
 
 # Seiten der Veroeffentlichung: (Datei, Name in der Navigation)
 SEITEN = [
-    ("index.html", "Gemeinschaftsschulen"),
+    ("gemeinschaftsschulen.html", "Gemeinschaftsschulen"),
     ("gymnasien.html", "Gymnasien"),
     ("uebersicht.html", "Alle Schularten"),
 ]
@@ -372,7 +372,7 @@ def de_datum(iso):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--csv", default=os.path.join(HIER, "data", "vertretungen-alle.csv"))
-    ap.add_argument("--out", default=os.path.join(HIER, "dist", "index.html"))
+    ap.add_argument("--out", default=os.path.join(HIER, "dist", "gemeinschaftsschulen.html"))
     ap.add_argument("--schulart", default="Gemeinschaftsschule")
     ap.add_argument("--metrik", default="ausfall_pct", choices=list(METRIKEN))
     ap.add_argument("--modus", default="schule", choices=["schule", "uebersicht"])
