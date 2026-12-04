@@ -28,6 +28,7 @@ dist/vertretungen-*.csv       die Daten der jeweiligen Seite für den Download-L
 src/template.html             HTML-Gerüst der Schulseiten (Platzhalter)
 src/template-uebersicht.html  HTML-Gerüst der Übersichtsseite
 src/style.css                 Styles, Hell/Dunkel über prefers-color-scheme
+src/palette.js                Farben der Hervorhebung (5 je Hell/Dunkel), von beiden Apps genutzt
 src/app.js                    Diagramm, Legende, Interaktion, Export (Schulseiten)
 src/app-uebersicht.js         dasselbe für die Übersichtsseite (Paare statt Schulen)
 vendor/plotly-basic.min.js    Plotly (basic build, lokal – kein CDN)
@@ -80,7 +81,7 @@ Der `basic`-Build (~1,2 MB) reicht für Linien-, Hover- und Export-Funktionen.
 Der volle Build wäre ~3,5 MB – für eine Seite, die auch per Link auf dem Handy
 geöffnet wird, unnötig.
 
-## Die Übersichtsseite: warum nur eine Schulart farbig ist
+## Die Übersichtsseite: warum nur wenige Schularten farbig sind
 
 15 Schularten mit Daten ergeben 15 Linienpaare. Alle gleichzeitig in 15 Farben
 zu zeichnen ist nicht lesbar – 30 Linien überlagern sich, und keine Palette der
@@ -90,9 +91,10 @@ Welt hält 15 Farben in einem Diagramm auseinander. Deshalb:
   eines Paares ist die Strichart: durchgezogen = amtlicher Wert der Schulart,
   gestrichelt = Median ihrer Schulen. Weil das Paar dieselbe Farbe trägt,
   gehört es sichtbar zusammen.
-- **Genau ein Paar ist farbig** – das, über dessen Legendenzeile der Zeiger
-  steht (Vorschau) oder das angeklickt wurde (bleibt). Alle anderen blenden
-  dabei weiter ab. So ist immer nur eine Farbe im Spiel.
+- **Höchstens fünf Paare sind farbig** – die angeklickten (bleiben) oder das,
+  über dessen Legendenzeile der Zeiger steht (Vorschau). Alle anderen blenden
+  dabei weiter ab. Ab dem sechsten Paar sind alle ausgewählten blau: mehr als
+  fünf Farben lassen sich in einem Diagramm nicht mehr zuordnen.
 - **Die Legende ist die Rangliste**: je Schulart der aktuelle Median (fett),
   der amtliche Wert (klein darunter), die Gruppenzugehörigkeit und die Zahl der
   Schulen. Sortiert nach Wert oder A–Z, Reihenfolge im Diagramm kommt aus
@@ -106,8 +108,9 @@ den es geht), zwei getrennte Diagramme (zwei Achsen, zwei Bildhälften) und
 kleine Vielfache in 15 Feldern (lesbar, aber auf dem Handy eine sehr lange
 Spalte und viel Code für wenig Zusatznutzen).
 
-Im Bild-Export steht die Legende für das hervorgehobene Paar; ohne Hervorhebung
-für ein Musterpaar mit allgemeiner Beschriftung.
+Im Bild-Export steht die Legende für jedes hervorgehobene Paar (bis fünf, je in
+seiner Farbe); ohne Hervorhebung oder ab dem sechsten Paar für ein Musterpaar
+mit allgemeiner Beschriftung.
 
 ## Bedienung
 
@@ -122,9 +125,15 @@ Jede Schule hat genau drei Zustände:
 
 | Zustand | Darstellung | So setzt man ihn |
 |---|---|---|
-| hervorgehoben | blaue Linie, Eintrag in der Legende blau | Klick auf die Zeile (Mobil: Tipp) |
+| hervorgehoben | eigene Farbe, Chip in der Legende in derselben Farbe | Klick auf die Zeile (Mobil: Tipp) |
 | grau | dünne graue Linie | Ausgangszustand |
 | ausgeblendet | Zeile durchgestrichen, Linie weg | Häkchen in der Zeile entfernen |
+
+Die Farben folgen der **Reihenfolge der Auswahl**: die erste hervorgehobene
+Schule ist blau, dann Orange, Grün, Pink, Ocker. Fällt eine weg, rücken die
+folgenden nach. Ab der **sechsten** Schule sind alle hervorgehobenen blau –
+sechs Farben in einem Liniendiagramm sind nicht mehr zuzuordnen. Dieselbe
+Regel gilt auf der Übersichtsseite.
 
 | Desktop | Mobil |
 |---|---|
@@ -136,22 +145,23 @@ Jede Schule hat genau drei Zustände:
 | „Alle" → alles zurücksetzen | „Alle" |
 
 Die Hervorhebung ist ein Zustand, kein Hover: sie bleibt beim Herunterladen des
-Bildes erhalten. Ist genau **eine** Schule hervorgehoben, erscheint sie im
-Bild zusätzlich als Legendeneintrag; bei mehreren bewusst nicht, weil die
-Zuordnung ohne eigene Farbe nicht lesbar wäre (siehe Idee unten).
+Bildes erhalten. Jede hervorgehobene Schule erscheint im Bild zusätzlich als
+Legendeneintrag in ihrer Farbe – bis zu fünf, denn ab der sechsten sind alle
+blau und die Zuordnung wäre nicht mehr lesbar.
 
 ### Übersichtsseite
 
 | Desktop | Mobil |
 |---|---|
 | Hover in der Legende → Paar tritt farbig hervor | – |
-| Klick in die Zeile → Paar bleibt farbig | Tipp auf die Zeile |
+| Klick in die Zeile → Paar bleibt farbig (mehrere möglich) | Tipp auf die Zeile |
 | Häkchen → Paar ausblenden | dito |
 | Häkchen bei „Schularten (n)" → alle ein-/ausblenden | dito |
 | Sortierung „Wert ↓" / „A–Z" | dito |
 
 Die Hervorhebung steht im URL-Fragment: `uebersicht.html#a=ISS` öffnet die
-Seite mit hervorgehobener Schulart.
+Seite mit einer hervorgehobenen Schulart, `uebersicht.html#a=ISS,Gymnasien`
+mit zweien – die Reihenfolge im Fragment bestimmt die Farben.
 
 ### Gemeinsam
 
@@ -175,13 +185,26 @@ die gewählte Skala in der Fußzeile. Liegt der größte Wert nur wenig über de
 Grenze (weniger als ein Viertel), wird gar nicht beschnitten – die
 Gemeinschaftsschulen-Seite bleibt dadurch unverändert.
 
-## Offene Idee: mehrere Schulen unterscheidbar hervorheben
+## Farben der Hervorhebung
 
-Aktuell werden alle hervorgehobenen Schulen gleich blau gezeichnet. Für mehr
-als eine Schule wäre eine feste Palette (max. 5, danach ist es nicht mehr
-lesbar) sinnvoll: die erste hervorgehobene Schule blau, dann Rot, Violett,
-Grün, Orange – in Legende und Bild identisch, mit einem Hinweis beim Versuch,
-die sechste hinzuzunehmen. Noch nicht umgesetzt.
+`src/palette.js` hält fünf Farben je Hell- und Dunkelmodus, `max` ist die
+Grenze, ab der alle Hervorhebungen blau werden. Platz 1 ist bewusst die
+Akzentfarbe: eine einzelne Hervorhebung sieht damit aus wie vor der Farbwahl,
+und der Rückfall ab dem sechsten Element nutzt dieselbe Farbe.
+
+Rot, Violett und Petrol fehlen in der Palette, weil sie auf den Schulseiten
+schon an Median, Schulart- und Berlin-Referenz vergeben sind. Schwächstes
+Paar ist Ocker/Orange (hell) bzw. Gelb/Orange (dunkel) – liegt das zu dicht
+beieinander, dort zuerst nachjustieren.
+
+Die Farbe hängt an der Reihenfolge der Auswahl, nicht am Element: dieselbe URL
+ergibt dadurch immer dieselben Farben. Legende, Diagramm und Bild-Export lesen
+die Farbe aus derselben Funktion (`hlColor` bzw. `selColor`), können also nicht
+auseinanderlaufen.
+
+Die Bild-Legende wächst mit: nach dem Rendern wird ihre tatsächliche Höhe
+gemessen und der Fußraum danach bemessen (`legendeNachziehen`), damit sie die
+Datenstand-Zeile nicht überdeckt.
 
 ## Veröffentlichen (GitHub Pages, neutrale Organisation)
 
@@ -343,6 +366,13 @@ und pushen; der Deploy-Schritt läuft trotzdem.
   der Neuaufbau der Linien löst `plotly_unhover` aus, die Hervorhebung ist
   sofort wieder weg. Auf den Schulseiten wird beim Chart-Hover deshalb nur die
   Legende synchronisiert, in der Übersicht färbt ausschließlich die Legende.
+- **Die Höhe der waagerechten Bild-Legende ist nicht vorhersagbar**: Plotly
+  bricht nach eigener Breitenrechnung um, eine Schätzung aus der Namenslänge
+  liegt daneben. Der Export misst deshalb nach dem ersten Rendern die
+  tatsächliche Legendenhöhe (`g.legend`) und setzt `margin.b` und die
+  Datenstand-Zeile in einem zweiten Durchgang nach. Beim Zurücksetzen muss
+  `margin.b` wieder auf 64 – sonst bleibt der Fußraum nach einem Export
+  vergrößert.
 - `git ls-remote` und Downloads: Chrome blockiert mehrere automatische
   Downloads hintereinander – beim Testen des Exports einen nach dem anderen
   auslösen.
