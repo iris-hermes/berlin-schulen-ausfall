@@ -42,9 +42,11 @@
   var sortEl = document.getElementById('sort');
   var resetBtn = document.getElementById('reset');
 
+  // Drei Zustaende je Schule: hervorgehoben (blau), grau, ausgeblendet.
+  // legendHover/hoverSchool sind nur Vorschau und werden nicht gespeichert.
   var S = {
     hidden: new Set(),
-    isolated: null,
+    highlighted: new Set(),
     legendHover: null,
     hoverSchool: null,
     show: { median: true, schulart: true, berlin: true }
@@ -73,7 +75,7 @@
     return YEARS.map(function (jahr, i) {
       var v = s.v[i], prev = i > 0 ? s.v[i - 1] : null;
       return [
-        esc(s.name) + (s.bsn ? ' <span style="opacity:.6">' + esc(s.bsn) + '</span>' : ''),
+        esc(s.label || s.name) + (s.sub ? ' <span style="opacity:.6">' + esc(s.sub) + '</span>' : ''),
         fmt(v),
         v != null && prev != null ? fmtPp(v - prev) : '',
         fmt(D.refs.schulart[i]),
@@ -107,7 +109,7 @@
 
   var traces = SCHULEN.map(function (s) {
     return {
-      type: 'scatter', mode: 'lines', name: s.name,
+      type: 'scatter', mode: 'lines', name: s.label || s.name,
       x: YEARS, y: s.v, connectgaps: false,
       line: { color: pal().school, width: 1, shape: 'spline', smoothing: 0.4 },
       opacity: 0.45,
@@ -229,15 +231,15 @@
 
   function applyStyles(P) {
     P = P || pal();
-    var focus = S.isolated || S.legendHover || S.hoverSchool;
+    var hover = S.legendHover || S.hoverSchool;
     var vis = [], color = [], width = [], op = [];
     SCHULEN.forEach(function (s) {
-      var on = !S.hidden.has(s.id) && (!S.isolated || S.isolated === s.id);
-      var hi = focus === s.id;
+      var on = !S.hidden.has(s.id);
+      var hi = S.highlighted.has(s.id) || hover === s.id;
       vis.push(on ? true : false);
       color.push(hi ? P.schoolHi : P.school);
-      width.push(hi ? 2.6 : 1);
-      op.push(hi ? 1 : (focus ? 0.10 : 0.45));
+      width.push(hi ? 2.4 : 1);
+      op.push(!on ? 0 : (hi ? 1 : (hover ? 0.12 : 0.45)));
     });
     Plotly.restyle(gd, {
       visible: vis,
@@ -313,31 +315,36 @@
     parts.push('<div class="lg-group">Referenzlinien</div>');
     REFS.forEach(function (r) { parts.push(refRow(r)); });
 
+    // Reihenfolge kommt aus build.py (nach Anzeigename sortiert) – dieselbe
+    // Reihenfolge wie die Traces im Diagramm; nur "Wert" sortiert hier um.
     var schulen = SCHULEN.slice();
-    schulen.sort(function (a, b) {
-      if (mode === 'wert') {
+    if (mode === 'wert') {
+      schulen.sort(function (a, b) {
         var va = latest(a.v), vb = latest(b.v);
         if (va == null) return 1;
         if (vb == null) return -1;
         return vb - va;
-      }
-      return a.name.localeCompare(b.name, 'de');
-    });
+      });
+    }
     if (q) {
       schulen = schulen.filter(function (s) {
         return (s.name + ' ' + (s.bsn || '') + ' ' + (s.bezirk || '')).toLowerCase().indexOf(q) >= 0;
       });
     }
 
-    parts.push('<div class="lg-group">Schulen (' + schulen.length + ')</div>');
+    parts.push('<div class="lg-group lg-sch">' +
+      '<span class="cb all" role="checkbox" tabindex="0" aria-checked="true" ' +
+      'aria-label="Alle Schulen ein- oder ausblenden" title="Alle ein-/ausblenden"></span>' +
+      'Schulen (' + schulen.length + ')</div>');
     schulen.forEach(function (s) {
       var off = S.hidden.has(s.id);
+      var hl = S.highlighted.has(s.id);
       parts.push(
-        '<div class="row sch' + (off ? ' off' : '') + '" data-id="' + s.id + '">' +
-        '<input type="checkbox" ' + (off ? '' : 'checked') + ' tabindex="-1" aria-label="Sichtbarkeit">' +
-        '<span class="txt"><span class="nm">' + esc(s.name) + '</span>' +
-        '<span class="bs">' + esc(s.bsn || '') + (s.bezirk ? ' · ' + esc(s.bezirk) : '') +
-        '</span></span>' +
+        '<div class="row sch' + (off ? ' off' : '') + (hl ? ' hl' : '') + '" data-id="' + s.id + '">' +
+        '<span class="cb" role="checkbox" tabindex="0" aria-checked="' + (off ? 'false' : 'true') +
+        '" aria-label="Sichtbarkeit"></span>' +
+        '<span class="txt"><span class="nm">' + esc(s.label || s.name) + '</span>' +
+        '<span class="bs">' + esc(s.sub || '') + '</span></span>' +
         '<span class="vv">' + fmt(latest(s.v)) + '</span></div>'
       );
     });
@@ -347,16 +354,23 @@
   }
 
   function syncLegend() {
-    var focus = S.isolated || S.legendHover || S.hoverSchool;
-    Array.prototype.forEach.call(listEl.querySelectorAll('.row.sch'), function (el) {
+    var hover = S.legendHover;
+    var rows = listEl.querySelectorAll('.row.sch');
+    var sichtbar = 0;
+    Array.prototype.forEach.call(rows, function (el) {
       var id = el.dataset.id;
       var off = S.hidden.has(id);
-      el.classList.toggle('hl', focus != null && id === focus);
-      el.classList.toggle('iso', S.isolated === id);
+      if (!off) sichtbar++;
+      el.classList.toggle('hl', S.highlighted.has(id) || hover === id);
       el.classList.toggle('off', off);
-      var cb = el.querySelector('input[type=checkbox]');
-      if (cb) cb.checked = !off;
+      var cb = el.querySelector('.cb');
+      if (cb) cb.setAttribute('aria-checked', off ? 'false' : 'true');
     });
+    var alle = listEl.querySelector('.cb.all');
+    if (alle) {
+      alle.setAttribute('aria-checked',
+        sichtbar === 0 ? 'false' : (sichtbar === rows.length ? 'true' : 'mixed'));
+    }
     Array.prototype.forEach.call(listEl.querySelectorAll('.row.ref'), function (el) {
       el.classList.toggle('off', !S.show[el.dataset.key]);
     });
@@ -387,7 +401,13 @@
       return;
     }
     if (shiftKey) { toggleHidden(row.dataset.id); return; }
-    setIsolated(S.isolated === row.dataset.id ? null : row.dataset.id);
+    toggleHighlight(row.dataset.id);
+  }
+
+  function toggleCb(cb) {
+    if (cb.classList.contains('all')) { toggleAll(); return; }
+    var row = cb.closest('.row');
+    if (row) toggleHidden(row.dataset.id);
   }
 
   // Auf Touch-Geräten ist 'click' nicht verlässlich: Safari bricht die Geste
@@ -399,7 +419,7 @@
   listEl.addEventListener('pointerdown', function (e) {
     touchStart = {
       row: e.target.closest('.row'),
-      onCheckbox: e.target.type === 'checkbox',
+      cb: e.target.closest('.cb'),
       x: e.clientX, y: e.clientY, t: Date.now(), type: e.pointerType
     };
   });
@@ -407,12 +427,19 @@
   listEl.addEventListener('pointerup', function (e) {
     var start = touchStart;
     touchStart = null;
-    if (!start || !start.row || start.type === 'mouse') return;
-    if (start.onCheckbox) return;                     // Häkchen regelt der Browser selbst
-    if (e.target.closest('.row') !== start.row) return;
+    if (!start || start.type === 'mouse') return;
     if (Math.abs(e.clientX - start.x) > 10) return;    // gewischt, nicht getippt
     if (Math.abs(e.clientY - start.y) > 10) return;    // gescrollt
-    if (Date.now() - start.t > 800) return;           // zu langsam für einen Tap
+    if (Date.now() - start.t > 800) return;            // zu langsam für einen Tap
+
+    var cb = e.target.closest('.cb');
+    if (start.cb && cb === start.cb) {                 // Häkchen
+      suppressClick = true;
+      setTimeout(function () { suppressClick = false; }, 500);
+      toggleCb(cb);
+      return;
+    }
+    if (!start.row || e.target.closest('.row') !== start.row) return;
 
     suppressClick = true;
     setTimeout(function () { suppressClick = false; }, 500);
@@ -422,45 +449,70 @@
   listEl.addEventListener('pointercancel', function () { touchStart = null; });
 
   listEl.addEventListener('click', function (e) {
+    var cb = e.target.closest('.cb');
+    if (cb) { e.preventDefault(); toggleCb(cb); return; }
+
     var row = e.target.closest('.row');
     if (!row) return;
 
-    // Häkchen: Sichtbarkeit umschalten (Desktop und Touch)
-    if (e.target.type === 'checkbox') {
-      toggleHidden(row.dataset.id);
-      return;
-    }
     // Auf Touch bereits per pointerup erledigt
     if (suppressClick) { e.preventDefault(); return; }
 
     activateRow(row, e.shiftKey);
   });
 
-  function toggleHidden(id) {
-    if (S.hidden.has(id)) S.hidden.delete(id); else S.hidden.add(id);
-    if (S.isolated === id && S.hidden.has(id)) S.isolated = null;
+  // Tastaturbedienung der Häkchen
+  listEl.addEventListener('keydown', function (e) {
+    var cb = e.target.closest('.cb');
+    if (!cb) return;
+    if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggleCb(cb); }
+  });
+
+  function toggleHighlight(id) {
+    if (S.highlighted.has(id)) {
+      S.highlighted.delete(id);
+    } else {
+      S.highlighted.add(id);
+      S.hidden.delete(id);          // hervorgehoben und ausgeblendet schliessen sich aus
+    }
     applyStyles();
+    updateHash();
   }
 
-  function setIsolated(id) {
-    S.isolated = id;
-    if (id) S.hidden.delete(id);
-    S.hoverSchool = null;
-    applyStyles();
-    if (id) {
-      var s = SCHULEN.filter(function (x) { return x.id === id; })[0];
-      var focusId = s ? s.id : null;
-      Array.prototype.forEach.call(listEl.querySelectorAll('.row.sch'), function (el) {
-        el.classList.toggle('hl', el.dataset.id === focusId);
-      });
+  function toggleHidden(id) {
+    if (S.hidden.has(id)) {
+      S.hidden.delete(id);
+    } else {
+      S.hidden.add(id);
+      S.highlighted.delete(id);
     }
+    applyStyles();
+    updateHash();
+  }
+
+  // true = einblenden, false = ausblenden
+  function setAllHidden(hide) {
+    SCHULEN.forEach(function (s) {
+      if (hide) { S.hidden.add(s.id); S.highlighted.delete(s.id); }
+      else { S.hidden.delete(s.id); }
+    });
+    applyStyles();
+    updateHash();
+  }
+
+  // Sammelschalter: sind welche sichtbar -> alle aus, sonst alle an
+  function toggleAll() {
+    var einigeSichtbar = SCHULEN.some(function (s) { return !S.hidden.has(s.id); });
+    setAllHidden(einigeSichtbar);
+  }
+
+  function updateHash() {
     try {
-      if (id) {
-        var s2 = SCHULEN.filter(function (x) { return x.id === id; })[0];
-        history.replaceState(null, '', '#s=' + (s2 ? s2.bsn : ''));
-      } else {
-        history.replaceState(null, '', location.pathname + location.search);
-      }
+      var bsns = SCHULEN.filter(function (s) { return S.highlighted.has(s.id); })
+        .map(function (s) { return s.bsn; })
+        .filter(Boolean);
+      if (bsns.length) history.replaceState(null, '', '#s=' + bsns.join(','));
+      else history.replaceState(null, '', location.pathname + location.search);
     } catch (err) { /* file:// */ }
   }
 
@@ -468,7 +520,7 @@
   sortEl.addEventListener('change', buildLegend);
   resetBtn.addEventListener('click', function () {
     S.hidden.clear();
-    S.isolated = null;
+    S.highlighted.clear();
     S.legendHover = null;
     searchEl.value = '';
     Object.keys(S.show).forEach(function (k) { S.show[k] = true; });
@@ -519,7 +571,7 @@
   var EXPORT_NOTE = 'Datenstand ' + D.meta.stand +
     ' · Werte in % des Unterrichtsbedarfs · n = Schulen mit Wert';
 
-  var EXPORT_TOP = 62, EXPORT_BOTTOM = 64;
+  var EXPORT_TOP = 62, EXPORT_BOTTOM = 76;
 
   function noteAnno(text, y, color) {
     return {
@@ -546,7 +598,7 @@
     var plotH = Math.max(80, h - EXPORT_TOP - EXPORT_BOTTOM);
 
     var kopf = [
-      noteAnno(EXPORT_NOTE, -34 / plotH, L.ann),
+      noteAnno(EXPORT_NOTE, -46 / plotH, L.ann),
       noteAnno('', -0.105, L.ann),
       {
         xref: 'paper', yref: 'paper', x: 0, y: 1 + (EXPORT_TOP - 8) / plotH,
@@ -562,16 +614,29 @@
       }
     ];
 
+    // Ist genau eine Schule hervorgehoben, bekommt sie im Bild einen
+    // Legendeneintrag; bei mehreren bleibt die Legende bei den Referenzen.
+    var eine = SCHULEN.filter(function (s) {
+      return S.highlighted.has(s.id) && !S.hidden.has(s.id);
+    });
+    var einzelne = eine.length === 1 ? eine[0] : null;
+    Plotly.restyle(gd, {
+      showlegend: SCHULEN.map(function (s) { return s === einzelne; })
+    }, I_SCHOOLS);
+
     Plotly.relayout(gd, Object.assign(upd, {
       'margin.t': EXPORT_TOP,
       'annotations': kopf,
       'showlegend': true,
       'legend.x': 0, 'legend.xanchor': 'left',
-      'legend.y': -12 / plotH, 'legend.yanchor': 'top',
+      'legend.y': -10 / plotH, 'legend.yanchor': 'top',
       'legend.orientation': 'h',
       'legend.font': { size: 11, color: '#57606a' },
       'legend.bgcolor': 'rgba(255,255,255,0)'
     })).then(fn).then(function () {
+      Plotly.restyle(gd, {
+        showlegend: SCHULEN.map(function () { return false; })
+      }, I_SCHOOLS);
       Plotly.relayout(gd, {
         'margin.t': 8,
         'annotations': [noteAnno(quelleText(), -0.105, pal().ann)],
@@ -580,6 +645,9 @@
       applyTheme();
     }).catch(function (err) {
       // Layout zurücksetzen und den Fehler sichtbar machen, statt still nichts zu tun
+      Plotly.restyle(gd, {
+        showlegend: SCHULEN.map(function () { return false; })
+      }, I_SCHOOLS);
       Plotly.relayout(gd, {
         'margin.t': 8,
         'annotations': [noteAnno(quelleText(), -0.105, pal().ann)],
@@ -689,11 +757,12 @@
     Plotly.newPlot(gd, traces, layout, config).then(function () {
       applyRefVisibility();
       applyStyles();
-      var m = /(?:^|[#&])s=([0-9A-Za-z]+)/.exec(location.hash || '');
+      var m = /(?:^|[#&])s=([0-9A-Za-z,]+)/.exec(location.hash || '');
       if (m) {
         for (var i = 0; i < SCHULEN.length; i++) {
-          if (SCHULEN[i].bsn === m[1]) { setIsolated(SCHULEN[i].id); break; }
+          if (m[1].split(',').indexOf(SCHULEN[i].bsn) >= 0) S.highlighted.add(SCHULEN[i].id);
         }
+        applyStyles();
       }
       if (window.ResizeObserver) {
         new ResizeObserver(function () { resizePlot(); }).observe(wrap);

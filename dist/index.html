@@ -30,6 +30,7 @@
   --berlin: #0e7490;
   --hover-row: #f2f5f8;
   --iso-row: #eaf1fe;
+  --cb-border: #c9ced4;
   --radius: 10px;
 }
 
@@ -48,6 +49,7 @@
     --berlin: #22d3ee;
     --hover-row: #1e2228;
     --iso-row: #1b2431;
+    --cb-border: #3a4048;
   }
 }
 
@@ -210,6 +212,9 @@ main {
 #legend .lg-body { overflow-y: auto; overscroll-behavior: contain; padding: 4px 0 10px; }
 
 .lg-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   padding: 10px 13px 3px;
   font-size: 11px;
   letter-spacing: .6px;
@@ -220,7 +225,7 @@ main {
 
 .row {
   display: grid;
-  grid-template-columns: 16px minmax(0, 1fr) auto;
+  grid-template-columns: 18px minmax(0, 1fr) auto;
   align-items: center;
   gap: 8px;
   padding: 6px 13px;
@@ -236,8 +241,9 @@ main {
   .row.sch:hover { background: transparent; border-left-color: transparent; }
 }
 
-.row.sch:hover, .row.sch.hl { background: var(--hover-row); border-left-color: var(--accent); }
-.row.sch.iso { background: var(--iso-row); border-left-color: var(--accent); }
+.row.sch:hover { background: var(--hover-row); border-left-color: var(--accent); }
+.row.sch.hl { background: var(--iso-row); border-left-color: var(--accent); }
+.row.sch.hl .nm { color: var(--accent); font-weight: 600; }
 .row.off { opacity: .42; }
 .row.sch.off .nm { text-decoration: line-through; }
 .row.ref.off { opacity: .38; }
@@ -268,7 +274,50 @@ main {
 .row.ref { cursor: pointer; }
 .row.ref .nm { font-size: 13px; font-weight: 500; }
 
-.row input[type=checkbox] { width: 14px; height: 14px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+/* Eigenes Häkchen statt <input type=checkbox>: auf iOS war das native
+   Kästchen nicht zuverlässig antippbar, und der Zustand kommt ohnehin aus JS. */
+.cb {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--cb-border);
+  border-radius: 5px;
+  background: var(--panel);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background .12s ease, border-color .12s ease;
+}
+
+/* größere Trefferfläche, ohne das Layout zu verschieben */
+.cb::before { content: ''; position: absolute; inset: -8px; }
+
+.cb[aria-checked="true"],
+.cb[aria-checked="mixed"] { background: var(--accent); border-color: var(--accent); }
+
+.cb[aria-checked="true"]::after {
+  content: '';
+  width: 9px;
+  height: 5px;
+  border-left: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: rotate(-45deg) translateY(-1px);
+}
+
+.cb[aria-checked="mixed"]::after {
+  content: '';
+  width: 9px;
+  height: 2px;
+  border-radius: 1px;
+  background: #fff;
+}
+
+.cb:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.lg-group .cb { width: 15px; height: 15px; }
 
 /* ---------- Footer ---------- */
 
@@ -298,11 +347,11 @@ footer.foot b { color: var(--ink-2); font-weight: 600; }
     <div class="chart-foot">
       <p class="hint" id="hint">
         <span class="d-only">Zeiger über eine Linie → Werte. In der Legende:
-        <b>Hover</b> hebt die Linie hervor, <b>Klick</b> zeigt nur diese Schule,
-        <kbd>Shift</kbd>+Klick blendet sie aus.</span>
+        <b>Hover</b> hebt hervor, <b>Klick</b> heftet die Hervorhebung fest,
+        das <b>Häkchen</b> blendet die Schule aus.</span>
         <span class="m-only">Linie antippen oder Finger waagerecht ziehen → Werte.
-        Legende: <b>Tipp</b> = nur diese Schule zeigen, <b>Häkchen</b> = Sichtbarkeit
-        umschalten.</span>
+        Legende: <b>Tipp</b> hebt eine Schule dauerhaft hervor (die anderen bleiben grau),
+        das <b>Häkchen</b> blendet sie aus.</span>
       </p>
       <div class="acts">
         <button type="button" data-dl="png">Bild (PNG)</button>
@@ -344,7 +393,7 @@ footer.foot b { color: var(--ink-2); font-weight: 600; }
 </footer>
 
 <script>
-window.__DATA__ = {"meta":{"schulart":"Gemeinschaftsschule","metrik":"Ausfall von Unterricht","jahre":["2010/11","2011/12","2012/13","2013/14","2014/15","2015/16","2016/17","2017/18","2018/19","2019/20","2020/21","2021/22","2022/23","2023/24","2024/25","2025/26"],"stand":"2025/26","erzeugt":"2026-12-04","quelle":"Senatsverwaltung für Bildung, Jugend und Familie – Schulverzeichnis, Schulporträt „Management und Professionalität › Vertretungsunterricht“","quelle_url":"https://www.bildung.berlin.de/Schulverzeichnis/","hinweis":"Alle Werte in Prozent des Unterrichtsbedarfs. Die amtlichen Referenzwerte sind Mittelwerte; der Median ist aus den Einzelschulen berechnet. n = Schulen mit Wert im jeweiligen Jahr.","abgerufen":"2026-12-03T20:20:34+01:00"},"years":["2010/11","2011/12","2012/13","2013/14","2014/15","2015/16","2016/17","2017/18","2018/19","2019/20","2020/21","2021/22","2022/23","2023/24","2024/25","2025/26"],"schools":[{"id":"31333","bsn":"09K10","name":"10. Schule (Gemeinschaftsschule)","bezirk":"Treptow-Köpenick","ortsteil":"Johannisthal","v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,5.2],"rr":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,2.9]},{"id":"31322","bsn":"10K14","name":"14. Schule (Gemeinschaftsschule)","bezirk":"Marzahn-Hellersdorf","ortsteil":"Mahlsdorf","v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,11.8,0.0],"rr":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,3.9,3.8]},{"id":"31201","bsn":"06K11","name":"Anna-Essinger-Gemeinschaftsschule","bezirk":"Steglitz-Zehlendorf","ortsteil":"Lichterfelde","v":[null,null,null,null,null,null,2.2,2.2,3.4,2.9,1.6,3.9,1.9,2.2,1.6,1.3],"rr":[null,null,null,null,null,null,1.8,1.8,1.9,1.7,1.2,2.3,2.6,2.7,2.5,2.4]},{"id":"30124","bsn":"09K02","name":"Anna-Seghers-Schule (Gemeinschaftsschule)","bezirk":"Treptow-Köpenick","ortsteil":"Adlershof","v":[2.6,2.1,2.0,1.2,1.4,2.5,2.6,2.5,1.9,1.3,1.0,2.4,3.0,3.1,3.6,3.3],"rr":[1.8,1.9,2.2,2.0,1.7,1.8,2.5,2.3,2.3,2.1,1.6,2.7,3.3,3.1,3.0,2.9]},{"id":"30405","bsn":"05K05","name":"B.-Traven-Gemeinschaftsschule","bezirk":"Spandau","ortsteil":"Falkenhagener Feld","v":[4.2,1.2,1.7,1.1,1.6,1.4,1.5,1.2,1.5,1.6,0.9,3.4,4.1,2.7,2.4,1.8],"rr":[3.1,2.7,2.7,2.5,2.1,2.0,2.3,2.0,2.0,2.2,1.3,2.3,2.9,2.8,2.5,2.6]},{"id":"30590","bsn":"02K04","name":"Bergmannkiez-Gemeinschaftsschule","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Kreuzberg","v":[1.7,1.5,2.1,2.2,1.7,2.4,2.2,1.5,1.3,1.7,0.0,0.0,2.9,1.6,3.1,4.0],"rr":[2.7,2.2,1.8,1.9,2.0,1.7,2.0,1.8,1.8,1.9,1.4,2.5,3.1,3.9,3.0,3.0]},{"id":"31171","bsn":"12K12","name":"Campus Hannah Höch (Gemeinschaftsschule)","bezirk":"Reinickendorf","ortsteil":"Märkisches Viertel","v":[null,null,null,null,3.7,1.3,1.6,0.5,1.3,2.6,1.4,3.1,4.1,5.0,1.8,1.6],"rr":[null,null,null,null,2.0,2.2,2.4,2.2,2.5,3.2,1.9,2.9,3.4,3.2,3.4,3.1]},{"id":"30588","bsn":"02K02","name":"Carl-von-Ossietzky-Gemeinschaftsschule","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Kreuzberg","v":[null,7.1,3.3,3.6,2.0,3.3,2.8,2.2,2.4,2.2,2.0,6.5,2.3,5.4,5.3,5.6],"rr":[null,2.2,1.8,1.9,2.0,1.7,2.0,1.8,1.8,1.9,1.4,2.5,3.1,3.9,3.0,3.0]},{"id":"30410","bsn":"02K06","name":"Emanuel-Lasker-Schule (Gemeinschaftsschule)","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Friedrichshain","v":[4.0,3.3,3.3,2.9,3.6,2.3,2.0,2.9,2.9,2.3,2.2,2.8,7.2,5.9,7.2,6.4],"rr":[2.7,2.2,1.8,1.9,2.0,1.7,2.0,1.8,1.8,1.9,1.4,2.5,3.1,3.9,3.0,3.0]},{"id":"31109","bsn":"07K12","name":"Friedenauer Gemeinschaftsschule","bezirk":"Tempelhof-Schöneberg","ortsteil":"Schöneberg","v":[null,null,1.3,2.1,1.9,1.6,2.6,2.9,1.5,1.4,0.7,3.3,5.2,8.3,5.3,3.7],"rr":[null,null,2.5,2.4,2.4,2.7,2.6,2.5,2.6,2.5,1.7,2.7,3.1,3.5,3.6,3.6]},{"id":"30052","bsn":"08K06","name":"Fritz-Karsen-Schule (Gemeinschaftsschule)","bezirk":"Neukölln","ortsteil":"Britz","v":[3.7,2.8,2.8,3.3,2.9,2.4,2.9,2.4,3.2,2.9,2.6,3.3,6.1,6.5,6.9,9.5],"rr":[2.6,2.3,2.3,2.5,2.1,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3]},{"id":"31047","bsn":"08K08","name":"Gemeinschaftsschule auf dem Campus Rütli","bezirk":"Neukölln","ortsteil":"Neukölln","v":[1.3,1.5,1.2,1.6,2.3,2.3,2.7,2.3,3.6,3.3,2.4,4.1,2.8,3.5,0.9,0.8],"rr":[2.6,2.3,2.3,2.5,2.1,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3]},{"id":"31187","bsn":"08K13","name":"Gemeinschaftsschule Campus Efeuweg","bezirk":"Neukölln","ortsteil":"Gropiusstadt","v":[null,null,null,null,null,2.3,2.2,0.7,1.0,1.7,1.2,1.5,2.0,4.3,5.2,4.2],"rr":[null,null,null,null,null,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3]},{"id":"31228","bsn":"10K12","name":"Gretel-Bergmann-Gemeinschaftsschule","bezirk":"Marzahn-Hellersdorf","ortsteil":"Marzahn","v":[null,null,null,null,null,null,null,2.4,2.2,3.0,1.4,4.6,7.0,3.5,3.5,2.4],"rr":[null,null,null,null,null,null,null,1.9,1.9,2.0,1.2,2.3,3.4,4.4,3.9,3.8]},{"id":"30643","bsn":"09K09","name":"Grünauer Gemeinschaftsschule","bezirk":"Treptow-Köpenick","ortsteil":"Grünau","v":[0.5,0.3,0.7,1.8,2.0,1.9,2.1,2.7,2.5,2.7,3.1,3.4,4.7,4.2,3.7,3.5],"rr":[1.8,1.9,2.2,2.0,1.7,1.8,2.5,2.3,2.3,2.1,1.6,2.7,3.3,3.1,3.0,2.9]},{"id":"30629","bsn":"11K10","name":"Grüner Campus Malchow (Gemeinschaftsschule)","bezirk":"Lichtenberg","ortsteil":"Malchow","v":[null,0.6,0.5,1.2,2.3,1.5,2.7,1.8,1.5,1.4,1.2,3.4,3.7,4.2,4.5,3.8],"rr":[null,1.5,1.6,1.8,1.9,2.1,2.2,2.3,2.2,2.4,1.5,3.0,3.4,3.2,3.3,3.0]},{"id":"30357","bsn":"01K04","name":"Heinrich-von-Stephan-Gemeinschaftsschule","bezirk":"Mitte","ortsteil":"Moabit","v":[0.9,0.9,2.2,1.0,1.6,3.3,3.5,3.2,3.0,1.3,1.4,10.2,3.6,4.6,3.5,3.5],"rr":[1.9,1.9,1.8,1.8,2.0,2.0,2.2,2.2,2.3,1.9,1.4,3.1,3.0,3.2,2.7,2.6]},{"id":"31181","bsn":"10K11","name":"Marcana-Schule (Gemeinschaftsschule)","bezirk":"Marzahn-Hellersdorf","ortsteil":"Marzahn","v":[null,null,null,null,null,1.2,0.6,0.7,0.8,1.2,3.9,1.6,3.1,11.9,8.4,2.3],"rr":[null,null,null,null,null,2.0,2.3,1.9,1.9,2.0,1.2,2.3,3.4,4.4,3.9,3.8]},{"id":"31188","bsn":"11K12","name":"Paul-und-Charlotte-Kniese-Schule (Gemeinschaftsschule)","bezirk":"Lichtenberg","ortsteil":"Friedrichsfelde","v":[null,null,null,null,null,10.3,6.7,5.1,6.6,5.7,3.1,9.2,14.0,4.1,8.7,7.1],"rr":[null,null,null,null,null,2.1,2.2,2.3,2.2,2.4,1.5,3.0,3.4,3.2,3.3,3.0]},{"id":"30774","bsn":"04K05","name":"Paula-Fürst-Schule (Gemeinschaftsschule)","bezirk":"Charlottenburg-Wilmersdorf","ortsteil":"Charlottenburg","v":[9.4,2.4,2.2,2.2,3.6,3.2,2.5,2.5,2.7,2.9,2.6,2.6,6.3,6.1,5.8,5.3],"rr":[3.0,2.4,2.3,2.3,2.2,2.0,2.3,1.8,1.9,2.1,1.6,2.3,3.6,3.2,3.1,3.1]},{"id":"30116","bsn":"09K07","name":"Sophie-Brahe-Gemeinschaftsschule","bezirk":"Treptow-Köpenick","ortsteil":"Plänterwald","v":[2.6,4.7,3.4,4.0,5.1,4.3,6.8,6.4,7.1,7.4,5.6,9.8,8.5,7.5,7.1,5.1],"rr":[1.8,1.9,2.2,2.0,1.7,1.8,2.5,2.3,2.3,2.1,1.6,2.7,3.3,3.1,3.0,2.9]},{"id":"31338","bsn":"02K11","name":"Temple-Grandin-Schule (Gemeinschaftsschule)","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Friedrichshain","v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,1.5],"rr":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,3.0]},{"id":"30461","bsn":"03K07","name":"Tesla-Schule (Gemeinschaftsschule)","bezirk":"Pankow","ortsteil":"Prenzlauer Berg","v":[1.6,2.8,1.2,1.0,0.5,0.4,0.1,0.0,0.4,0.2,0.0,0.6,8.8,1.2,1.4,5.8],"rr":[2.0,1.9,1.6,1.6,1.6,1.4,1.7,1.8,1.9,1.9,1.4,2.6,2.7,2.7,2.5,2.5]},{"id":"31145","bsn":"01K10","name":"Theodor-Heuss-Gemeinschaftsschule","bezirk":"Mitte","ortsteil":"Moabit","v":[null,null,null,0.3,3.7,0.3,2.0,3.6,2.3,1.9,1.4,8.2,4.1,0.6,1.6,2.8],"rr":[null,null,null,1.8,2.0,2.0,2.2,2.2,2.3,1.9,1.4,3.1,3.0,3.2,2.7,2.6]},{"id":"30053","bsn":"08K01","name":"Walter-Gropius-Schule (Gemeinschaftsschule)","bezirk":"Neukölln","ortsteil":"Gropiusstadt","v":[2.6,2.2,2.8,2.1,1.8,2.5,2.4,2.6,2.3,2.2,1.1,2.6,2.9,2.1,1.5,1.5],"rr":[2.6,2.3,2.3,2.5,2.1,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3]},{"id":"30558","bsn":"03K11","name":"Wilhelm-von-Humboldt-Gemeinschaftsschule","bezirk":"Pankow","ortsteil":"Prenzlauer Berg","v":[0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.5,1.5,0.7,0.5,3.0,3.6,3.2,1.5,1.6],"rr":[2.0,1.9,1.6,1.6,1.6,1.4,1.7,1.8,1.9,1.9,1.4,2.6,2.7,2.7,2.5,2.5]},{"id":"30926","bsn":"10K10","name":"Wolfgang-Amadeus-Mozart-Schule (Gemeinschaftsschule)","bezirk":"Marzahn-Hellersdorf","ortsteil":"Hellersdorf","v":[3.2,1.2,1.7,2.0,1.4,3.6,2.3,0.8,0.8,0.7,0.4,0.4,0.5,0.4,0.9,1.0],"rr":[1.8,1.7,2.0,1.8,2.0,2.0,2.3,1.9,1.9,2.0,1.2,2.3,3.4,4.4,3.9,3.8]}],"agg":{"median":[2.6,1.8,2.0,1.9,2.0,2.3,2.3,2.3,2.2,2.0,1.4,3.3,3.9,4.2,3.6,3.5],"mean":[2.7,2.2,1.9,1.9,2.3,2.5,2.5,2.2,2.4,2.3,1.7,3.9,4.7,4.3,4.3,3.5],"n":[14,16,17,18,19,22,23,24,24,24,24,24,24,24,25,27]},"refs":{"schulart":[2.9,2.7,2.5,2.4,2.3,2.4,2.5,2.3,2.4,2.5,1.8,3.3,3.9,3.8,3.6,3.5],"berlin":[2.3,2.1,2.1,2.1,2.0,2.0,2.2,2.1,2.1,2.2,1.5,2.6,3.1,3.3,3.0,3.0]}};
+window.__DATA__ = {"meta":{"schulart":"Gemeinschaftsschule","metrik":"Ausfall von Unterricht","jahre":["2010/11","2011/12","2012/13","2013/14","2014/15","2015/16","2016/17","2017/18","2018/19","2019/20","2020/21","2021/22","2022/23","2023/24","2024/25","2025/26"],"stand":"2025/26","erzeugt":"2026-12-04","quelle":"Senatsverwaltung für Bildung, Jugend und Familie – Schulverzeichnis, Schulporträt „Management und Professionalität › Vertretungsunterricht“","quelle_url":"https://www.bildung.berlin.de/Schulverzeichnis/","hinweis":"Alle Werte in Prozent des Unterrichtsbedarfs. Die amtlichen Referenzwerte sind Mittelwerte; der Median ist aus den Einzelschulen berechnet. n = Schulen mit Wert im jeweiligen Jahr.","abgerufen":"2026-12-03T20:20:34+01:00"},"years":["2010/11","2011/12","2012/13","2013/14","2014/15","2015/16","2016/17","2017/18","2018/19","2019/20","2020/21","2021/22","2022/23","2023/24","2024/25","2025/26"],"schools":[{"id":"31201","bsn":"06K11","name":"Anna-Essinger-Gemeinschaftsschule","bezirk":"Steglitz-Zehlendorf","ortsteil":"Lichterfelde","v":[null,null,null,null,null,null,2.2,2.2,3.4,2.9,1.6,3.9,1.9,2.2,1.6,1.3],"rr":[null,null,null,null,null,null,1.8,1.8,1.9,1.7,1.2,2.3,2.6,2.7,2.5,2.4],"label":"Anna-Essinger-Gemeinschaftsschule","sub":"06K11 · Steglitz-Zehlendorf"},{"id":"30124","bsn":"09K02","name":"Anna-Seghers-Schule (Gemeinschaftsschule)","bezirk":"Treptow-Köpenick","ortsteil":"Adlershof","v":[2.6,2.1,2.0,1.2,1.4,2.5,2.6,2.5,1.9,1.3,1.0,2.4,3.0,3.1,3.6,3.3],"rr":[1.8,1.9,2.2,2.0,1.7,1.8,2.5,2.3,2.3,2.1,1.6,2.7,3.3,3.1,3.0,2.9],"label":"Anna-Seghers-Schule (Gemeinschaftsschule)","sub":"09K02 · Treptow-Köpenick"},{"id":"30405","bsn":"05K05","name":"B.-Traven-Gemeinschaftsschule","bezirk":"Spandau","ortsteil":"Falkenhagener Feld","v":[4.2,1.2,1.7,1.1,1.6,1.4,1.5,1.2,1.5,1.6,0.9,3.4,4.1,2.7,2.4,1.8],"rr":[3.1,2.7,2.7,2.5,2.1,2.0,2.3,2.0,2.0,2.2,1.3,2.3,2.9,2.8,2.5,2.6],"label":"B.-Traven-Gemeinschaftsschule","sub":"05K05 · Spandau"},{"id":"30590","bsn":"02K04","name":"Bergmannkiez-Gemeinschaftsschule","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Kreuzberg","v":[1.7,1.5,2.1,2.2,1.7,2.4,2.2,1.5,1.3,1.7,0.0,0.0,2.9,1.6,3.1,4.0],"rr":[2.7,2.2,1.8,1.9,2.0,1.7,2.0,1.8,1.8,1.9,1.4,2.5,3.1,3.9,3.0,3.0],"label":"Bergmannkiez-Gemeinschaftsschule","sub":"02K04 · Friedrichshain-Kreuzberg"},{"id":"31171","bsn":"12K12","name":"Campus Hannah Höch (Gemeinschaftsschule)","bezirk":"Reinickendorf","ortsteil":"Märkisches Viertel","v":[null,null,null,null,3.7,1.3,1.6,0.5,1.3,2.6,1.4,3.1,4.1,5.0,1.8,1.6],"rr":[null,null,null,null,2.0,2.2,2.4,2.2,2.5,3.2,1.9,2.9,3.4,3.2,3.4,3.1],"label":"Campus Hannah Höch (Gemeinschaftsschule)","sub":"12K12 · Reinickendorf"},{"id":"30588","bsn":"02K02","name":"Carl-von-Ossietzky-Gemeinschaftsschule","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Kreuzberg","v":[null,7.1,3.3,3.6,2.0,3.3,2.8,2.2,2.4,2.2,2.0,6.5,2.3,5.4,5.3,5.6],"rr":[null,2.2,1.8,1.9,2.0,1.7,2.0,1.8,1.8,1.9,1.4,2.5,3.1,3.9,3.0,3.0],"label":"Carl-von-Ossietzky-Gemeinschaftsschule","sub":"02K02 · Friedrichshain-Kreuzberg"},{"id":"30410","bsn":"02K06","name":"Emanuel-Lasker-Schule (Gemeinschaftsschule)","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Friedrichshain","v":[4.0,3.3,3.3,2.9,3.6,2.3,2.0,2.9,2.9,2.3,2.2,2.8,7.2,5.9,7.2,6.4],"rr":[2.7,2.2,1.8,1.9,2.0,1.7,2.0,1.8,1.8,1.9,1.4,2.5,3.1,3.9,3.0,3.0],"label":"Emanuel-Lasker-Schule (Gemeinschaftsschule)","sub":"02K06 · Friedrichshain-Kreuzberg"},{"id":"31109","bsn":"07K12","name":"Friedenauer Gemeinschaftsschule","bezirk":"Tempelhof-Schöneberg","ortsteil":"Schöneberg","v":[null,null,1.3,2.1,1.9,1.6,2.6,2.9,1.5,1.4,0.7,3.3,5.2,8.3,5.3,3.7],"rr":[null,null,2.5,2.4,2.4,2.7,2.6,2.5,2.6,2.5,1.7,2.7,3.1,3.5,3.6,3.6],"label":"Friedenauer Gemeinschaftsschule","sub":"07K12 · Tempelhof-Schöneberg"},{"id":"30052","bsn":"08K06","name":"Fritz-Karsen-Schule (Gemeinschaftsschule)","bezirk":"Neukölln","ortsteil":"Britz","v":[3.7,2.8,2.8,3.3,2.9,2.4,2.9,2.4,3.2,2.9,2.6,3.3,6.1,6.5,6.9,9.5],"rr":[2.6,2.3,2.3,2.5,2.1,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3],"label":"Fritz-Karsen-Schule (Gemeinschaftsschule)","sub":"08K06 · Neukölln"},{"id":"31047","bsn":"08K08","name":"Gemeinschaftsschule auf dem Campus Rütli","bezirk":"Neukölln","ortsteil":"Neukölln","v":[1.3,1.5,1.2,1.6,2.3,2.3,2.7,2.3,3.6,3.3,2.4,4.1,2.8,3.5,0.9,0.8],"rr":[2.6,2.3,2.3,2.5,2.1,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3],"label":"Gemeinschaftsschule auf dem Campus Rütli","sub":"08K08 · Neukölln"},{"id":"31187","bsn":"08K13","name":"Gemeinschaftsschule Campus Efeuweg","bezirk":"Neukölln","ortsteil":"Gropiusstadt","v":[null,null,null,null,null,2.3,2.2,0.7,1.0,1.7,1.2,1.5,2.0,4.3,5.2,4.2],"rr":[null,null,null,null,null,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3],"label":"Gemeinschaftsschule Campus Efeuweg","sub":"08K13 · Neukölln"},{"id":"31228","bsn":"10K12","name":"Gretel-Bergmann-Gemeinschaftsschule","bezirk":"Marzahn-Hellersdorf","ortsteil":"Marzahn","v":[null,null,null,null,null,null,null,2.4,2.2,3.0,1.4,4.6,7.0,3.5,3.5,2.4],"rr":[null,null,null,null,null,null,null,1.9,1.9,2.0,1.2,2.3,3.4,4.4,3.9,3.8],"label":"Gretel-Bergmann-Gemeinschaftsschule","sub":"10K12 · Marzahn-Hellersdorf"},{"id":"30643","bsn":"09K09","name":"Grünauer Gemeinschaftsschule","bezirk":"Treptow-Köpenick","ortsteil":"Grünau","v":[0.5,0.3,0.7,1.8,2.0,1.9,2.1,2.7,2.5,2.7,3.1,3.4,4.7,4.2,3.7,3.5],"rr":[1.8,1.9,2.2,2.0,1.7,1.8,2.5,2.3,2.3,2.1,1.6,2.7,3.3,3.1,3.0,2.9],"label":"Grünauer Gemeinschaftsschule","sub":"09K09 · Treptow-Köpenick"},{"id":"30629","bsn":"11K10","name":"Grüner Campus Malchow (Gemeinschaftsschule)","bezirk":"Lichtenberg","ortsteil":"Malchow","v":[null,0.6,0.5,1.2,2.3,1.5,2.7,1.8,1.5,1.4,1.2,3.4,3.7,4.2,4.5,3.8],"rr":[null,1.5,1.6,1.8,1.9,2.1,2.2,2.3,2.2,2.4,1.5,3.0,3.4,3.2,3.3,3.0],"label":"Grüner Campus Malchow (Gemeinschaftsschule)","sub":"11K10 · Lichtenberg"},{"id":"30357","bsn":"01K04","name":"Heinrich-von-Stephan-Gemeinschaftsschule","bezirk":"Mitte","ortsteil":"Moabit","v":[0.9,0.9,2.2,1.0,1.6,3.3,3.5,3.2,3.0,1.3,1.4,10.2,3.6,4.6,3.5,3.5],"rr":[1.9,1.9,1.8,1.8,2.0,2.0,2.2,2.2,2.3,1.9,1.4,3.1,3.0,3.2,2.7,2.6],"label":"Heinrich-von-Stephan-Gemeinschaftsschule","sub":"01K04 · Mitte"},{"id":"31181","bsn":"10K11","name":"Marcana-Schule (Gemeinschaftsschule)","bezirk":"Marzahn-Hellersdorf","ortsteil":"Marzahn","v":[null,null,null,null,null,1.2,0.6,0.7,0.8,1.2,3.9,1.6,3.1,11.9,8.4,2.3],"rr":[null,null,null,null,null,2.0,2.3,1.9,1.9,2.0,1.2,2.3,3.4,4.4,3.9,3.8],"label":"Marcana-Schule (Gemeinschaftsschule)","sub":"10K11 · Marzahn-Hellersdorf"},{"id":"31188","bsn":"11K12","name":"Paul-und-Charlotte-Kniese-Schule (Gemeinschaftsschule)","bezirk":"Lichtenberg","ortsteil":"Friedrichsfelde","v":[null,null,null,null,null,10.3,6.7,5.1,6.6,5.7,3.1,9.2,14.0,4.1,8.7,7.1],"rr":[null,null,null,null,null,2.1,2.2,2.3,2.2,2.4,1.5,3.0,3.4,3.2,3.3,3.0],"label":"Paul-und-Charlotte-Kniese-Schule (Gemeinschaftsschule)","sub":"11K12 · Lichtenberg"},{"id":"30774","bsn":"04K05","name":"Paula-Fürst-Schule (Gemeinschaftsschule)","bezirk":"Charlottenburg-Wilmersdorf","ortsteil":"Charlottenburg","v":[9.4,2.4,2.2,2.2,3.6,3.2,2.5,2.5,2.7,2.9,2.6,2.6,6.3,6.1,5.8,5.3],"rr":[3.0,2.4,2.3,2.3,2.2,2.0,2.3,1.8,1.9,2.1,1.6,2.3,3.6,3.2,3.1,3.1],"label":"Paula-Fürst-Schule (Gemeinschaftsschule)","sub":"04K05 · Charlottenburg-Wilmersdorf"},{"id":"31333","bsn":"09K10","name":"10. Schule (Gemeinschaftsschule)","bezirk":"Treptow-Köpenick","ortsteil":"Johannisthal","v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,5.2],"rr":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,2.9],"label":"Schule 09K10","sub":"Treptow-Köpenick"},{"id":"31322","bsn":"10K14","name":"14. Schule (Gemeinschaftsschule)","bezirk":"Marzahn-Hellersdorf","ortsteil":"Mahlsdorf","v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,11.8,0.0],"rr":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,3.9,3.8],"label":"Schule 10K14","sub":"Marzahn-Hellersdorf"},{"id":"30116","bsn":"09K07","name":"Sophie-Brahe-Gemeinschaftsschule","bezirk":"Treptow-Köpenick","ortsteil":"Plänterwald","v":[2.6,4.7,3.4,4.0,5.1,4.3,6.8,6.4,7.1,7.4,5.6,9.8,8.5,7.5,7.1,5.1],"rr":[1.8,1.9,2.2,2.0,1.7,1.8,2.5,2.3,2.3,2.1,1.6,2.7,3.3,3.1,3.0,2.9],"label":"Sophie-Brahe-Gemeinschaftsschule","sub":"09K07 · Treptow-Köpenick"},{"id":"31338","bsn":"02K11","name":"Temple-Grandin-Schule (Gemeinschaftsschule)","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Friedrichshain","v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,1.5],"rr":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,3.0],"label":"Temple-Grandin-Schule (Gemeinschaftsschule)","sub":"02K11 · Friedrichshain-Kreuzberg"},{"id":"30461","bsn":"03K07","name":"Tesla-Schule (Gemeinschaftsschule)","bezirk":"Pankow","ortsteil":"Prenzlauer Berg","v":[1.6,2.8,1.2,1.0,0.5,0.4,0.1,0.0,0.4,0.2,0.0,0.6,8.8,1.2,1.4,5.8],"rr":[2.0,1.9,1.6,1.6,1.6,1.4,1.7,1.8,1.9,1.9,1.4,2.6,2.7,2.7,2.5,2.5],"label":"Tesla-Schule (Gemeinschaftsschule)","sub":"03K07 · Pankow"},{"id":"31145","bsn":"01K10","name":"Theodor-Heuss-Gemeinschaftsschule","bezirk":"Mitte","ortsteil":"Moabit","v":[null,null,null,0.3,3.7,0.3,2.0,3.6,2.3,1.9,1.4,8.2,4.1,0.6,1.6,2.8],"rr":[null,null,null,1.8,2.0,2.0,2.2,2.2,2.3,1.9,1.4,3.1,3.0,3.2,2.7,2.6],"label":"Theodor-Heuss-Gemeinschaftsschule","sub":"01K10 · Mitte"},{"id":"30053","bsn":"08K01","name":"Walter-Gropius-Schule (Gemeinschaftsschule)","bezirk":"Neukölln","ortsteil":"Gropiusstadt","v":[2.6,2.2,2.8,2.1,1.8,2.5,2.4,2.6,2.3,2.2,1.1,2.6,2.9,2.1,1.5,1.5],"rr":[2.6,2.3,2.3,2.5,2.1,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3],"label":"Walter-Gropius-Schule (Gemeinschaftsschule)","sub":"08K01 · Neukölln"},{"id":"30558","bsn":"03K11","name":"Wilhelm-von-Humboldt-Gemeinschaftsschule","bezirk":"Pankow","ortsteil":"Prenzlauer Berg","v":[0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.5,1.5,0.7,0.5,3.0,3.6,3.2,1.5,1.6],"rr":[2.0,1.9,1.6,1.6,1.6,1.4,1.7,1.8,1.9,1.9,1.4,2.6,2.7,2.7,2.5,2.5],"label":"Wilhelm-von-Humboldt-Gemeinschaftsschule","sub":"03K11 · Pankow"},{"id":"30926","bsn":"10K10","name":"Wolfgang-Amadeus-Mozart-Schule (Gemeinschaftsschule)","bezirk":"Marzahn-Hellersdorf","ortsteil":"Hellersdorf","v":[3.2,1.2,1.7,2.0,1.4,3.6,2.3,0.8,0.8,0.7,0.4,0.4,0.5,0.4,0.9,1.0],"rr":[1.8,1.7,2.0,1.8,2.0,2.0,2.3,1.9,1.9,2.0,1.2,2.3,3.4,4.4,3.9,3.8],"label":"Wolfgang-Amadeus-Mozart-Schule (Gemeinschaftsschule)","sub":"10K10 · Marzahn-Hellersdorf"}],"agg":{"median":[2.6,1.8,2.0,1.9,2.0,2.3,2.3,2.3,2.2,2.0,1.4,3.3,3.9,4.2,3.6,3.5],"mean":[2.7,2.2,1.9,1.9,2.3,2.5,2.5,2.2,2.4,2.3,1.7,3.9,4.7,4.3,4.3,3.5],"n":[14,16,17,18,19,22,23,24,24,24,24,24,24,24,25,27]},"refs":{"schulart":[2.9,2.7,2.5,2.4,2.3,2.4,2.5,2.3,2.4,2.5,1.8,3.3,3.9,3.8,3.6,3.5],"berlin":[2.3,2.1,2.1,2.1,2.0,2.0,2.2,2.1,2.1,2.2,1.5,2.6,3.1,3.3,3.0,3.0]}};
 </script>
 <script>
 /**
@@ -443,9 +492,11 @@ return Plotly;
   var sortEl = document.getElementById('sort');
   var resetBtn = document.getElementById('reset');
 
+  // Drei Zustaende je Schule: hervorgehoben (blau), grau, ausgeblendet.
+  // legendHover/hoverSchool sind nur Vorschau und werden nicht gespeichert.
   var S = {
     hidden: new Set(),
-    isolated: null,
+    highlighted: new Set(),
     legendHover: null,
     hoverSchool: null,
     show: { median: true, schulart: true, berlin: true }
@@ -474,7 +525,7 @@ return Plotly;
     return YEARS.map(function (jahr, i) {
       var v = s.v[i], prev = i > 0 ? s.v[i - 1] : null;
       return [
-        esc(s.name) + (s.bsn ? ' <span style="opacity:.6">' + esc(s.bsn) + '</span>' : ''),
+        esc(s.label || s.name) + (s.sub ? ' <span style="opacity:.6">' + esc(s.sub) + '</span>' : ''),
         fmt(v),
         v != null && prev != null ? fmtPp(v - prev) : '',
         fmt(D.refs.schulart[i]),
@@ -508,7 +559,7 @@ return Plotly;
 
   var traces = SCHULEN.map(function (s) {
     return {
-      type: 'scatter', mode: 'lines', name: s.name,
+      type: 'scatter', mode: 'lines', name: s.label || s.name,
       x: YEARS, y: s.v, connectgaps: false,
       line: { color: pal().school, width: 1, shape: 'spline', smoothing: 0.4 },
       opacity: 0.45,
@@ -630,15 +681,15 @@ return Plotly;
 
   function applyStyles(P) {
     P = P || pal();
-    var focus = S.isolated || S.legendHover || S.hoverSchool;
+    var hover = S.legendHover || S.hoverSchool;
     var vis = [], color = [], width = [], op = [];
     SCHULEN.forEach(function (s) {
-      var on = !S.hidden.has(s.id) && (!S.isolated || S.isolated === s.id);
-      var hi = focus === s.id;
+      var on = !S.hidden.has(s.id);
+      var hi = S.highlighted.has(s.id) || hover === s.id;
       vis.push(on ? true : false);
       color.push(hi ? P.schoolHi : P.school);
-      width.push(hi ? 2.6 : 1);
-      op.push(hi ? 1 : (focus ? 0.10 : 0.45));
+      width.push(hi ? 2.4 : 1);
+      op.push(!on ? 0 : (hi ? 1 : (hover ? 0.12 : 0.45)));
     });
     Plotly.restyle(gd, {
       visible: vis,
@@ -714,31 +765,36 @@ return Plotly;
     parts.push('<div class="lg-group">Referenzlinien</div>');
     REFS.forEach(function (r) { parts.push(refRow(r)); });
 
+    // Reihenfolge kommt aus build.py (nach Anzeigename sortiert) – dieselbe
+    // Reihenfolge wie die Traces im Diagramm; nur "Wert" sortiert hier um.
     var schulen = SCHULEN.slice();
-    schulen.sort(function (a, b) {
-      if (mode === 'wert') {
+    if (mode === 'wert') {
+      schulen.sort(function (a, b) {
         var va = latest(a.v), vb = latest(b.v);
         if (va == null) return 1;
         if (vb == null) return -1;
         return vb - va;
-      }
-      return a.name.localeCompare(b.name, 'de');
-    });
+      });
+    }
     if (q) {
       schulen = schulen.filter(function (s) {
         return (s.name + ' ' + (s.bsn || '') + ' ' + (s.bezirk || '')).toLowerCase().indexOf(q) >= 0;
       });
     }
 
-    parts.push('<div class="lg-group">Schulen (' + schulen.length + ')</div>');
+    parts.push('<div class="lg-group lg-sch">' +
+      '<span class="cb all" role="checkbox" tabindex="0" aria-checked="true" ' +
+      'aria-label="Alle Schulen ein- oder ausblenden" title="Alle ein-/ausblenden"></span>' +
+      'Schulen (' + schulen.length + ')</div>');
     schulen.forEach(function (s) {
       var off = S.hidden.has(s.id);
+      var hl = S.highlighted.has(s.id);
       parts.push(
-        '<div class="row sch' + (off ? ' off' : '') + '" data-id="' + s.id + '">' +
-        '<input type="checkbox" ' + (off ? '' : 'checked') + ' tabindex="-1" aria-label="Sichtbarkeit">' +
-        '<span class="txt"><span class="nm">' + esc(s.name) + '</span>' +
-        '<span class="bs">' + esc(s.bsn || '') + (s.bezirk ? ' · ' + esc(s.bezirk) : '') +
-        '</span></span>' +
+        '<div class="row sch' + (off ? ' off' : '') + (hl ? ' hl' : '') + '" data-id="' + s.id + '">' +
+        '<span class="cb" role="checkbox" tabindex="0" aria-checked="' + (off ? 'false' : 'true') +
+        '" aria-label="Sichtbarkeit"></span>' +
+        '<span class="txt"><span class="nm">' + esc(s.label || s.name) + '</span>' +
+        '<span class="bs">' + esc(s.sub || '') + '</span></span>' +
         '<span class="vv">' + fmt(latest(s.v)) + '</span></div>'
       );
     });
@@ -748,16 +804,23 @@ return Plotly;
   }
 
   function syncLegend() {
-    var focus = S.isolated || S.legendHover || S.hoverSchool;
-    Array.prototype.forEach.call(listEl.querySelectorAll('.row.sch'), function (el) {
+    var hover = S.legendHover;
+    var rows = listEl.querySelectorAll('.row.sch');
+    var sichtbar = 0;
+    Array.prototype.forEach.call(rows, function (el) {
       var id = el.dataset.id;
       var off = S.hidden.has(id);
-      el.classList.toggle('hl', focus != null && id === focus);
-      el.classList.toggle('iso', S.isolated === id);
+      if (!off) sichtbar++;
+      el.classList.toggle('hl', S.highlighted.has(id) || hover === id);
       el.classList.toggle('off', off);
-      var cb = el.querySelector('input[type=checkbox]');
-      if (cb) cb.checked = !off;
+      var cb = el.querySelector('.cb');
+      if (cb) cb.setAttribute('aria-checked', off ? 'false' : 'true');
     });
+    var alle = listEl.querySelector('.cb.all');
+    if (alle) {
+      alle.setAttribute('aria-checked',
+        sichtbar === 0 ? 'false' : (sichtbar === rows.length ? 'true' : 'mixed'));
+    }
     Array.prototype.forEach.call(listEl.querySelectorAll('.row.ref'), function (el) {
       el.classList.toggle('off', !S.show[el.dataset.key]);
     });
@@ -788,7 +851,13 @@ return Plotly;
       return;
     }
     if (shiftKey) { toggleHidden(row.dataset.id); return; }
-    setIsolated(S.isolated === row.dataset.id ? null : row.dataset.id);
+    toggleHighlight(row.dataset.id);
+  }
+
+  function toggleCb(cb) {
+    if (cb.classList.contains('all')) { toggleAll(); return; }
+    var row = cb.closest('.row');
+    if (row) toggleHidden(row.dataset.id);
   }
 
   // Auf Touch-Geräten ist 'click' nicht verlässlich: Safari bricht die Geste
@@ -800,7 +869,7 @@ return Plotly;
   listEl.addEventListener('pointerdown', function (e) {
     touchStart = {
       row: e.target.closest('.row'),
-      onCheckbox: e.target.type === 'checkbox',
+      cb: e.target.closest('.cb'),
       x: e.clientX, y: e.clientY, t: Date.now(), type: e.pointerType
     };
   });
@@ -808,12 +877,19 @@ return Plotly;
   listEl.addEventListener('pointerup', function (e) {
     var start = touchStart;
     touchStart = null;
-    if (!start || !start.row || start.type === 'mouse') return;
-    if (start.onCheckbox) return;                     // Häkchen regelt der Browser selbst
-    if (e.target.closest('.row') !== start.row) return;
+    if (!start || start.type === 'mouse') return;
     if (Math.abs(e.clientX - start.x) > 10) return;    // gewischt, nicht getippt
     if (Math.abs(e.clientY - start.y) > 10) return;    // gescrollt
-    if (Date.now() - start.t > 800) return;           // zu langsam für einen Tap
+    if (Date.now() - start.t > 800) return;            // zu langsam für einen Tap
+
+    var cb = e.target.closest('.cb');
+    if (start.cb && cb === start.cb) {                 // Häkchen
+      suppressClick = true;
+      setTimeout(function () { suppressClick = false; }, 500);
+      toggleCb(cb);
+      return;
+    }
+    if (!start.row || e.target.closest('.row') !== start.row) return;
 
     suppressClick = true;
     setTimeout(function () { suppressClick = false; }, 500);
@@ -823,45 +899,70 @@ return Plotly;
   listEl.addEventListener('pointercancel', function () { touchStart = null; });
 
   listEl.addEventListener('click', function (e) {
+    var cb = e.target.closest('.cb');
+    if (cb) { e.preventDefault(); toggleCb(cb); return; }
+
     var row = e.target.closest('.row');
     if (!row) return;
 
-    // Häkchen: Sichtbarkeit umschalten (Desktop und Touch)
-    if (e.target.type === 'checkbox') {
-      toggleHidden(row.dataset.id);
-      return;
-    }
     // Auf Touch bereits per pointerup erledigt
     if (suppressClick) { e.preventDefault(); return; }
 
     activateRow(row, e.shiftKey);
   });
 
-  function toggleHidden(id) {
-    if (S.hidden.has(id)) S.hidden.delete(id); else S.hidden.add(id);
-    if (S.isolated === id && S.hidden.has(id)) S.isolated = null;
+  // Tastaturbedienung der Häkchen
+  listEl.addEventListener('keydown', function (e) {
+    var cb = e.target.closest('.cb');
+    if (!cb) return;
+    if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggleCb(cb); }
+  });
+
+  function toggleHighlight(id) {
+    if (S.highlighted.has(id)) {
+      S.highlighted.delete(id);
+    } else {
+      S.highlighted.add(id);
+      S.hidden.delete(id);          // hervorgehoben und ausgeblendet schliessen sich aus
+    }
     applyStyles();
+    updateHash();
   }
 
-  function setIsolated(id) {
-    S.isolated = id;
-    if (id) S.hidden.delete(id);
-    S.hoverSchool = null;
-    applyStyles();
-    if (id) {
-      var s = SCHULEN.filter(function (x) { return x.id === id; })[0];
-      var focusId = s ? s.id : null;
-      Array.prototype.forEach.call(listEl.querySelectorAll('.row.sch'), function (el) {
-        el.classList.toggle('hl', el.dataset.id === focusId);
-      });
+  function toggleHidden(id) {
+    if (S.hidden.has(id)) {
+      S.hidden.delete(id);
+    } else {
+      S.hidden.add(id);
+      S.highlighted.delete(id);
     }
+    applyStyles();
+    updateHash();
+  }
+
+  // true = einblenden, false = ausblenden
+  function setAllHidden(hide) {
+    SCHULEN.forEach(function (s) {
+      if (hide) { S.hidden.add(s.id); S.highlighted.delete(s.id); }
+      else { S.hidden.delete(s.id); }
+    });
+    applyStyles();
+    updateHash();
+  }
+
+  // Sammelschalter: sind welche sichtbar -> alle aus, sonst alle an
+  function toggleAll() {
+    var einigeSichtbar = SCHULEN.some(function (s) { return !S.hidden.has(s.id); });
+    setAllHidden(einigeSichtbar);
+  }
+
+  function updateHash() {
     try {
-      if (id) {
-        var s2 = SCHULEN.filter(function (x) { return x.id === id; })[0];
-        history.replaceState(null, '', '#s=' + (s2 ? s2.bsn : ''));
-      } else {
-        history.replaceState(null, '', location.pathname + location.search);
-      }
+      var bsns = SCHULEN.filter(function (s) { return S.highlighted.has(s.id); })
+        .map(function (s) { return s.bsn; })
+        .filter(Boolean);
+      if (bsns.length) history.replaceState(null, '', '#s=' + bsns.join(','));
+      else history.replaceState(null, '', location.pathname + location.search);
     } catch (err) { /* file:// */ }
   }
 
@@ -869,7 +970,7 @@ return Plotly;
   sortEl.addEventListener('change', buildLegend);
   resetBtn.addEventListener('click', function () {
     S.hidden.clear();
-    S.isolated = null;
+    S.highlighted.clear();
     S.legendHover = null;
     searchEl.value = '';
     Object.keys(S.show).forEach(function (k) { S.show[k] = true; });
@@ -920,7 +1021,7 @@ return Plotly;
   var EXPORT_NOTE = 'Datenstand ' + D.meta.stand +
     ' · Werte in % des Unterrichtsbedarfs · n = Schulen mit Wert';
 
-  var EXPORT_TOP = 62, EXPORT_BOTTOM = 64;
+  var EXPORT_TOP = 62, EXPORT_BOTTOM = 76;
 
   function noteAnno(text, y, color) {
     return {
@@ -947,7 +1048,7 @@ return Plotly;
     var plotH = Math.max(80, h - EXPORT_TOP - EXPORT_BOTTOM);
 
     var kopf = [
-      noteAnno(EXPORT_NOTE, -34 / plotH, L.ann),
+      noteAnno(EXPORT_NOTE, -46 / plotH, L.ann),
       noteAnno('', -0.105, L.ann),
       {
         xref: 'paper', yref: 'paper', x: 0, y: 1 + (EXPORT_TOP - 8) / plotH,
@@ -963,16 +1064,29 @@ return Plotly;
       }
     ];
 
+    // Ist genau eine Schule hervorgehoben, bekommt sie im Bild einen
+    // Legendeneintrag; bei mehreren bleibt die Legende bei den Referenzen.
+    var eine = SCHULEN.filter(function (s) {
+      return S.highlighted.has(s.id) && !S.hidden.has(s.id);
+    });
+    var einzelne = eine.length === 1 ? eine[0] : null;
+    Plotly.restyle(gd, {
+      showlegend: SCHULEN.map(function (s) { return s === einzelne; })
+    }, I_SCHOOLS);
+
     Plotly.relayout(gd, Object.assign(upd, {
       'margin.t': EXPORT_TOP,
       'annotations': kopf,
       'showlegend': true,
       'legend.x': 0, 'legend.xanchor': 'left',
-      'legend.y': -12 / plotH, 'legend.yanchor': 'top',
+      'legend.y': -10 / plotH, 'legend.yanchor': 'top',
       'legend.orientation': 'h',
       'legend.font': { size: 11, color: '#57606a' },
       'legend.bgcolor': 'rgba(255,255,255,0)'
     })).then(fn).then(function () {
+      Plotly.restyle(gd, {
+        showlegend: SCHULEN.map(function () { return false; })
+      }, I_SCHOOLS);
       Plotly.relayout(gd, {
         'margin.t': 8,
         'annotations': [noteAnno(quelleText(), -0.105, pal().ann)],
@@ -981,6 +1095,9 @@ return Plotly;
       applyTheme();
     }).catch(function (err) {
       // Layout zurücksetzen und den Fehler sichtbar machen, statt still nichts zu tun
+      Plotly.restyle(gd, {
+        showlegend: SCHULEN.map(function () { return false; })
+      }, I_SCHOOLS);
       Plotly.relayout(gd, {
         'margin.t': 8,
         'annotations': [noteAnno(quelleText(), -0.105, pal().ann)],
@@ -1090,11 +1207,12 @@ return Plotly;
     Plotly.newPlot(gd, traces, layout, config).then(function () {
       applyRefVisibility();
       applyStyles();
-      var m = /(?:^|[#&])s=([0-9A-Za-z]+)/.exec(location.hash || '');
+      var m = /(?:^|[#&])s=([0-9A-Za-z,]+)/.exec(location.hash || '');
       if (m) {
         for (var i = 0; i < SCHULEN.length; i++) {
-          if (SCHULEN[i].bsn === m[1]) { setIsolated(SCHULEN[i].id); break; }
+          if (m[1].split(',').indexOf(SCHULEN[i].bsn) >= 0) S.highlighted.add(SCHULEN[i].id);
         }
+        applyStyles();
       }
       if (window.ResizeObserver) {
         new ResizeObserver(function () { resizePlot(); }).observe(wrap);

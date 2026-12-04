@@ -9,6 +9,7 @@ import csv
 import datetime
 import json
 import os
+import re
 import statistics
 import sys
 
@@ -24,6 +25,21 @@ METRIKEN = {
 def lies(pfad):
     with open(pfad, encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
+
+
+# Namen wie "10. Schule (Gemeinschaftsschule)" sind berlinweit mehrdeutig.
+# Solche Eintraege werden mit ihrer Schulnummer angezeigt.
+ORDINAL = re.compile(r"^\s*\d+\.\s*Schule\b")
+
+
+def anzeige(s):
+    """-> (label, sub) fuer die Anzeige"""
+    name = s["name"] or ""
+    bsn = s["bsn"] or ""
+    bezirk = s["bezirk"] or ""
+    if bsn and ORDINAL.match(name):
+        return "Schule " + bsn, bezirk
+    return name, " · ".join(t for t in [bsn, bezirk] if t)
 
 
 def f(x):
@@ -54,7 +70,9 @@ def baue(rows, schulart, metrik_key):
         s["rr"][i] = f(r["ausfall_region_pct"])
 
     schulen = [s for s in schulen.values() if any(x is not None for x in s["v"])]
-    schulen.sort(key=lambda s: (s["name"] or "").lower())
+    for s in schulen:
+        s["label"], s["sub"] = anzeige(s)
+    schulen.sort(key=lambda s: (s["label"] or "").lower())
 
     # Amtliche Referenzen: pro Jahr eindeutig (geprüft), nimm den ersten Wert.
     ref_art, ref_ber = [None] * len(jahre), [None] * len(jahre)

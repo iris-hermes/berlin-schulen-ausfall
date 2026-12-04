@@ -68,14 +68,27 @@ Die Seite folgt automatisch dem Hell-/Dunkelmodus von System bzw. Browser
 ist dagegen immer hell – ein PNG mit dunklem Hintergrund druckt schlecht und
 sieht in Mailprogrammen wie ein Fehler aus.
 
+Jede Schule hat genau drei Zustände:
+
+| Zustand | Darstellung | So setzt man ihn |
+|---|---|---|
+| hervorgehoben | blaue Linie, Eintrag in der Legende blau | Klick auf die Zeile (Mobil: Tipp) |
+| grau | dünne graue Linie | Ausgangszustand |
+| ausgeblendet | Zeile durchgestrichen, Linie weg | Häkchen in der Zeile entfernen |
+
 | Desktop | Mobil |
 |---|---|
 | Zeiger über eine Linie → Werte-Overlay | Linie antippen oder Finger waagerecht ziehen |
-| Hover in der Legende → Linie wird hervorgehoben | – |
-| Klick in der Legende → nur diese Schule | Tipp auf die Legendenzeile |
-| Shift+Klick → nur diese Schule ausblenden | Häkchen in der Zeile |
-| Häkchen → Sichtbarkeit umschalten | Häkchen |
+| Hover in der Legende → kurze Vorschau (andere blassen ab) | – |
+| Klick in der Legende → dauerhaft hervorheben | Tipp auf die Legendenzeile |
+| Shift+Klick → ausblenden | Häkchen in der Zeile |
+| Häkchen bei „Schulen (n)" → alle ein-/ausblenden | dito |
 | „Alle" → alles zurücksetzen | „Alle" |
+
+Die Hervorhebung ist ein Zustand, kein Hover: sie bleibt beim Herunterladen des
+Bildes erhalten. Ist genau **eine** Schule hervorgehoben, erscheint sie im
+Bild zusätzlich als Legendeneintrag; bei mehreren bewusst nicht, weil die
+Zuordnung ohne eigene Farbe nicht lesbar wäre (siehe Idee unten).
 
 Weitere Funktionen im Chart-Fuß:
 
@@ -86,7 +99,15 @@ Weitere Funktionen im Chart-Fuß:
   (deutsches Excel), inklusive Median-, Mittelwert- und n-Zeile
 
 Die geteilte Ansicht steht im URL-Fragment: `…#s=09K02` öffnet die Seite mit
-isolierter Schule 09K02.
+hervorgehobener Schule 09K02, mehrere gehen mit Komma (`#s=09K02,02K02`).
+
+## Offene Idee: mehrere Schulen unterscheidbar hervorheben
+
+Aktuell werden alle hervorgehobenen Schulen gleich blau gezeichnet. Für mehr
+als eine Schule wäre eine feste Palette (max. 5, danach ist es nicht mehr
+lesbar) sinnvoll: die erste hervorgehobene Schule blau, dann Rot, Violett,
+Grün, Orange – in Legende und Bild identisch, mit einem Hinweis beim Versuch,
+die sechste hinzuzunehmen. Noch nicht umgesetzt.
 
 ## Veröffentlichen (GitHub Pages, neutrale Organisation)
 

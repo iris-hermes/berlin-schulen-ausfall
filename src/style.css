@@ -14,6 +14,7 @@
   --berlin: #0e7490;
   --hover-row: #f2f5f8;
   --iso-row: #eaf1fe;
+  --cb-border: #c9ced4;
   --radius: 10px;
 }
 
@@ -32,6 +33,7 @@
     --berlin: #22d3ee;
     --hover-row: #1e2228;
     --iso-row: #1b2431;
+    --cb-border: #3a4048;
   }
 }
 
@@ -194,6 +196,9 @@ main {
 #legend .lg-body { overflow-y: auto; overscroll-behavior: contain; padding: 4px 0 10px; }
 
 .lg-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   padding: 10px 13px 3px;
   font-size: 11px;
   letter-spacing: .6px;
@@ -204,7 +209,7 @@ main {
 
 .row {
   display: grid;
-  grid-template-columns: 16px minmax(0, 1fr) auto;
+  grid-template-columns: 18px minmax(0, 1fr) auto;
   align-items: center;
   gap: 8px;
   padding: 6px 13px;
@@ -220,8 +225,9 @@ main {
   .row.sch:hover { background: transparent; border-left-color: transparent; }
 }
 
-.row.sch:hover, .row.sch.hl { background: var(--hover-row); border-left-color: var(--accent); }
-.row.sch.iso { background: var(--iso-row); border-left-color: var(--accent); }
+.row.sch:hover { background: var(--hover-row); border-left-color: var(--accent); }
+.row.sch.hl { background: var(--iso-row); border-left-color: var(--accent); }
+.row.sch.hl .nm { color: var(--accent); font-weight: 600; }
 .row.off { opacity: .42; }
 .row.sch.off .nm { text-decoration: line-through; }
 .row.ref.off { opacity: .38; }
@@ -252,7 +258,50 @@ main {
 .row.ref { cursor: pointer; }
 .row.ref .nm { font-size: 13px; font-weight: 500; }
 
-.row input[type=checkbox] { width: 14px; height: 14px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+/* Eigenes Häkchen statt <input type=checkbox>: auf iOS war das native
+   Kästchen nicht zuverlässig antippbar, und der Zustand kommt ohnehin aus JS. */
+.cb {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--cb-border);
+  border-radius: 5px;
+  background: var(--panel);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background .12s ease, border-color .12s ease;
+}
+
+/* größere Trefferfläche, ohne das Layout zu verschieben */
+.cb::before { content: ''; position: absolute; inset: -8px; }
+
+.cb[aria-checked="true"],
+.cb[aria-checked="mixed"] { background: var(--accent); border-color: var(--accent); }
+
+.cb[aria-checked="true"]::after {
+  content: '';
+  width: 9px;
+  height: 5px;
+  border-left: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: rotate(-45deg) translateY(-1px);
+}
+
+.cb[aria-checked="mixed"]::after {
+  content: '';
+  width: 9px;
+  height: 2px;
+  border-radius: 1px;
+  background: #fff;
+}
+
+.cb:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.lg-group .cb { width: 15px; height: 15px; }
 
 /* ---------- Footer ---------- */
 
