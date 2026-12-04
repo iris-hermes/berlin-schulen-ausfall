@@ -1,0 +1,1857 @@
+﻿schul_id,bsn,schulname,schulart,bezirk,ortsteil,schuljahr,anfall_pct,vertretung_pct,ausfall_pct,ausfall_schulart_pct,ausfall_region_pct,ausfall_berlin_pct
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2010/11,,,,,,
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2011/12,,,,,,
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2012/13,,,,,,
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2013/14,,,,,,
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2014/15,,,,,,
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2015/16,,,,,,
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2016/17,,,,,,
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2017/18,,,,,,
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2018/19,,,,,,
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2019/20,,,,,,
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2020/21,,,,,,
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2021/22,,,,,,
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2022/23,,,,,,
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2023/24,,,,,,
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2024/25,8.5,8.4,0.1,3.0,3.3,3.0
+31319,11Y12,12. Schule (Gymnasium),Gymnasien,Lichtenberg,Lichtenberg,2025/26,10.6,8.0,2.6,2.6,3.0,3.0
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2010/11,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2011/12,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2012/13,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2013/14,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2014/15,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2015/16,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2016/17,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2017/18,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2018/19,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2019/20,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2020/21,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2021/22,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2022/23,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2023/24,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2024/25,,,,,,
+31323,10Y12,12. Schule (Gymnasium),Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2025/26,11.2,8.1,3.1,2.6,3.8,3.0
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2010/11,12.0,8.4,3.6,2.6,2.6,2.3
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2011/12,10.5,7.0,3.4,2.4,2.3,2.1
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2012/13,9.9,6.8,3.1,2.5,2.3,2.1
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2013/14,9.5,7.3,2.2,2.3,2.5,2.1
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2014/15,8.3,6.4,1.9,2.2,2.1,2.0
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2015/16,9.3,7.5,1.9,2.0,1.9,2.0
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2016/17,8.8,6.8,1.9,2.0,2.3,2.2
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2017/18,10.3,8.5,1.8,2.1,2.1,2.1
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2018/19,11.0,9.2,1.8,2.0,2.4,2.1
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2019/20,10.0,9.0,1.0,2.2,2.3,2.2
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2020/21,4.8,4.1,0.7,1.7,1.6,1.5
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2021/22,10.6,8.5,2.0,2.7,2.6,2.6
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2022/23,11.3,10.4,1.0,3.2,3.2,3.1
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2023/24,12.2,10.3,1.9,3.2,3.8,3.3
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2024/25,0.0,0.0,0.0,3.0,2.9,3.0
+30488,08Y03,Albert-Einstein-Gymnasium,Gymnasien,Neukölln,Britz,2025/26,11.9,11.2,0.7,2.6,3.3,3.0
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2010/11,12.1,5.2,7.0,2.6,2.6,2.3
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2011/12,10.5,4.0,6.5,2.4,2.3,2.1
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2012/13,11.2,4.7,6.5,2.5,2.3,2.1
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2013/14,11.2,5.3,5.9,2.3,2.5,2.1
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2014/15,10.6,5.1,5.6,2.2,2.1,2.0
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2015/16,9.9,5.2,4.7,2.0,1.9,2.0
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2016/17,11.0,8.9,2.1,2.0,2.3,2.2
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2017/18,11.9,7.2,4.6,2.1,2.1,2.1
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2018/19,12.9,8.8,4.0,2.0,2.4,2.1
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2019/20,16.6,12.6,4.0,2.2,2.3,2.2
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2020/21,5.9,4.4,1.5,1.7,1.6,1.5
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2021/22,13.4,11.2,2.2,2.7,2.6,2.6
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2022/23,13.6,12.4,1.2,3.2,3.2,3.1
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2023/24,20.8,17.5,3.3,3.2,3.8,3.3
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2024/25,12.1,8.8,3.3,3.0,2.9,3.0
+31051,08Y02,Albert-Schweitzer-Gymnasium,Gymnasien,Neukölln,Neukölln,2025/26,11.7,11.2,0.5,2.6,3.3,3.0
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2010/11,7.3,5.4,1.9,2.6,2.6,2.3
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2011/12,6.7,5.0,1.7,2.4,2.3,2.1
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2012/13,6.8,4.8,2.1,2.5,2.3,2.1
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2013/14,8.5,6.8,1.7,2.3,2.5,2.1
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2014/15,8.0,6.6,1.4,2.2,2.1,2.0
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2015/16,9.9,8.3,1.6,2.0,1.9,2.0
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2016/17,10.0,8.5,1.5,2.0,2.3,2.2
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2017/18,10.3,8.8,1.5,2.1,2.1,2.1
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2018/19,10.3,8.1,2.3,2.0,2.4,2.1
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2019/20,11.6,9.2,2.4,2.2,2.3,2.2
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2020/21,6.3,5.1,1.2,1.7,1.6,1.5
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2021/22,11.4,8.5,3.0,2.7,2.6,2.6
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2022/23,12.7,8.5,4.2,3.2,3.2,3.1
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2023/24,12.7,8.4,4.3,3.2,3.8,3.3
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2024/25,12.7,7.7,5.0,3.0,2.9,3.0
+31050,08Y01,Albrecht-Dürer-Gymnasium,Gymnasien,Neukölln,Neukölln,2025/26,10.6,8.1,2.5,2.6,3.3,3.0
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2010/11,11.1,9.2,1.9,2.6,1.8,2.3
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2011/12,9.7,7.7,2.0,2.4,1.9,2.1
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2012/13,11.9,9.9,1.9,2.5,2.2,2.1
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2013/14,8.2,6.7,1.5,2.3,2.0,2.1
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2014/15,8.5,7.7,0.8,2.2,1.7,2.0
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2015/16,7.3,6.7,0.6,2.0,1.8,2.0
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2016/17,7.0,6.3,0.6,2.0,2.5,2.2
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2017/18,8.3,7.6,0.7,2.1,2.3,2.1
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2018/19,7.6,6.9,0.7,2.0,2.3,2.1
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2019/20,8.1,7.2,0.9,2.2,2.1,2.2
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2020/21,8.8,7.3,1.6,1.7,1.6,1.5
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2021/22,10.7,8.4,2.2,2.7,2.7,2.6
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2022/23,11.4,9.2,2.2,3.2,3.3,3.1
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2023/24,8.6,6.9,1.7,3.2,3.1,3.3
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2024/25,10.0,8.5,1.5,3.0,3.0,3.0
+30573,09Y05,Alexander-von-Humboldt-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2025/26,7.9,6.8,1.1,2.6,2.9,3.0
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2010/11,13.6,9.5,4.0,2.6,2.7,2.3
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2011/12,7.5,5.6,2.0,2.4,2.2,2.1
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2012/13,8.8,6.8,2.0,2.5,1.8,2.1
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2013/14,9.0,7.3,1.7,2.3,1.9,2.1
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2014/15,10.5,7.0,3.5,2.2,2.0,2.0
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2015/16,9.3,7.2,2.0,2.0,1.7,2.0
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2016/17,9.7,7.6,2.1,2.0,2.0,2.2
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2017/18,10.5,8.3,2.2,2.1,1.8,2.1
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2018/19,10.1,8.0,2.1,2.0,1.8,2.1
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2019/20,11.1,9.3,1.8,2.2,1.9,2.2
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2020/21,6.6,5.7,0.9,1.7,1.4,1.5
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2021/22,12.2,10.0,2.1,2.7,2.5,2.6
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2022/23,12.4,9.2,3.2,3.2,3.1,3.1
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2023/24,13.4,10.2,3.2,3.2,3.9,3.3
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2024/25,14.7,10.7,4.0,3.0,3.0,3.0
+30503,02Y01,Andreas-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2025/26,13.5,9.8,3.7,2.6,3.0,3.0
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2010/11,8.3,6.0,2.3,2.6,1.8,2.3
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2011/12,8.4,6.0,2.4,2.4,1.9,2.1
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2012/13,9.7,6.7,3.0,2.5,2.2,2.1
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2013/14,8.8,6.1,2.6,2.3,2.0,2.1
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2014/15,7.2,5.2,1.9,2.2,1.7,2.0
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2015/16,8.1,5.8,2.3,2.0,1.8,2.0
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2016/17,8.1,5.3,2.9,2.0,2.5,2.2
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2017/18,7.8,5.3,2.5,2.1,2.3,2.1
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2018/19,8.4,5.9,2.5,2.0,2.3,2.1
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2019/20,10.7,7.3,3.4,2.2,2.1,2.2
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2020/21,6.1,4.5,1.6,1.7,1.6,1.5
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2021/22,9.8,6.7,3.1,2.7,2.7,2.6
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2022/23,10.6,5.3,5.3,3.2,3.3,3.1
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2023/24,18.0,12.0,6.0,3.2,3.1,3.3
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2024/25,14.8,13.0,1.8,3.0,3.0,3.0
+30123,09Y04,Anne-Frank-Gymnasium,Gymnasien,Treptow-Köpenick,Altglienicke,2025/26,13.2,10.4,2.8,2.6,2.9,3.0
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2010/11,9.2,7.1,2.1,2.6,1.8,2.3
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2011/12,7.4,4.9,2.5,2.4,1.9,2.1
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2012/13,6.8,4.6,2.3,2.5,2.2,2.1
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2013/14,6.9,4.8,2.1,2.3,2.0,2.1
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2014/15,5.9,4.0,1.9,2.2,1.7,2.0
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2015/16,6.1,3.9,2.2,2.0,1.8,2.0
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2016/17,7.9,5.4,2.5,2.0,2.5,2.2
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2017/18,7.2,4.4,2.8,2.1,2.3,2.1
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2018/19,6.1,4.2,1.9,2.0,2.3,2.1
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2019/20,7.4,5.8,1.6,2.2,2.1,2.2
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2020/21,5.3,3.7,1.6,1.7,1.6,1.5
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2021/22,7.8,5.1,2.7,2.7,2.7,2.6
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2022/23,7.8,4.7,3.1,3.2,3.3,3.1
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2023/24,7.7,4.9,2.8,3.2,3.1,3.3
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2024/25,7.4,4.8,2.6,3.0,3.0,3.0
+30122,09Y03,Archenhold-Gymnasium,Gymnasien,Treptow-Köpenick,Niederschöneweide,2025/26,11.8,8.1,3.7,2.6,2.9,3.0
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2010/11,8.5,5.7,2.8,2.6,2.0,2.3
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2011/12,5.9,3.8,2.1,2.4,1.9,2.1
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2012/13,7.0,4.7,2.3,2.5,1.7,2.1
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2013/14,6.3,4.1,2.2,2.3,1.9,2.1
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2014/15,7.6,4.9,2.7,2.2,1.7,2.0
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2015/16,7.5,5.2,2.3,2.0,1.8,2.0
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2016/17,9.2,6.8,2.4,2.0,1.8,2.2
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2017/18,8.7,6.4,2.3,2.1,1.8,2.1
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2018/19,8.8,6.7,2.2,2.0,1.9,2.1
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2019/20,9.0,6.9,2.1,2.2,1.7,2.2
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2020/21,6.2,4.5,1.7,1.7,1.2,1.5
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2021/22,10.0,6.5,3.5,2.7,2.3,2.6
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2022/23,12.7,9.7,3.0,3.2,2.6,3.1
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2023/24,15.3,10.3,5.0,3.2,2.7,3.3
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2024/25,13.7,10.0,3.7,3.0,2.5,3.0
+29934,06Y03,Arndt-Gymnasium Dahlem,Gymnasien,Steglitz-Zehlendorf,Dahlem,2025/26,13.0,9.4,3.6,2.6,2.4,3.0
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2010/11,10.0,3.4,6.5,2.6,2.5,2.3
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2011/12,11.5,3.1,8.5,2.4,2.7,2.1
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2012/13,13.3,4.7,8.6,2.5,2.5,2.1
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2013/14,9.7,3.2,6.5,2.3,2.4,2.1
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2014/15,8.8,2.8,5.9,2.2,2.4,2.0
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2015/16,8.2,2.7,5.5,2.0,2.7,2.0
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2016/17,9.6,3.6,6.0,2.0,2.6,2.2
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2017/18,10.7,3.6,7.0,2.1,2.5,2.1
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2018/19,9.3,2.7,6.6,2.0,2.6,2.1
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2019/20,11.6,6.5,5.1,2.2,2.5,2.2
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2020/21,7.1,5.0,2.1,1.7,1.7,1.5
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2021/22,9.5,6.3,3.2,2.7,2.7,2.6
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2022/23,14.5,8.7,5.8,3.2,3.1,3.1
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2023/24,12.3,7.5,4.8,3.2,3.5,3.3
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2024/25,12.7,8.0,4.7,3.0,3.6,3.0
+30841,07Y06,Askanisches Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2025/26,11.0,7.5,3.5,2.6,3.6,3.0
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2010/11,8.6,7.2,1.3,2.6,1.5,2.3
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2011/12,7.8,6.7,1.1,2.4,1.5,2.1
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2012/13,9.1,7.9,1.2,2.5,1.6,2.1
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2013/14,8.3,6.3,2.0,2.3,1.8,2.1
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2014/15,9.1,6.2,2.9,2.2,1.9,2.0
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2015/16,7.1,4.9,2.2,2.0,2.1,2.0
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2016/17,8.0,5.8,2.2,2.0,2.2,2.2
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2017/18,8.3,5.7,2.7,2.1,2.3,2.1
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2018/19,7.7,5.6,2.2,2.0,2.2,2.1
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2019/20,9.7,8.0,1.7,2.2,2.4,2.2
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2020/21,6.6,4.8,1.8,1.7,1.5,1.5
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2021/22,9.8,8.1,1.8,2.7,3.0,2.6
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2022/23,11.1,6.1,5.0,3.2,3.4,3.1
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2023/24,9.6,5.2,4.4,3.2,3.2,3.3
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2024/25,10.2,7.7,2.5,3.0,3.3,3.0
+30762,11Y09,Barnim-Gymnasium,Gymnasien,Lichtenberg,Falkenberg,2025/26,10.7,8.1,2.6,2.6,3.0,3.0
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2010/11,7.5,6.0,1.5,2.6,2.0,2.3
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2011/12,3.4,2.5,0.9,2.4,1.9,2.1
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2012/13,4.7,3.1,1.5,2.5,1.7,2.1
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2013/14,4.4,2.9,1.4,2.3,1.9,2.1
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2014/15,3.6,2.2,1.4,2.2,1.7,2.0
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2015/16,4.5,2.0,2.6,2.0,1.8,2.0
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2016/17,4.4,3.3,1.1,2.0,1.8,2.2
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2017/18,2.8,1.9,0.9,2.1,1.8,2.1
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2018/19,4.1,2.9,1.2,2.0,1.9,2.1
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2019/20,4.4,3.4,1.0,2.2,1.7,2.2
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2020/21,4.3,3.8,0.6,1.7,1.2,1.5
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2021/22,7.9,6.9,1.0,2.7,2.3,2.6
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2022/23,8.2,6.9,1.3,3.2,2.6,3.1
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2023/24,5.2,4.0,1.2,3.2,2.7,3.3
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2024/25,10.3,9.1,1.2,3.0,2.5,3.0
+30179,06Y06,Beethoven-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lankwitz,2025/26,7.9,7.2,0.7,2.6,2.4,3.0
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2010/11,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2011/12,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2012/13,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2013/14,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2014/15,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2015/16,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2016/17,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2017/18,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2018/19,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2019/20,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2020/21,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2021/22,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2022/23,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2023/24,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2024/25,,,,,,
+29975,01P22,Berlin Cosmopolitan School,Gymnasien,Mitte,Mitte,2025/26,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2010/11,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2011/12,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2012/13,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2013/14,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2014/15,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2015/16,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2016/17,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2017/18,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2018/19,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2019/20,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2020/21,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2021/22,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2022/23,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2023/24,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2024/25,,,,,,
+30075,09P09,BEST-Sabel-Oberschule,Gymnasien,Treptow-Köpenick,Köpenick,2025/26,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2010/11,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2011/12,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2012/13,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2013/14,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2014/15,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2015/16,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2016/17,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2017/18,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2018/19,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2019/20,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2020/21,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2021/22,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2022/23,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2023/24,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2024/25,,,,,,
+30407,01P18,Bilinguale Schule Phorms Berlin Mitte,Gymnasien,Mitte,Gesundbrunnen,2025/26,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2010/11,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2011/12,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2012/13,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2013/14,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2014/15,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2015/16,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2016/17,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2017/18,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2018/19,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2019/20,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2020/21,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2021/22,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2022/23,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2023/24,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2024/25,,,,,,
+30741,06P18,Bilinguale Schule Phorms Berlin Süd,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2025/26,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2010/11,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2011/12,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2012/13,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2013/14,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2014/15,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2015/16,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2016/17,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2017/18,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2018/19,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2019/20,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2020/21,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2021/22,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2022/23,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2023/24,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2024/25,,,,,,
+30619,01P06,Canisius-Kolleg,Gymnasien,Mitte,Tiergarten,2025/26,,,,,,
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2010/11,14.1,11.8,2.3,2.6,3.1,2.3
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2011/12,17.6,15.7,1.9,2.4,2.7,2.1
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2012/13,20.3,18.5,1.9,2.5,2.7,2.1
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2013/14,21.5,20.0,1.4,2.3,2.5,2.1
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2014/15,11.3,9.7,1.6,2.2,2.1,2.0
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2015/16,17.8,15.2,2.7,2.0,2.0,2.0
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2016/17,10.4,7.4,3.0,2.0,2.3,2.2
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2017/18,10.0,7.5,2.5,2.1,2.0,2.1
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2018/19,10.2,8.1,2.1,2.0,2.0,2.1
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2019/20,9.1,7.3,1.8,2.2,2.2,2.2
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2020/21,5.3,3.9,1.3,1.7,1.3,1.5
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2021/22,8.0,7.2,0.8,2.7,2.3,2.6
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2022/23,8.8,6.7,2.1,3.2,2.9,3.1
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2023/24,5.4,3.6,1.8,3.2,2.8,3.3
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2024/25,11.2,9.6,1.6,3.0,2.5,3.0
+31061,05Y04,Carl-Friedrich-von-Siemens-Gymnasium,Gymnasien,Spandau,Siemensstadt,2025/26,11.1,11.0,0.1,2.6,2.6,3.0
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2010/11,11.5,8.5,2.9,2.6,2.0,2.3
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2011/12,10.3,7.8,2.5,2.4,1.9,2.1
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2012/13,10.5,7.6,3.0,2.5,1.6,2.1
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2013/14,11.7,8.3,3.3,2.3,1.6,2.1
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2014/15,9.4,7.0,2.4,2.2,1.6,2.0
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2015/16,8.6,6.0,2.6,2.0,1.4,2.0
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2016/17,10.1,7.0,3.1,2.0,1.7,2.2
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2017/18,7.1,5.0,2.1,2.1,1.8,2.1
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2018/19,10.6,8.1,2.5,2.0,1.9,2.1
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2019/20,11.1,8.8,2.3,2.2,1.9,2.2
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2020/21,8.5,6.9,1.6,1.7,1.4,1.5
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2021/22,13.1,9.3,3.8,2.7,2.6,2.6
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2022/23,10.1,7.1,3.0,3.2,2.7,3.1
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2023/24,9.7,6.7,3.0,3.2,2.7,3.3
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2024/25,9.9,6.9,3.0,3.0,2.5,3.0
+30616,03Y08,Carl-von-Ossietzky-Gymnasium,Gymnasien,Pankow,Pankow,2025/26,8.6,6.5,2.1,2.6,2.5,3.0
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2010/11,8.1,5.6,2.4,2.6,2.7,2.3
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2011/12,8.1,5.6,2.5,2.4,2.2,2.1
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2012/13,9.6,6.7,2.9,2.5,1.8,2.1
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2013/14,8.5,5.8,2.6,2.3,1.9,2.1
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2014/15,7.5,5.3,2.2,2.2,2.0,2.0
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2015/16,7.3,5.0,2.4,2.0,1.7,2.0
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2016/17,9.5,6.9,2.7,2.0,2.0,2.2
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2017/18,9.4,6.6,2.8,2.1,1.8,2.1
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2018/19,11.1,7.9,3.2,2.0,1.8,2.1
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2019/20,9.0,7.4,1.6,2.2,1.9,2.2
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2020/21,8.8,5.6,3.2,1.7,1.4,1.5
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2021/22,16.9,13.8,3.1,2.7,2.5,2.6
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2022/23,13.6,10.8,2.8,3.2,3.1,3.1
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2023/24,16.0,11.9,4.1,3.2,3.9,3.3
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2024/25,15.5,14.9,0.6,3.0,3.0,3.0
+30230,02Y05,Dathe-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2025/26,15.8,15.0,0.8,2.6,3.0,3.0
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2010/11,6.0,3.7,2.2,2.6,1.9,2.3
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2011/12,6.6,4.5,2.1,2.4,1.9,2.1
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2012/13,6.1,4.1,2.0,2.5,1.8,2.1
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2013/14,7.0,4.8,2.2,2.3,1.8,2.1
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2014/15,7.3,5.2,2.1,2.2,2.0,2.0
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2015/16,5.8,3.6,2.2,2.0,2.0,2.0
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2016/17,4.6,3.1,1.5,2.0,2.2,2.2
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2017/18,5.6,3.6,2.0,2.1,2.2,2.1
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2018/19,7.8,5.5,2.2,2.0,2.3,2.1
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2019/20,9.1,6.9,2.2,2.2,1.9,2.2
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2020/21,7.5,4.6,2.9,1.7,1.4,1.5
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2021/22,11.3,6.7,4.6,2.7,3.1,2.6
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2022/23,14.3,9.7,4.6,3.2,3.0,3.1
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2023/24,15.6,10.3,5.3,3.2,3.2,3.3
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2024/25,14.9,9.9,5.0,3.0,2.7,3.0
+30542,01Y09,Diesterweg-Gymnasium,Gymnasien,Mitte,Gesundbrunnen,2025/26,13.4,9.1,4.3,2.6,2.6,3.0
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2010/11,9.6,6.9,2.7,2.6,2.0,2.3
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2011/12,10.1,7.3,2.8,2.4,1.9,2.1
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2012/13,12.7,8.8,3.9,2.5,1.7,2.1
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2013/14,13.3,10.7,2.6,2.3,1.9,2.1
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2014/15,12.5,10.1,2.5,2.2,1.7,2.0
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2015/16,7.2,5.5,1.7,2.0,1.8,2.0
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2016/17,12.0,9.8,2.2,2.0,1.8,2.2
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2017/18,11.5,9.1,2.4,2.1,1.8,2.1
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2018/19,13.7,10.5,3.2,2.0,1.9,2.1
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2019/20,13.6,10.4,3.2,2.2,1.7,2.2
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2020/21,16.4,14.0,2.4,1.7,1.2,1.5
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2021/22,12.3,9.6,2.7,2.7,2.3,2.6
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2022/23,16.4,12.7,3.7,3.2,2.6,3.1
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2023/24,14.7,11.5,3.2,3.2,2.7,3.3
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2024/25,15.3,11.9,3.4,3.0,2.5,3.0
+29952,06Y04,Dreilinden-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2025/26,14.3,11.1,3.2,2.6,2.4,3.0
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2010/11,10.2,7.9,2.3,2.6,2.0,2.3
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2011/12,8.5,6.2,2.3,2.4,1.9,2.1
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2012/13,7.9,5.6,2.3,2.5,1.7,2.1
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2013/14,11.2,8.5,2.7,2.3,1.9,2.1
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2014/15,9.8,7.7,2.0,2.2,1.7,2.0
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2015/16,9.7,7.7,2.0,2.0,1.8,2.0
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2016/17,8.4,6.5,1.9,2.0,1.8,2.2
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2017/18,7.8,5.8,2.0,2.1,1.8,2.1
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2018/19,11.2,9.3,1.8,2.0,1.9,2.1
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2019/20,8.9,7.3,1.6,2.2,1.7,2.2
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2020/21,6.6,5.2,1.4,1.7,1.2,1.5
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2021/22,15.2,14.9,0.3,2.7,2.3,2.6
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2022/23,20.7,10.8,9.9,3.2,2.6,3.1
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2023/24,18.0,7.0,11.0,3.2,2.7,3.3
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2024/25,15.2,5.4,9.8,3.0,2.5,3.0
+29933,06Y02,Droste-Hülshoff-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2025/26,6.6,4.3,2.3,2.6,2.4,3.0
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2010/11,10.0,5.4,4.6,2.6,2.5,2.3
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2011/12,17.9,9.9,8.0,2.4,2.7,2.1
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2012/13,12.8,8.2,4.6,2.5,2.5,2.1
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2013/14,9.7,5.2,4.5,2.3,2.4,2.1
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2014/15,9.0,5.4,3.6,2.2,2.4,2.0
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2015/16,11.4,6.0,5.4,2.0,2.7,2.0
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2016/17,9.7,4.9,4.8,2.0,2.6,2.2
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2017/18,9.4,4.7,4.7,2.1,2.5,2.1
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2018/19,11.7,6.2,5.5,2.0,2.6,2.1
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2019/20,12.0,6.0,6.0,2.2,2.5,2.2
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2020/21,6.5,3.3,3.3,1.7,1.7,1.5
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2021/22,11.0,6.5,4.5,2.7,2.7,2.6
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2022/23,13.3,10.0,3.2,3.2,3.1,3.1
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2023/24,11.2,6.1,5.1,3.2,3.5,3.3
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2024/25,11.6,6.9,4.7,3.0,3.6,3.0
+30842,07Y07,Eckener-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Mariendorf,2025/26,9.5,6.5,3.0,2.6,3.6,3.0
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2010/11,9.4,7.8,1.7,2.6,1.8,2.3
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2011/12,9.1,7.3,1.8,2.4,1.9,2.1
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2012/13,11.0,9.1,1.9,2.5,2.2,2.1
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2013/14,11.4,9.3,2.1,2.3,2.0,2.1
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2014/15,8.0,5.8,2.1,2.2,1.7,2.0
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2015/16,9.0,7.6,1.4,2.0,1.8,2.0
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2016/17,11.4,8.7,2.7,2.0,2.5,2.2
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2017/18,10.9,9.4,1.5,2.1,2.3,2.1
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2018/19,9.7,9.2,0.4,2.0,2.3,2.1
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2019/20,15.1,12.9,2.2,2.2,2.1,2.2
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2020/21,17.8,17.0,0.8,1.7,1.6,1.5
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2021/22,13.9,12.8,1.1,2.7,2.7,2.6
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2022/23,13.6,12.9,0.8,3.2,3.3,3.1
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2023/24,14.6,13.7,0.9,3.2,3.1,3.3
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2024/25,15.0,12.6,2.4,3.0,3.0,3.0
+30784,09Y11,Emmy-Noether-Gymnasium,Gymnasien,Treptow-Köpenick,Köpenick,2025/26,13.7,11.1,2.6,2.6,2.9,3.0
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2010/11,5.2,4.1,1.1,2.6,2.6,2.3
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2011/12,5.5,4.5,1.0,2.4,2.3,2.1
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2012/13,7.0,5.5,1.5,2.5,2.3,2.1
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2013/14,8.8,6.9,1.9,2.3,2.5,2.1
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2014/15,5.2,4.0,1.2,2.2,2.1,2.0
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2015/16,7.6,6.1,1.5,2.0,1.9,2.0
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2016/17,7.3,4.7,2.7,2.0,2.3,2.2
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2017/18,5.8,2.7,3.1,2.1,2.1,2.1
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2018/19,6.8,4.3,2.5,2.0,2.4,2.1
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2019/20,8.6,6.8,1.8,2.2,2.3,2.2
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2020/21,4.8,4.1,0.8,1.7,1.6,1.5
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2021/22,3.9,3.0,0.9,2.7,2.6,2.6
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2022/23,6.6,5.5,1.1,3.2,3.2,3.1
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2023/24,13.1,9.3,3.8,3.2,3.8,3.3
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2024/25,15.3,4.9,10.4,3.0,2.9,3.0
+31034,08Y04,Ernst-Abbe-Gymnasium,Gymnasien,Neukölln,Neukölln,2025/26,13.1,3.6,9.5,2.6,3.3,3.0
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2010/11,5.4,3.7,1.7,2.6,2.5,2.3
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2011/12,6.3,4.7,1.6,2.4,2.1,2.1
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2012/13,8.5,6.3,2.2,2.5,2.7,2.1
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2013/14,7.8,5.9,1.9,2.3,2.3,2.1
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2014/15,7.3,5.3,2.0,2.2,2.0,2.0
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2015/16,7.8,5.8,2.0,2.0,2.2,2.0
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2016/17,9.1,7.4,1.8,2.0,2.4,2.2
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2017/18,9.9,7.4,2.6,2.1,2.2,2.1
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2018/19,10.0,8.6,1.4,2.0,2.5,2.1
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2019/20,10.0,9.0,1.0,2.2,3.2,2.2
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2020/21,5.4,4.8,0.6,1.7,1.9,1.5
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2021/22,8.7,7.6,1.1,2.7,2.9,2.6
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2022/23,10.0,8.4,1.6,3.2,3.4,3.1
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2023/24,11.8,8.9,2.9,3.2,3.2,3.3
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2024/25,10.6,8.2,2.4,3.0,3.4,3.0
+30776,12Y02,Europäisches Gymnasium Bertha-von-Suttner,Gymnasien,Reinickendorf,Reinickendorf,2025/26,10.8,7.6,3.2,2.6,3.1,3.0
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2010/11,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2011/12,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2012/13,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2013/14,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2014/15,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2015/16,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2016/17,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2017/18,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2018/19,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2019/20,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2020/21,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2021/22,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2022/23,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2023/24,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2024/25,,,,,,
+30863,12P03,Evangelische Schule Frohnau,Gymnasien,Reinickendorf,Frohnau,2025/26,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2010/11,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2011/12,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2012/13,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2013/14,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2014/15,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2015/16,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2016/17,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2017/18,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2018/19,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2019/20,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2020/21,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2021/22,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2022/23,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2023/24,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2024/25,,,,,,
+30713,09P07,Evangelische Schule Köpenick (Gymnasium),Gymnasien,Treptow-Köpenick,Köpenick,2025/26,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2010/11,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2011/12,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2012/13,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2013/14,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2014/15,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2015/16,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2016/17,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2017/18,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2018/19,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2019/20,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2020/21,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2021/22,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2022/23,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2023/24,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2024/25,,,,,,
+29923,04P11,Evangelisches Gymnasium zum Grauen Kloster,Gymnasien,Charlottenburg-Wilmersdorf,Schmargendorf,2025/26,,,,,,
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2010/11,12.1,8.9,3.2,2.6,2.0,2.3
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2011/12,14.1,10.6,3.5,2.4,1.9,2.1
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2012/13,12.1,8.9,3.3,2.5,1.6,2.1
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2013/14,12.7,9.4,3.3,2.3,1.6,2.1
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2014/15,10.8,8.2,2.6,2.2,1.6,2.0
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2015/16,12.5,12.1,0.4,2.0,1.4,2.0
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2016/17,14.7,14.4,0.3,2.0,1.7,2.2
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2017/18,11.8,11.6,0.3,2.1,1.8,2.1
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2018/19,11.7,10.4,1.3,2.0,1.9,2.1
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2019/20,10.7,9.4,1.3,2.2,1.9,2.2
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2020/21,9.6,8.0,1.6,1.7,1.4,1.5
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2021/22,14.8,11.7,3.1,2.7,2.6,2.6
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2022/23,16.4,13.4,3.1,3.2,2.7,3.1
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2023/24,12.9,10.0,2.9,3.2,2.7,3.3
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2024/25,12.2,9.5,2.7,3.0,2.5,3.0
+30505,03Y13,Felix-Mendelssohn-Bartholdy-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2025/26,13.5,10.9,2.6,2.6,2.5,3.0
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2010/11,4.3,2.9,1.4,2.6,2.0,2.3
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2011/12,7.0,5.5,1.5,2.4,1.9,2.1
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2012/13,6.4,5.1,1.3,2.5,1.7,2.1
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2013/14,7.2,5.8,1.5,2.3,1.9,2.1
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2014/15,9.3,7.4,1.9,2.2,1.7,2.0
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2015/16,9.7,7.8,1.9,2.0,1.8,2.0
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2016/17,12.1,7.9,4.2,2.0,1.8,2.2
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2017/18,12.5,8.5,3.9,2.1,1.8,2.1
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2018/19,12.6,9.8,2.8,2.0,1.9,2.1
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2019/20,13.4,10.6,2.8,2.2,1.7,2.2
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2020/21,8.7,6.9,1.8,1.7,1.2,1.5
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2021/22,12.9,9.9,3.0,2.7,2.3,2.6
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2022/23,13.9,10.9,3.0,3.2,2.6,3.1
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2023/24,16.9,13.8,3.1,3.2,2.7,3.3
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2024/25,17.4,14.7,2.7,3.0,2.5,3.0
+30933,06Y09,Fichtenberg-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2025/26,18.8,15.6,3.2,2.6,2.4,3.0
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2010/11,7.6,4.9,2.7,2.6,1.9,2.3
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2011/12,10.1,7.1,3.0,2.4,1.9,2.1
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2012/13,9.0,4.6,4.4,2.5,1.8,2.1
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2013/14,7.8,4.8,3.0,2.3,1.8,2.1
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2014/15,9.0,5.2,3.7,2.2,2.0,2.0
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2015/16,8.1,4.5,3.6,2.0,2.0,2.0
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2016/17,8.2,4.9,3.2,2.0,2.2,2.2
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2017/18,9.0,6.3,2.7,2.1,2.2,2.1
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2018/19,7.2,5.9,1.3,2.0,2.3,2.1
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2019/20,7.0,7.0,0.0,2.2,1.9,2.2
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2020/21,4.9,4.0,0.9,1.7,1.4,1.5
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2021/22,7.7,2.2,5.5,2.7,3.1,2.6
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2022/23,5.7,1.9,3.9,3.2,3.0,3.1
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2023/24,9.9,2.9,7.0,3.2,3.2,3.3
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2024/25,31.8,20.7,11.1,3.0,2.7,3.0
+30362,01Y07,Französisches Gymnasium,Gymnasien,Mitte,Tiergarten,2025/26,13.1,8.7,4.4,2.6,2.6,3.0
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2010/11,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2011/12,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2012/13,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2013/14,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2014/15,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2015/16,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2016/17,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2017/18,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2018/19,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2019/20,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2020/21,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2021/22,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2022/23,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2023/24,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2024/25,,,,,,
+31089,06P20,Freie Schule Anne-Sophie Berlin,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2025/26,,,,,,
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2010/11,9.7,7.1,2.6,2.6,3.1,2.3
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2011/12,6.7,4.7,2.0,2.4,2.7,2.1
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2012/13,14.3,10.1,4.2,2.5,2.7,2.1
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2013/14,9.9,8.4,1.5,2.3,2.5,2.1
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2014/15,9.0,7.7,1.2,2.2,2.1,2.0
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2015/16,8.8,6.0,2.8,2.0,2.0,2.0
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2016/17,8.2,6.1,2.2,2.0,2.3,2.2
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2017/18,7.8,5.1,2.7,2.1,2.0,2.1
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2018/19,7.2,6.2,1.1,2.0,2.0,2.1
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2019/20,7.0,5.6,1.4,2.2,2.2,2.2
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2020/21,5.4,4.1,1.3,1.7,1.3,1.5
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2021/22,8.9,7.0,1.9,2.7,2.3,2.6
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2022/23,6.9,5.4,1.4,3.2,2.9,3.1
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2023/24,6.9,5.9,1.0,3.2,2.8,3.3
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2024/25,7.5,6.4,1.1,3.0,2.5,3.0
+31059,05Y01,Freiherr-vom-Stein-Gymnasium,Gymnasien,Spandau,Spandau,2025/26,8.2,7.0,1.2,2.6,2.6,3.0
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2010/11,10.1,7.8,2.3,2.6,3.0,2.3
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2011/12,9.2,6.2,3.0,2.4,2.4,2.1
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2012/13,10.7,8.5,2.2,2.5,2.3,2.1
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2013/14,10.8,8.6,2.1,2.3,2.3,2.1
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2014/15,10.7,8.5,2.2,2.2,2.2,2.0
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2015/16,11.1,9.2,2.0,2.0,2.0,2.0
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2016/17,14.9,12.2,2.7,2.0,2.3,2.2
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2017/18,10.2,7.5,2.7,2.1,1.8,2.1
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2018/19,13.0,6.9,6.2,2.0,1.9,2.1
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2019/20,14.1,6.6,7.5,2.2,2.1,2.2
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2020/21,10.0,5.5,4.5,1.7,1.6,1.5
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2021/22,12.2,6.5,5.7,2.7,2.3,2.6
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2022/23,33.3,7.9,25.4,3.2,3.6,3.1
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2023/24,6.5,3.4,3.1,3.2,3.2,3.3
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2024/25,14.1,11.4,2.7,3.0,3.1,3.0
+31079,04Y07,Friedrich-Ebert-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2025/26,12.5,12.2,0.3,2.6,3.1,3.0
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2010/11,10.3,7.5,2.8,2.6,2.5,2.3
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2011/12,10.1,7.4,2.8,2.4,2.1,2.1
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2012/13,10.9,8.7,2.2,2.5,2.7,2.1
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2013/14,10.4,8.1,2.3,2.3,2.3,2.1
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2014/15,11.7,9.2,2.5,2.2,2.0,2.0
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2015/16,12.0,9.2,2.8,2.0,2.2,2.0
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2016/17,12.7,10.7,2.0,2.0,2.4,2.2
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2017/18,11.4,9.1,2.3,2.1,2.2,2.1
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2018/19,10.7,9.0,1.7,2.0,2.5,2.1
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2019/20,11.7,9.9,1.8,2.2,3.2,2.2
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2020/21,7.3,5.5,1.8,1.7,1.9,1.5
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2021/22,13.1,10.4,2.7,2.7,2.9,2.6
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2022/23,13.0,10.8,2.2,3.2,3.4,3.1
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2023/24,13.1,10.9,2.2,3.2,3.2,3.3
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2024/25,13.4,11.5,1.9,3.0,3.4,3.0
+30775,12Y01,Friedrich-Engels-Gymnasium,Gymnasien,Reinickendorf,Reinickendorf,2025/26,12.6,10.0,2.6,2.6,3.1,3.0
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2010/11,6.8,4.3,2.5,2.6,2.5,2.3
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2011/12,7.0,4.9,2.0,2.4,2.1,2.1
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2012/13,5.6,3.5,2.1,2.5,2.7,2.1
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2013/14,5.0,3.5,1.6,2.3,2.3,2.1
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2014/15,6.2,4.5,1.7,2.2,2.0,2.0
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2015/16,5.3,3.8,1.5,2.0,2.2,2.0
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2016/17,3.4,2.3,1.1,2.0,2.4,2.2
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2017/18,4.0,2.9,1.1,2.1,2.2,2.1
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2018/19,3.2,2.4,0.8,2.0,2.5,2.1
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2019/20,4.5,3.4,1.1,2.2,3.2,2.2
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2020/21,3.8,2.2,1.6,1.7,1.9,1.5
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2021/22,5.1,3.1,2.0,2.7,2.9,2.6
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2022/23,10.8,6.6,4.2,3.2,3.4,3.1
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2023/24,11.5,7.9,3.6,3.2,3.2,3.3
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2024/25,9.1,5.8,3.3,3.0,3.4,3.0
+30778,12Y04,Gabriele-von-Bülow-Gymnasium,Gymnasien,Reinickendorf,Tegel,2025/26,10.1,7.1,3.0,2.6,3.1,3.0
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2010/11,9.3,7.4,1.9,2.6,1.8,2.3
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2011/12,7.8,6.4,1.4,2.4,1.9,2.1
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2012/13,10.1,7.9,2.3,2.5,2.2,2.1
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2013/14,6.2,4.2,1.9,2.3,2.0,2.1
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2014/15,5.4,3.9,1.5,2.2,1.7,2.0
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2015/16,5.6,4.6,1.1,2.0,1.8,2.0
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2016/17,5.0,4.0,0.9,2.0,2.5,2.2
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2017/18,4.8,4.0,0.8,2.1,2.3,2.1
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2018/19,5.5,4.2,1.3,2.0,2.3,2.1
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2019/20,6.3,4.9,1.4,2.2,2.1,2.2
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2020/21,3.5,2.3,1.2,1.7,1.6,1.5
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2021/22,10.6,8.0,2.6,2.7,2.7,2.6
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2022/23,21.3,18.2,3.2,3.2,3.3,3.1
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2023/24,19.4,15.5,3.9,3.2,3.1,3.3
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2024/25,16.3,13.6,2.7,3.0,3.0,3.0
+30119,09Y10,Gebrüder-Montgolfier-Gymnasium,Gymnasien,Treptow-Köpenick,Johannisthal,2025/26,14.4,12.5,1.9,2.6,2.9,3.0
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2010/11,7.9,5.2,2.7,2.6,2.5,2.3
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2011/12,7.5,2.4,5.1,2.4,2.7,2.1
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2012/13,10.4,7.5,2.9,2.5,2.5,2.1
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2013/14,10.8,9.7,1.1,2.3,2.4,2.1
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2014/15,9.0,8.2,0.8,2.2,2.4,2.0
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2015/16,9.5,8.5,1.0,2.0,2.7,2.0
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2016/17,9.6,8.4,1.2,2.0,2.6,2.2
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2017/18,11.3,10.1,1.2,2.1,2.5,2.1
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2018/19,9.6,8.4,1.2,2.0,2.6,2.1
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2019/20,10.9,9.9,1.0,2.2,2.5,2.2
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2020/21,9.1,7.5,1.6,1.7,1.7,1.5
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2021/22,0.1,0.1,0.0,2.7,2.7,2.6
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2022/23,14.1,12.5,1.6,3.2,3.1,3.1
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2023/24,13.4,11.2,2.2,3.2,3.5,3.3
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2024/25,16.4,10.9,5.5,3.0,3.6,3.0
+30843,07Y09,Georg-Büchner-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2025/26,9.9,7.6,2.3,2.6,3.6,3.0
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2010/11,5.2,4.2,1.0,2.6,2.7,2.3
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2011/12,2.9,2.4,0.5,2.4,2.2,2.1
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2012/13,2.8,2.3,0.5,2.5,1.8,2.1
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2013/14,4.1,3.2,0.9,2.3,1.9,2.1
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2014/15,3.1,2.2,0.9,2.2,2.0,2.0
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2015/16,3.7,2.9,0.9,2.0,1.7,2.0
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2016/17,3.8,3.2,0.6,2.0,2.0,2.2
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2017/18,3.9,3.4,0.5,2.1,1.8,2.1
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2018/19,4.4,3.4,1.0,2.0,1.8,2.1
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2019/20,4.4,3.1,1.3,2.2,1.9,2.2
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2020/21,3.2,2.4,0.8,1.7,1.4,1.5
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2021/22,4.4,3.5,0.9,2.7,2.5,2.6
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2022/23,5.2,3.9,1.3,3.2,3.1,3.1
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2023/24,0.0,0.0,0.0,3.2,3.9,3.3
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2024/25,6.3,5.1,1.2,3.0,3.0,3.0
+30229,02Y04,Georg-Friedrich-Händel-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2025/26,5.1,4.1,1.0,2.6,3.0,3.0
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2010/11,8.3,5.9,2.4,2.6,2.5,2.3
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2011/12,5.7,4.3,1.4,2.4,2.1,2.1
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2012/13,6.7,4.8,1.9,2.5,2.7,2.1
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2013/14,5.8,3.9,1.9,2.3,2.3,2.1
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2014/15,6.2,4.0,2.2,2.2,2.0,2.0
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2015/16,5.5,3.0,2.5,2.0,2.2,2.0
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2016/17,4.0,2.6,1.4,2.0,2.4,2.2
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2017/18,4.3,2.8,1.5,2.1,2.2,2.1
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2018/19,3.8,2.2,1.6,2.0,2.5,2.1
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2019/20,5.0,2.5,2.5,2.2,3.2,2.2
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2020/21,3.6,2.4,1.2,1.7,1.9,1.5
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2021/22,2.7,1.9,0.7,2.7,2.9,2.6
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2022/23,3.1,2.2,0.9,3.2,3.4,3.1
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2023/24,3.2,2.3,0.9,3.2,3.2,3.3
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2024/25,3.3,2.4,0.9,3.0,3.4,3.0
+30779,12Y05,Georg-Herwegh-Gymnasium,Gymnasien,Reinickendorf,Hermsdorf,2025/26,3.5,2.6,0.9,2.6,3.1,3.0
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2010/11,7.4,5.6,1.9,2.6,1.8,2.3
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2011/12,6.6,5.0,1.5,2.4,1.9,2.1
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2012/13,9.6,6.7,2.9,2.5,2.2,2.1
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2013/14,8.3,6.1,2.1,2.3,2.0,2.1
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2014/15,6.8,5.3,1.5,2.2,1.7,2.0
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2015/16,7.9,6.3,1.6,2.0,1.8,2.0
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2016/17,7.2,5.8,1.4,2.0,2.5,2.2
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2017/18,9.2,7.0,2.2,2.1,2.3,2.1
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2018/19,9.8,7.5,2.2,2.0,2.3,2.1
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2019/20,10.6,8.6,2.0,2.2,2.1,2.2
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2020/21,4.9,3.8,1.0,1.7,1.6,1.5
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2021/22,9.9,8.0,1.9,2.7,2.7,2.6
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2022/23,13.2,11.1,2.1,3.2,3.3,3.1
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2023/24,11.5,9.6,1.9,3.2,3.1,3.3
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2024/25,15.0,12.9,2.1,3.0,3.0,3.0
+30574,09Y06,Gerhart-Hauptmann-Gymnasium,Gymnasien,Treptow-Köpenick,Friedrichshagen,2025/26,15.0,12.9,2.1,2.6,2.9,3.0
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2010/11,7.1,4.9,2.2,2.6,3.0,2.3
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2011/12,7.6,5.2,2.4,2.4,2.4,2.1
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2012/13,8.1,6.8,1.3,2.5,2.3,2.1
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2013/14,9.1,6.9,2.2,2.3,2.3,2.1
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2014/15,9.9,8.3,1.5,2.2,2.2,2.0
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2015/16,9.8,8.2,1.6,2.0,2.0,2.0
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2016/17,9.2,7.4,1.8,2.0,2.3,2.2
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2017/18,9.7,8.0,1.7,2.1,1.8,2.1
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2018/19,9.1,7.9,1.2,2.0,1.9,2.1
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2019/20,10.5,9.0,1.5,2.2,2.1,2.2
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2020/21,4.8,3.7,1.0,1.7,1.6,1.5
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2021/22,8.8,6.8,2.0,2.7,2.3,2.6
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2022/23,10.9,8.9,2.0,3.2,3.6,3.1
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2023/24,10.8,8.6,2.2,3.2,3.2,3.3
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2024/25,10.3,8.6,1.7,3.0,3.1,3.0
+30138,04Y11,Goethe-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2025/26,11.8,9.4,2.4,2.6,3.1,3.0
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2010/11,7.4,5.6,1.8,2.6,2.0,2.3
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2011/12,5.3,4.0,1.3,2.4,1.9,2.1
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2012/13,4.9,3.2,1.7,2.5,1.7,2.1
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2013/14,6.7,5.2,1.4,2.3,1.9,2.1
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2014/15,4.7,3.5,1.2,2.2,1.7,2.0
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2015/16,4.9,3.2,1.6,2.0,1.8,2.0
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2016/17,5.5,3.8,1.7,2.0,1.8,2.2
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2017/18,11.5,9.7,1.8,2.1,1.8,2.1
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2018/19,11.7,10.0,1.8,2.0,1.9,2.1
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2019/20,13.6,11.8,1.8,2.2,1.7,2.2
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2020/21,8.1,6.5,1.6,1.7,1.2,1.5
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2021/22,14.7,11.7,2.9,2.7,2.3,2.6
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2022/23,14.4,12.3,2.0,3.2,2.6,3.1
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2023/24,16.5,13.9,2.6,3.2,2.7,3.3
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2024/25,12.3,10.6,1.7,3.0,2.5,3.0
+30935,06Y11,Goethe-Gymnasium Lichterfelde,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2025/26,13.3,11.5,1.8,2.6,2.4,3.0
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2010/11,7.5,4.5,3.0,2.6,3.0,2.3
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2011/12,5.2,3.1,2.1,2.4,2.4,2.1
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2012/13,5.7,2.6,3.1,2.5,2.3,2.1
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2013/14,5.7,2.7,3.0,2.3,2.3,2.1
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2014/15,4.5,2.2,2.3,2.2,2.2,2.0
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2015/16,4.4,1.9,2.5,2.0,2.0,2.0
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2016/17,8.2,4.5,3.8,2.0,2.3,2.2
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2017/18,7.7,4.3,3.4,2.1,1.8,2.1
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2018/19,8.4,4.1,4.3,2.0,1.9,2.1
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2019/20,7.2,2.8,4.4,2.2,2.1,2.2
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2020/21,6.1,2.3,3.8,1.7,1.6,1.5
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2021/22,0.0,0.0,0.0,2.7,2.3,2.6
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2022/23,17.7,7.9,9.8,3.2,3.6,3.1
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2023/24,11.2,5.2,6.0,3.2,3.2,3.3
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2024/25,8.6,4.1,4.5,3.0,3.1,3.0
+30534,04Y04,Gottfried-Keller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2025/26,6.9,4.2,2.7,2.6,3.1,3.0
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2010/11,10.1,8.5,1.6,2.6,2.0,2.3
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2011/12,9.1,8.1,1.1,2.4,1.9,2.1
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2012/13,11.7,10.2,1.5,2.5,1.7,2.1
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2013/14,11.2,9.5,1.6,2.3,1.9,2.1
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2014/15,11.2,9.1,2.2,2.2,1.7,2.0
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2015/16,10.0,7.7,2.3,2.0,1.8,2.0
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2016/17,13.3,11.4,1.9,2.0,1.8,2.2
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2017/18,14.4,12.4,2.0,2.1,1.8,2.1
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2018/19,14.1,12.3,1.8,2.0,1.9,2.1
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2019/20,16.1,13.7,2.4,2.2,1.7,2.2
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2020/21,8.7,7.7,1.0,1.7,1.2,1.5
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2021/22,13.2,11.1,2.1,2.7,2.3,2.6
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2022/23,16.2,13.3,2.9,3.2,2.6,3.1
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2023/24,16.6,13.4,3.2,3.2,2.7,3.3
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2024/25,17.2,15.2,2.0,3.0,2.5,3.0
+30016,06Y13,Gymnasium Steglitz,Gymnasien,Steglitz-Zehlendorf,Steglitz,2025/26,16.1,14.2,1.9,2.6,2.4,3.0
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2010/11,,,,,,
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2011/12,,,,,,
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2012/13,9.5,5.7,3.8,2.5,1.8,2.1
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2013/14,10.8,7.7,3.0,2.3,1.8,2.1
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2014/15,10.8,8.2,2.6,2.2,2.0,2.0
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2015/16,9.5,7.3,2.3,2.0,2.0,2.0
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2016/17,11.7,8.7,3.1,2.0,2.2,2.2
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2017/18,12.9,10.2,2.7,2.1,2.2,2.1
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2018/19,12.7,9.9,2.8,2.0,2.3,2.1
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2019/20,14.5,11.4,3.1,2.2,1.9,2.2
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2020/21,8.4,6.7,1.7,1.7,1.4,1.5
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2021/22,12.0,9.1,2.9,2.7,3.1,2.6
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2022/23,16.0,11.5,4.5,3.2,3.0,3.1
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2023/24,16.5,12.0,4.5,3.2,3.2,3.3
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2024/25,14.9,10.6,4.3,3.0,2.7,3.0
+31104,01Y12,Gymnasium Tiergarten,Gymnasien,Mitte,Hansaviertel,2025/26,14.1,10.6,3.5,2.6,2.6,3.0
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2010/11,9.0,5.9,3.1,2.6,2.6,2.3
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2011/12,9.8,6.9,2.9,2.4,2.3,2.1
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2012/13,9.4,6.7,2.8,2.5,2.3,2.1
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2013/14,9.8,6.5,3.3,2.3,2.5,2.1
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2014/15,8.4,5.8,2.6,2.2,2.1,2.0
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2015/16,7.4,5.1,2.3,2.0,1.9,2.0
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2016/17,8.5,5.9,2.6,2.0,2.3,2.2
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2017/18,8.7,6.3,2.4,2.1,2.1,2.1
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2018/19,8.5,6.1,2.5,2.0,2.4,2.1
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2019/20,10.4,7.0,3.4,2.2,2.3,2.2
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2020/21,4.8,2.6,2.2,1.7,1.6,1.5
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2021/22,7.2,4.9,2.3,2.7,2.6,2.6
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2022/23,10.7,7.6,3.1,3.2,3.2,3.1
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2023/24,10.5,6.9,3.6,3.2,3.8,3.3
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2024/25,9.6,6.2,3.4,3.0,2.9,3.0
+30236,08Y06,Hannah-Arendt-Gymnasium,Gymnasien,Neukölln,Rudow,2025/26,9.5,6.5,3.0,2.6,3.3,3.0
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2010/11,8.1,5.2,3.0,2.6,1.5,2.3
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2011/12,7.8,5.0,2.8,2.4,1.5,2.1
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2012/13,8.2,6.1,2.1,2.5,1.6,2.1
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2013/14,9.5,5.2,4.3,2.3,1.8,2.1
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2014/15,8.2,5.6,2.6,2.2,1.9,2.0
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2015/16,7.8,5.4,2.4,2.0,2.1,2.0
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2016/17,7.7,5.2,2.5,2.0,2.2,2.2
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2017/18,8.9,6.3,2.7,2.1,2.3,2.1
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2018/19,7.7,5.1,2.6,2.0,2.2,2.1
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2019/20,10.8,7.4,3.4,2.2,2.4,2.2
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2020/21,6.9,4.7,2.1,1.7,1.5,1.5
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2021/22,7.6,4.5,3.0,2.7,3.0,2.6
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2022/23,7.5,5.5,2.1,3.2,3.4,3.1
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2023/24,8.3,6.1,2.2,3.2,3.2,3.3
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2024/25,11.0,8.7,2.3,3.0,3.3,3.0
+30640,11Y05,Hans-und-Hilde-Coppi-Gymnasium,Gymnasien,Lichtenberg,Karlshorst,2025/26,7.3,4.9,2.4,2.6,3.0,3.0
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2010/11,10.9,8.9,2.0,2.6,2.7,2.3
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2011/12,10.6,8.5,2.1,2.4,2.2,2.1
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2012/13,10.2,7.7,2.5,2.5,1.8,2.1
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2013/14,24.0,21.9,2.1,2.3,1.9,2.1
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2014/15,25.9,24.2,1.7,2.2,2.0,2.0
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2015/16,24.9,23.5,1.4,2.0,1.7,2.0
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2016/17,11.6,9.6,1.9,2.0,2.0,2.2
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2017/18,8.3,6.5,1.8,2.1,1.8,2.1
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2018/19,10.4,8.7,1.7,2.0,1.8,2.1
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2019/20,10.8,9.6,1.2,2.2,1.9,2.2
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2020/21,7.8,7.0,0.8,1.7,1.4,1.5
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2021/22,10.8,9.1,1.7,2.7,2.5,2.6
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2022/23,15.2,12.2,3.0,3.2,3.1,3.1
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2023/24,11.5,8.7,2.8,3.2,3.9,3.3
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2024/25,13.6,11.0,2.6,3.0,3.0,3.0
+29962,02Y03,Heinrich-Hertz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Friedrichshain,2025/26,13.1,11.5,1.6,2.6,3.0,3.0
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2010/11,12.4,8.6,3.8,2.6,2.0,2.3
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2011/12,10.1,6.9,3.2,2.4,1.9,2.1
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2012/13,12.1,8.1,4.1,2.5,1.6,2.1
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2013/14,10.8,7.6,3.2,2.3,1.6,2.1
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2014/15,12.0,8.6,3.4,2.2,1.6,2.0
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2015/16,9.0,8.6,0.5,2.0,1.4,2.0
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2016/17,8.6,7.8,0.8,2.0,1.7,2.2
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2017/18,7.6,6.2,1.4,2.1,1.8,2.1
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2018/19,15.2,13.1,2.1,2.0,1.9,2.1
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2019/20,7.3,5.4,1.9,2.2,1.9,2.2
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2020/21,7.2,3.8,3.4,1.7,1.4,1.5
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2021/22,11.0,5.9,5.2,2.7,2.6,2.6
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2022/23,11.0,8.4,2.6,3.2,2.7,3.1
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2023/24,9.2,7.2,2.0,3.2,2.7,3.3
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2024/25,7.6,6.3,1.3,3.0,2.5,3.0
+30511,03Y04,Heinrich-Schliemann-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2025/26,9.2,7.0,2.2,2.6,2.5,3.0
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2010/11,6.1,3.1,3.0,2.6,3.0,2.3
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2011/12,5.5,2.3,3.2,2.4,2.4,2.1
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2012/13,5.0,2.6,2.4,2.5,2.3,2.1
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2013/14,7.3,4.7,2.7,2.3,2.3,2.1
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2014/15,4.6,2.2,2.4,2.2,2.2,2.0
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2015/16,9.0,7.0,2.0,2.0,2.0,2.0
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2016/17,10.1,7.9,2.2,2.0,2.3,2.2
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2017/18,8.9,7.1,1.8,2.1,1.8,2.1
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2018/19,10.3,8.6,1.7,2.0,1.9,2.1
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2019/20,12.3,9.9,2.4,2.2,2.1,2.2
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2020/21,7.1,5.3,1.8,1.7,1.6,1.5
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2021/22,13.3,9.8,3.5,2.7,2.3,2.6
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2022/23,15.8,12.0,3.8,3.2,3.6,3.1
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2023/24,12.3,4.8,7.5,3.2,3.2,3.3
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2024/25,15.2,5.4,9.8,3.0,3.1,3.0
+30251,04Y06,Heinz-Berggruen-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2025/26,16.2,6.0,10.2,2.6,3.1,3.0
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2010/11,12.4,7.5,4.9,2.6,3.0,2.3
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2011/12,9.2,6.1,3.1,2.4,2.4,2.1
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2012/13,10.6,6.5,4.0,2.5,2.3,2.1
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2013/14,12.3,7.5,4.8,2.3,2.3,2.1
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2014/15,8.3,4.9,3.4,2.2,2.2,2.0
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2015/16,8.0,5.4,2.7,2.0,2.0,2.0
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2016/17,10.4,6.1,4.3,2.0,2.3,2.2
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2017/18,11.8,9.1,2.7,2.1,1.8,2.1
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2018/19,10.1,7.2,2.9,2.0,1.9,2.1
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2019/20,11.1,7.4,3.7,2.2,2.1,2.2
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2020/21,10.5,5.2,5.3,1.7,1.6,1.5
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2021/22,12.5,5.2,7.3,2.7,2.3,2.6
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2022/23,16.7,5.3,11.4,3.2,3.6,3.1
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2023/24,13.3,5.4,7.9,3.2,3.2,3.3
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2024/25,17.3,6.6,10.7,3.0,3.1,3.0
+30228,04Y05,Herder-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2025/26,15.8,6.1,9.7,2.6,3.1,3.0
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2010/11,9.8,7.3,2.5,2.6,2.0,2.3
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2011/12,9.1,7.0,2.1,2.4,1.9,2.1
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2012/13,9.8,7.9,1.9,2.5,1.7,2.1
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2013/14,9.1,7.6,1.4,2.3,1.9,2.1
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2014/15,10.1,8.7,1.4,2.2,1.7,2.0
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2015/16,11.6,10.3,1.3,2.0,1.8,2.0
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2016/17,13.9,12.6,1.3,2.0,1.8,2.2
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2017/18,14.5,12.0,2.4,2.1,1.8,2.1
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2018/19,12.1,10.7,1.4,2.0,1.9,2.1
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2019/20,12.4,10.4,2.0,2.2,1.7,2.2
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2020/21,8.4,6.6,1.8,1.7,1.2,1.5
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2021/22,22.0,12.9,9.2,2.7,2.3,2.6
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2022/23,8.3,6.8,1.5,3.2,2.6,3.1
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2023/24,11.4,10.1,1.3,3.2,2.7,3.3
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2024/25,13.5,11.9,1.6,3.0,2.5,3.0
+30181,06Y08,Hermann-Ehlers-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2025/26,11.7,10.9,0.8,2.6,2.4,3.0
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2010/11,10.6,6.7,3.9,2.6,2.7,2.3
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2011/12,10.3,4.8,5.6,2.4,2.2,2.1
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2012/13,9.7,8.4,1.3,2.5,1.8,2.1
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2013/14,9.4,8.7,0.7,2.3,1.9,2.1
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2014/15,7.9,7.5,0.4,2.2,2.0,2.0
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2015/16,8.1,8.1,0.0,2.0,1.7,2.0
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2016/17,8.4,8.4,0.0,2.0,2.0,2.2
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2017/18,10.2,10.2,0.0,2.1,1.8,2.1
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2018/19,10.3,10.2,0.0,2.0,1.8,2.1
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2019/20,10.9,10.9,0.0,2.2,1.9,2.2
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2020/21,8.8,8.7,0.2,1.7,1.4,1.5
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2021/22,11.1,11.1,0.0,2.7,2.5,2.6
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2022/23,13.3,13.3,0.0,3.2,3.1,3.1
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2023/24,14.4,14.4,0.0,3.2,3.9,3.3
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2024/25,12.1,12.1,0.0,3.0,3.0,3.0
+30648,02Y08,Hermann-Hesse-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2025/26,15.5,15.5,0.0,2.6,3.0,3.0
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2010/11,9.3,5.7,3.6,2.6,3.0,2.3
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2011/12,6.9,4.6,2.3,2.4,2.4,2.1
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2012/13,5.1,3.1,2.0,2.5,2.3,2.1
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2013/14,6.8,4.9,2.0,2.3,2.3,2.1
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2014/15,12.9,10.6,2.4,2.2,2.2,2.0
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2015/16,13.4,11.5,1.9,2.0,2.0,2.0
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2016/17,14.8,12.4,2.3,2.0,2.3,2.2
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2017/18,13.7,12.1,1.6,2.1,1.8,2.1
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2018/19,5.6,4.2,1.5,2.0,1.9,2.1
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2019/20,6.3,3.9,2.4,2.2,2.1,2.2
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2020/21,3.4,2.7,0.7,1.7,1.6,1.5
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2021/22,3.6,2.8,0.8,2.7,2.3,2.6
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2022/23,4.7,2.3,2.5,3.2,3.6,3.1
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2023/24,3.6,2.4,1.2,3.2,3.2,3.3
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2024/25,18.3,13.6,4.7,3.0,3.1,3.0
+30135,04Y08,Hildegard-Wegscheider-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2025/26,34.6,27.5,7.1,2.6,3.1,3.0
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2010/11,9.7,7.7,2.0,2.6,2.5,2.3
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2011/12,8.7,7.8,0.9,2.4,2.1,2.1
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2012/13,11.0,10.4,0.6,2.5,2.7,2.1
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2013/14,11.4,9.1,2.3,2.3,2.3,2.1
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2014/15,6.1,5.6,0.5,2.2,2.0,2.0
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2015/16,5.8,5.4,0.4,2.0,2.2,2.0
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2016/17,5.8,5.3,0.5,2.0,2.4,2.2
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2017/18,11.0,9.1,1.8,2.1,2.2,2.1
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2018/19,10.6,9.0,1.6,2.0,2.5,2.1
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2019/20,11.9,10.5,1.4,2.2,3.2,2.2
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2020/21,10.7,9.3,1.4,1.7,1.9,1.5
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2021/22,23.8,21.5,2.3,2.7,2.9,2.6
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2022/23,21.3,18.1,3.2,3.2,3.4,3.1
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2023/24,11.5,9.2,2.3,3.2,3.2,3.3
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2024/25,9.7,7.4,2.3,3.0,3.4,3.0
+30871,12Y03,Humboldt-Gymnasium,Gymnasien,Reinickendorf,Tegel,2025/26,8.4,6.9,1.5,2.6,3.1,3.0
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2010/11,10.0,7.0,3.0,2.6,1.5,2.3
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2011/12,8.3,6.1,2.2,2.4,1.5,2.1
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2012/13,6.7,4.8,1.9,2.5,1.6,2.1
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2013/14,7.9,6.3,1.6,2.3,1.8,2.1
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2014/15,8.0,6.1,1.9,2.2,1.9,2.0
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2015/16,7.8,6.0,1.8,2.0,2.1,2.0
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2016/17,7.2,5.9,1.4,2.0,2.2,2.2
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2017/18,8.9,7.0,1.9,2.1,2.3,2.1
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2018/19,8.7,6.9,1.9,2.0,2.2,2.1
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2019/20,9.6,7.9,1.7,2.2,2.4,2.2
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2020/21,7.9,7.0,0.9,1.7,1.5,1.5
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2021/22,14.1,12.5,1.6,2.7,3.0,2.6
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2022/23,15.1,13.1,1.9,3.2,3.4,3.1
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2023/24,14.5,12.6,1.9,3.2,3.2,3.3
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2024/25,13.6,12.1,1.5,3.0,3.3,3.0
+30636,11Y11,Immanuel-Kant-Gymnasium,Gymnasien,Lichtenberg,Rummelsburg,2025/26,11.7,10.5,1.2,2.6,3.0,3.0
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2010/11,,,,,,
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2011/12,,,,,,
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2012/13,,,,,,
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2013/14,,,,,,
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2014/15,,,,,,
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2015/16,,,,,,
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2016/17,9.4,8.5,0.9,2.0,1.7,2.2
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2017/18,10.1,7.9,2.2,2.1,1.8,2.1
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2018/19,13.5,10.7,2.8,2.0,1.9,2.1
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2019/20,10.1,7.2,2.9,2.2,1.9,2.2
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2020/21,8.0,5.6,2.4,1.7,1.4,1.5
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2021/22,8.3,5.4,2.9,2.7,2.6,2.6
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2022/23,12.6,9.5,3.1,3.2,2.7,3.1
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2023/24,7.8,5.6,2.2,3.2,2.7,3.3
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2024/25,10.4,7.5,2.9,3.0,2.5,3.0
+31199,03Y17,Inge-Deutschkron-Gymnasium,Gymnasien,Pankow,Wilhelmsruh,2025/26,10.2,7.2,3.0,2.6,2.5,3.0
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2010/11,8.8,6.3,2.5,2.6,1.5,2.3
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2011/12,8.6,5.7,2.9,2.4,1.5,2.1
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2012/13,8.4,5.7,2.7,2.5,1.6,2.1
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2013/14,9.0,7.5,1.4,2.3,1.8,2.1
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2014/15,8.8,8.4,0.4,2.2,1.9,2.0
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2015/16,7.6,7.2,0.4,2.0,2.1,2.0
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2016/17,7.4,7.2,0.2,2.0,2.2,2.2
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2017/18,8.2,8.0,0.2,2.1,2.3,2.1
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2018/19,7.0,6.7,0.3,2.0,2.2,2.1
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2019/20,8.0,7.4,0.6,2.2,2.4,2.2
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2020/21,4.9,4.7,0.1,1.7,1.5,1.5
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2021/22,8.2,7.7,0.5,2.7,3.0,2.6
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2022/23,13.2,11.6,1.6,3.2,3.4,3.1
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2023/24,13.3,11.3,2.0,3.2,3.2,3.3
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2024/25,9.8,9.3,0.5,3.0,3.3,3.0
+30635,11Y02,Johann-Gottfried-Herder-Gymnasium,Gymnasien,Lichtenberg,Fennpfuhl,2025/26,10.5,10.0,0.5,2.6,3.0,3.0
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2010/11,8.5,6.7,1.8,2.6,1.9,2.3
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2011/12,5.0,3.4,1.6,2.4,1.9,2.1
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2012/13,5.7,3.5,2.2,2.5,1.8,2.1
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2013/14,7.8,6.1,1.7,2.3,1.8,2.1
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2014/15,5.2,3.9,1.3,2.2,2.0,2.0
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2015/16,8.1,5.3,2.8,2.0,2.0,2.0
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2016/17,12.8,10.9,1.9,2.0,2.2,2.2
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2017/18,13.4,12.1,1.3,2.1,2.2,2.1
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2018/19,9.9,9.2,0.7,2.0,2.3,2.1
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2019/20,11.6,11.2,0.4,2.2,1.9,2.2
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2020/21,9.5,8.9,0.6,1.7,1.4,1.5
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2021/22,12.9,12.2,0.7,2.7,3.1,2.6
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2022/23,12.2,12.2,0.0,3.2,3.0,3.1
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2023/24,14.4,13.9,0.5,3.2,3.2,3.3
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2024/25,13.9,13.3,0.6,3.0,2.7,3.0
+30304,01Y02,John-Lennon-Gymnasium,Gymnasien,Mitte,Mitte,2025/26,11.0,10.5,0.5,2.6,2.6,3.0
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2010/11,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2011/12,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2012/13,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2013/14,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2014/15,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2015/16,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2016/17,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2017/18,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2018/19,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2019/20,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2020/21,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2021/22,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2022/23,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2023/24,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2024/25,,,,,,
+30287,04P23,Jüdische Traditionsschule,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2025/26,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2010/11,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2011/12,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2012/13,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2013/14,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2014/15,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2015/16,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2016/17,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2017/18,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2018/19,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2019/20,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2020/21,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2021/22,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2022/23,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2023/24,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2024/25,,,,,,
+30322,01P03,Jüdisches Gymnasium Moses Mendelssohn,Gymnasien,Mitte,Mitte,2025/26,,,,,,
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2010/11,9.1,5.7,3.4,2.6,3.1,2.3
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2011/12,10.4,6.1,4.2,2.4,2.7,2.1
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2012/13,9.9,6.3,3.6,2.5,2.7,2.1
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2013/14,9.6,5.8,3.8,2.3,2.5,2.1
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2014/15,10.3,6.8,3.5,2.2,2.1,2.0
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2015/16,11.5,7.8,3.6,2.0,2.0,2.0
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2016/17,10.3,7.2,3.0,2.0,2.3,2.2
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2017/18,12.3,8.5,3.7,2.1,2.0,2.1
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2018/19,9.8,6.9,2.9,2.0,2.0,2.1
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2019/20,13.2,6.2,7.0,2.2,2.2,2.2
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2020/21,10.9,5.7,5.2,1.7,1.3,1.5
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2021/22,11.7,6.0,5.7,2.7,2.3,2.6
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2022/23,13.0,8.1,4.9,3.2,2.9,3.1
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2023/24,13.0,8.0,5.0,3.2,2.8,3.3
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2024/25,11.4,6.9,4.5,3.0,2.5,3.0
+31060,05Y02,Kant-Gymnasium,Gymnasien,Spandau,Spandau,2025/26,14.1,8.9,5.2,2.6,2.6,3.0
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2010/11,7.9,5.7,2.2,2.6,2.0,2.3
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2011/12,8.5,6.4,2.1,2.4,1.9,2.1
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2012/13,9.6,7.6,2.0,2.5,1.6,2.1
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2013/14,8.8,6.7,2.1,2.3,1.6,2.1
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2014/15,9.1,7.5,1.6,2.2,1.6,2.0
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2015/16,7.7,6.4,1.4,2.0,1.4,2.0
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2016/17,11.8,11.0,0.8,2.0,1.7,2.2
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2017/18,9.7,9.1,0.6,2.1,1.8,2.1
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2018/19,15.2,14.6,0.6,2.0,1.9,2.1
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2019/20,7.9,6.4,1.5,2.2,1.9,2.2
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2020/21,11.1,9.5,1.7,1.7,1.4,1.5
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2021/22,13.7,11.2,2.5,2.7,2.6,2.6
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2022/23,11.8,10.0,1.8,3.2,2.7,3.1
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2023/24,13.0,9.8,3.2,3.2,2.7,3.3
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2024/25,14.4,10.8,3.6,3.0,2.5,3.0
+30510,03Y03,Käthe-Kollwitz-Gymnasium,Gymnasien,Pankow,Prenzlauer Berg,2025/26,11.6,9.3,2.3,2.6,2.5,3.0
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2010/11,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2011/12,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2012/13,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2013/14,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2014/15,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2015/16,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2016/17,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2017/18,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2018/19,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2019/20,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2020/21,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2021/22,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2022/23,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2023/24,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2024/25,,,,,,
+30753,04P04,Katholische Schule Liebfrauen (Gymnasium),Gymnasien,Charlottenburg-Wilmersdorf,Westend,2025/26,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2010/11,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2011/12,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2012/13,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2013/14,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2014/15,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2015/16,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2016/17,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2017/18,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2018/19,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2019/20,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2020/21,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2021/22,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2022/23,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2023/24,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2024/25,,,,,,
+30687,12P04,Katholische Schule Salvator,Gymnasien,Reinickendorf,Waidmannslust,2025/26,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2010/11,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2011/12,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2012/13,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2013/14,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2014/15,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2015/16,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2016/17,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2017/18,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2018/19,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2019/20,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2020/21,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2021/22,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2022/23,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2023/24,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2024/25,,,,,,
+30108,08P04,Katholische Schule Sankt Marien,Gymnasien,Neukölln,Neukölln,2025/26,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2010/11,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2011/12,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2012/13,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2013/14,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2014/15,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2015/16,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2016/17,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2017/18,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2018/19,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2019/20,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2020/21,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2021/22,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2022/23,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2023/24,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2024/25,,,,,,
+30656,03P10,Katholische Theresienschule (Gymnasium),Gymnasien,Pankow,Weißensee,2025/26,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2010/11,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2011/12,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2012/13,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2013/14,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2014/15,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2015/16,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2016/17,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2017/18,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2018/19,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2019/20,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2020/21,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2021/22,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2022/23,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2023/24,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2024/25,,,,,,
+29971,06P06,Königin-Luise-Stiftung,Gymnasien,Steglitz-Zehlendorf,Dahlem,2025/26,,,,,,
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2010/11,7.6,5.4,2.2,2.6,2.7,2.3
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2011/12,6.0,4.4,1.6,2.4,2.2,2.1
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2012/13,6.6,6.1,0.4,2.5,1.8,2.1
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2013/14,6.1,5.5,0.6,2.3,1.9,2.1
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2014/15,7.1,6.5,0.6,2.2,2.0,2.0
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2015/16,7.4,7.0,0.4,2.0,1.7,2.0
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2016/17,7.4,7.2,0.2,2.0,2.0,2.2
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2017/18,7.3,7.1,0.2,2.1,1.8,2.1
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2018/19,7.4,7.1,0.3,2.0,1.8,2.1
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2019/20,9.1,9.1,0.0,2.2,1.9,2.2
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2020/21,5.4,5.4,0.0,1.7,1.4,1.5
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2021/22,9.4,9.2,0.2,2.7,2.5,2.6
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2022/23,10.3,9.9,0.3,3.2,3.1,3.1
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2023/24,11.9,11.3,0.6,3.2,3.9,3.3
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2024/25,9.0,8.8,0.2,3.0,3.0,3.0
+30255,02Y06,Leibniz-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2025/26,15.7,15.1,0.6,2.6,3.0,3.0
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2010/11,8.4,5.9,2.4,2.6,2.6,2.3
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2011/12,7.3,5.1,2.1,2.4,2.3,2.1
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2012/13,7.7,5.3,2.4,2.5,2.3,2.1
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2013/14,7.8,5.3,2.5,2.3,2.5,2.1
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2014/15,8.1,5.6,2.5,2.2,2.1,2.0
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2015/16,8.0,5.8,2.2,2.0,1.9,2.0
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2016/17,9.4,7.3,2.1,2.0,2.3,2.2
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2017/18,11.3,8.8,2.5,2.1,2.1,2.1
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2018/19,10.0,7.5,2.6,2.0,2.4,2.1
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2019/20,12.7,9.4,3.3,2.2,2.3,2.2
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2020/21,9.0,6.7,2.3,1.7,1.6,1.5
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2021/22,11.9,8.5,3.4,2.7,2.6,2.6
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2022/23,12.2,8.6,3.5,3.2,3.2,3.1
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2023/24,12.3,9.1,3.2,3.2,3.8,3.3
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2024/25,0.0,0.0,0.0,3.0,2.9,3.0
+31035,08Y05,Leonardo-da-Vinci-Gymnasium,Gymnasien,Neukölln,Buckow,2025/26,11.4,8.9,2.5,2.6,3.3,3.0
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2010/11,7.7,5.7,1.9,2.6,1.9,2.3
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2011/12,7.0,5.1,2.0,2.4,1.9,2.1
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2012/13,8.2,5.2,3.0,2.5,1.8,2.1
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2013/14,9.0,6.0,3.0,2.3,1.8,2.1
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2014/15,8.7,6.0,2.7,2.2,2.0,2.0
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2015/16,9.8,6.8,3.0,2.0,2.0,2.0
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2016/17,9.4,6.4,3.0,2.0,2.2,2.2
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2017/18,8.6,5.6,2.9,2.1,2.2,2.1
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2018/19,10.7,7.0,3.7,2.0,2.3,2.1
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2019/20,10.8,7.8,3.0,2.2,1.9,2.2
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2020/21,7.9,5.5,2.5,1.7,1.4,1.5
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2021/22,13.5,10.8,2.7,2.7,3.1,2.6
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2022/23,16.3,13.1,3.2,3.2,3.0,3.1
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2023/24,13.2,9.8,3.4,3.2,3.2,3.3
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2024/25,13.7,10.2,3.5,3.0,2.7,3.0
+30422,01Y08,Lessing-Gymnasium,Gymnasien,Mitte,Wedding,2025/26,11.9,9.2,2.7,2.6,2.6,3.0
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2010/11,4.9,3.0,1.9,2.6,2.0,2.3
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2011/12,6.4,3.9,2.5,2.4,1.9,2.1
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2012/13,7.2,5.0,2.2,2.5,1.7,2.1
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2013/14,10.0,7.2,2.8,2.3,1.9,2.1
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2014/15,10.7,8.1,2.6,2.2,1.7,2.0
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2015/16,10.0,7.6,2.4,2.0,1.8,2.0
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2016/17,7.7,5.7,2.0,2.0,1.8,2.2
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2017/18,9.1,6.9,2.2,2.1,1.8,2.1
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2018/19,8.2,6.7,1.6,2.0,1.9,2.1
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2019/20,8.2,6.7,1.5,2.2,1.7,2.2
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2020/21,7.1,6.4,0.8,1.7,1.2,1.5
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2021/22,12.2,9.8,2.5,2.7,2.3,2.6
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2022/23,11.7,8.5,3.3,3.2,2.6,3.1
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2023/24,13.2,9.9,3.3,3.2,2.7,3.3
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2024/25,12.2,9.3,2.9,3.0,2.5,3.0
+30934,06Y10,Lilienthal-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2025/26,12.9,10.0,2.9,2.6,2.4,3.0
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2010/11,8.3,6.9,1.5,2.6,3.1,2.3
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2011/12,8.2,7.0,1.2,2.4,2.7,2.1
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2012/13,8.4,6.5,1.9,2.5,2.7,2.1
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2013/14,7.3,5.7,1.6,2.3,2.5,2.1
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2014/15,8.3,7.2,1.1,2.2,2.1,2.0
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2015/16,8.1,6.9,1.2,2.0,2.0,2.0
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2016/17,7.1,5.7,1.4,2.0,2.3,2.2
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2017/18,8.2,6.8,1.4,2.1,2.0,2.1
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2018/19,7.6,6.3,1.4,2.0,2.0,2.1
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2019/20,10.5,8.4,2.1,2.2,2.2,2.2
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2020/21,4.9,3.3,1.6,1.7,1.3,1.5
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2021/22,8.4,5.7,2.7,2.7,2.3,2.6
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2022/23,11.6,8.5,3.1,3.2,2.9,3.1
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2023/24,9.8,7.2,2.6,3.2,2.8,3.3
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2024/25,8.7,6.1,2.6,3.0,2.5,3.0
+31062,05Y05,Lily-Braun-Gymnasium,Gymnasien,Spandau,Spandau,2025/26,8.0,5.4,2.6,2.6,2.6,3.0
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2010/11,7.6,4.9,2.7,2.6,2.5,2.3
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2011/12,6.9,4.8,2.1,2.4,2.7,2.1
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2012/13,10.0,7.1,2.9,2.5,2.5,2.1
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2013/14,8.3,5.6,2.7,2.3,2.4,2.1
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2014/15,9.1,6.1,3.0,2.2,2.4,2.0
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2015/16,7.3,5.1,2.3,2.0,2.7,2.0
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2016/17,7.6,5.1,2.6,2.0,2.6,2.2
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2017/18,8.3,6.0,2.2,2.1,2.5,2.1
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2018/19,9.1,7.1,2.0,2.0,2.6,2.1
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2019/20,9.5,6.8,2.7,2.2,2.5,2.2
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2020/21,6.8,3.7,3.1,1.7,1.7,1.5
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2021/22,9.8,5.1,4.7,2.7,2.7,2.6
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2022/23,9.9,5.2,4.7,3.2,3.1,3.1
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2023/24,13.0,8.5,4.5,3.2,3.5,3.3
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2024/25,15.0,9.8,5.2,3.0,3.6,3.0
+30040,07Y05,Luise-Henriette-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Tempelhof,2025/26,23.8,19.6,4.2,2.6,3.6,3.0
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2010/11,7.9,5.1,2.7,2.6,1.5,2.3
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2011/12,7.6,4.9,2.7,2.4,1.5,2.1
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2012/13,7.9,5.1,2.8,2.5,1.6,2.1
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2013/14,8.1,5.2,2.9,2.3,1.8,2.1
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2014/15,8.3,5.1,3.3,2.2,1.9,2.0
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2015/16,7.2,4.4,2.8,2.0,2.1,2.0
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2016/17,8.3,4.8,3.5,2.0,2.2,2.2
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2017/18,11.5,6.2,5.3,2.1,2.3,2.1
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2018/19,9.2,5.6,3.6,2.0,2.2,2.1
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2019/20,9.4,5.4,4.0,2.2,2.4,2.2
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2020/21,0.0,0.0,0.0,1.7,1.5,1.5
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2021/22,10.9,6.0,4.9,2.7,3.0,2.6
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2022/23,15.6,12.0,3.7,3.2,3.4,3.1
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2023/24,13.6,10.6,3.0,3.2,3.2,3.3
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2024/25,13.7,12.1,1.6,3.0,3.3,3.0
+30282,11Y10,Manfred-von-Ardenne-Gymnasium,Gymnasien,Lichtenberg,Alt-Hohenschönhausen,2025/26,12.1,10.3,1.8,2.6,3.0,3.0
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2010/11,7.3,5.3,2.0,2.6,3.1,2.3
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2011/12,7.5,5.2,2.3,2.4,2.7,2.1
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2012/13,6.8,4.2,2.6,2.5,2.7,2.1
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2013/14,7.3,4.9,2.4,2.3,2.5,2.1
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2014/15,7.2,4.8,2.4,2.2,2.1,2.0
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2015/16,8.5,7.1,1.4,2.0,2.0,2.0
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2016/17,9.3,7.4,2.0,2.0,2.3,2.2
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2017/18,10.7,8.3,2.4,2.1,2.0,2.1
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2018/19,9.5,8.1,1.5,2.0,2.0,2.1
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2019/20,9.4,8.5,0.9,2.2,2.2,2.2
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2020/21,5.4,4.3,1.2,1.7,1.3,1.5
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2021/22,12.0,10.8,1.2,2.7,2.3,2.6
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2022/23,14.8,13.0,1.8,3.2,2.9,3.1
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2023/24,12.2,10.4,1.8,3.2,2.8,3.3
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2024/25,11.3,9.6,1.7,3.0,2.5,3.0
+30685,05Y03,Margot-Friedländer-Gymnasium,Gymnasien,Spandau,Kladow,2025/26,14.4,13.3,1.1,2.6,2.6,3.0
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2010/11,11.5,4.9,6.6,2.6,3.0,2.3
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2011/12,8.4,5.6,2.8,2.4,2.4,2.1
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2012/13,7.7,5.3,2.5,2.5,2.3,2.1
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2013/14,7.9,5.5,2.3,2.3,2.3,2.1
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2014/15,8.5,6.3,2.2,2.2,2.2,2.0
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2015/16,9.8,7.6,2.3,2.0,2.0,2.0
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2016/17,14.5,11.3,3.3,2.0,2.3,2.2
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2017/18,12.3,9.2,3.1,2.1,1.8,2.1
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2018/19,12.7,11.0,1.7,2.0,1.9,2.1
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2019/20,15.1,14.7,0.4,2.2,2.1,2.2
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2020/21,7.7,7.4,0.3,1.7,1.6,1.5
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2021/22,15.6,15.6,0.0,2.7,2.3,2.6
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2022/23,16.6,16.5,0.1,3.2,3.6,3.1
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2023/24,16.2,15.7,0.5,3.2,3.2,3.3
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2024/25,18.7,18.0,0.7,3.0,3.1,3.0
+30137,04Y10,Marie-Curie-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Wilmersdorf,2025/26,17.9,14.7,3.2,2.6,3.1,3.0
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2010/11,11.5,9.2,2.3,2.6,2.0,2.3
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2011/12,9.3,6.8,2.4,2.4,1.9,2.1
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2012/13,8.5,6.4,2.0,2.5,1.6,2.1
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2013/14,9.1,6.9,2.2,2.3,1.6,2.1
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2014/15,11.8,9.2,2.6,2.2,1.6,2.0
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2015/16,10.2,8.2,2.1,2.0,1.4,2.0
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2016/17,10.8,8.4,2.4,2.0,1.7,2.2
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2017/18,7.2,5.7,1.5,2.1,1.8,2.1
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2018/19,8.6,6.9,1.7,2.0,1.9,2.1
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2019/20,10.9,9.1,1.8,2.2,1.9,2.2
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2020/21,6.7,4.9,1.8,1.7,1.4,1.5
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2021/22,11.5,8.2,3.3,2.7,2.6,2.6
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2022/23,14.8,10.1,4.7,3.2,2.7,3.1
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2023/24,13.2,10.3,2.9,3.2,2.7,3.3
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2024/25,12.6,10.1,2.5,3.0,2.5,3.0
+30649,03Y15,Max-Delbrück-Gymnasium,Gymnasien,Pankow,Niederschönhausen,2025/26,12.7,10.2,2.5,2.6,2.5,3.0
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2010/11,6.4,5.3,1.1,2.6,1.9,2.3
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2011/12,5.8,5.0,0.8,2.4,1.9,2.1
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2012/13,6.2,5.2,1.0,2.5,1.8,2.1
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2013/14,6.3,5.2,1.1,2.3,1.8,2.1
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2014/15,7.2,5.9,1.3,2.2,2.0,2.0
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2015/16,6.8,5.7,1.1,2.0,2.0,2.0
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2016/17,7.0,5.6,1.4,2.0,2.2,2.2
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2017/18,7.6,6.7,1.0,2.1,2.2,2.1
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2018/19,9.2,6.6,2.6,2.0,2.3,2.1
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2019/20,9.3,6.3,3.0,2.2,1.9,2.2
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2020/21,5.9,4.3,1.6,1.7,1.4,1.5
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2021/22,8.2,6.1,2.1,2.7,3.1,2.6
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2022/23,10.0,6.7,3.4,3.2,3.0,3.1
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2023/24,10.5,6.6,3.9,3.2,3.2,3.3
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2024/25,9.9,5.8,4.1,3.0,2.7,3.0
+30303,01Y11,Max-Planck-Gymnasium,Gymnasien,Mitte,Mitte,2025/26,10.5,6.6,3.9,2.6,2.6,3.0
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2010/11,9.3,7.6,1.7,2.6,1.8,2.3
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2011/12,4.2,3.6,0.6,2.4,1.7,2.1
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2012/13,10.6,8.5,2.1,2.5,2.0,2.1
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2013/14,11.1,9.1,2.0,2.3,1.8,2.1
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2014/15,10.9,9.1,1.7,2.2,2.0,2.0
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2015/16,11.4,11.0,0.4,2.0,2.0,2.0
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2016/17,11.4,11.2,0.2,2.0,2.3,2.2
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2017/18,11.9,11.7,0.3,2.1,1.9,2.1
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2018/19,13.3,12.8,0.5,2.0,1.9,2.1
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2019/20,11.3,11.0,0.3,2.2,2.0,2.2
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2020/21,8.1,7.3,0.8,1.7,1.2,1.5
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2021/22,12.4,11.6,0.8,2.7,2.3,2.6
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2022/23,13.5,12.3,1.2,3.2,3.4,3.1
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2023/24,13.2,11.7,1.5,3.2,4.4,3.3
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2024/25,13.1,11.8,1.3,3.0,3.9,3.0
+30562,10Y11,Melanchthon-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2025/26,13.6,10.2,3.4,2.6,3.8,3.0
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2010/11,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2011/12,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2012/13,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2013/14,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2014/15,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2015/16,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2016/17,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2017/18,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2018/19,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2019/20,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2020/21,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2021/22,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2022/23,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2023/24,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2024/25,,,,,,
+31084,04P35,Mentora Gymnasium (KEIN Schulbetrieb),Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2025/26,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2010/11,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2011/12,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2012/13,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2013/14,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2014/15,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2015/16,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2016/17,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2017/18,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2018/19,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2019/20,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2020/21,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2021/22,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2022/23,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2023/24,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2024/25,,,,,,
+30300,04P24,Moser-Schule - Schweizer Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2025/26,,,,,,
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2010/11,9.0,5.1,3.9,2.6,1.4,2.3
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2011/12,12.0,8.8,3.2,2.4,1.5,2.1
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2012/13,9.6,6.6,3.0,2.5,2.0,2.1
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2013/14,10.4,8.3,2.0,2.3,1.8,2.1
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2014/15,12.6,9.2,3.4,2.2,1.6,2.0
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2015/16,12.1,5.7,6.4,2.0,1.2,2.0
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2016/17,15.7,11.5,4.2,2.0,1.8,2.2
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2017/18,12.7,9.0,3.7,2.1,2.2,2.1
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2018/19,12.0,6.9,5.2,2.0,2.3,2.1
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2019/20,13.2,6.7,6.5,2.2,1.9,2.2
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2020/21,7.9,6.2,1.7,1.7,1.4,1.5
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2021/22,12.5,5.7,6.8,2.7,3.1,2.6
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2022/23,15.2,7.8,7.3,3.2,3.0,3.1
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2023/24,14.2,5.7,8.5,3.2,3.2,3.3
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2024/25,12.0,6.4,5.6,3.0,2.7,3.0
+30312,01Y04,Musikgymnasium Carl Philipp Emanuel Bach,Gymnasien,Mitte,Mitte,2025/26,17.5,7.7,9.8,2.6,2.6,3.0
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2010/11,8.7,7.5,1.2,2.6,1.8,2.3
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2011/12,6.8,5.2,1.6,2.4,1.7,2.1
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2012/13,8.4,7.3,1.1,2.5,2.0,2.1
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2013/14,9.2,8.5,0.8,2.3,1.8,2.1
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2014/15,8.9,8.1,0.7,2.2,2.0,2.0
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2015/16,13.4,12.2,1.2,2.0,2.0,2.0
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2016/17,11.6,10.1,1.6,2.0,2.3,2.2
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2017/18,8.3,7.2,1.0,2.1,1.9,2.1
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2018/19,13.7,12.0,1.7,2.0,1.9,2.1
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2019/20,11.8,11.0,0.8,2.2,2.0,2.2
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2020/21,8.3,7.8,0.5,1.7,1.2,1.5
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2021/22,12.1,10.4,1.7,2.7,2.3,2.6
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2022/23,17.1,15.4,1.7,3.2,3.4,3.1
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2023/24,21.6,19.1,2.5,3.2,4.4,3.3
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2024/25,21.0,19.2,1.8,3.0,3.9,3.0
+30800,10Y02,Otto-Nagel-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2025/26,21.5,19.7,1.8,2.6,3.8,3.0
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2010/11,10.1,9.2,0.9,2.6,2.5,2.3
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2011/12,10.3,9.6,0.7,2.4,2.7,2.1
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2012/13,11.0,10.0,1.0,2.5,2.5,2.1
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2013/14,10.5,9.5,1.0,2.3,2.4,2.1
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2014/15,9.4,7.9,1.5,2.2,2.4,2.0
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2015/16,10.4,8.5,1.9,2.0,2.7,2.0
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2016/17,11.5,9.5,2.0,2.0,2.6,2.2
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2017/18,10.6,8.7,2.0,2.1,2.5,2.1
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2018/19,11.4,9.2,2.2,2.0,2.6,2.1
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2019/20,11.4,9.2,2.2,2.2,2.5,2.2
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2020/21,5.7,4.3,1.5,1.7,1.7,1.5
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2021/22,11.9,9.0,2.9,2.7,2.7,2.6
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2022/23,12.9,9.8,3.1,3.2,3.1,3.1
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2023/24,13.5,10.8,2.7,3.2,3.5,3.3
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2024/25,12.5,9.6,2.9,3.0,3.6,3.0
+30221,07Y04,Paul-Natorp-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2025/26,13.9,11.0,2.9,2.6,3.6,3.0
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2010/11,7.7,5.9,1.7,2.6,2.0,2.3
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2011/12,6.6,5.3,1.3,2.4,1.9,2.1
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2012/13,8.5,6.5,2.0,2.5,1.7,2.1
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2013/14,7.2,5.6,1.7,2.3,1.9,2.1
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2014/15,9.1,7.4,1.8,2.2,1.7,2.0
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2015/16,9.1,7.1,2.0,2.0,1.8,2.0
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2016/17,8.8,6.9,1.9,2.0,1.8,2.2
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2017/18,7.2,6.1,1.1,2.1,1.8,2.1
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2018/19,9.6,7.5,2.1,2.0,1.9,2.1
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2019/20,10.7,10.5,0.2,2.2,1.7,2.2
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2020/21,4.9,4.7,0.1,1.7,1.2,1.5
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2021/22,8.2,7.9,0.2,2.7,2.3,2.6
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2022/23,7.3,7.0,0.3,3.2,2.6,3.1
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2023/24,15.5,15.2,0.3,3.2,2.7,3.3
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2024/25,16.6,16.0,0.6,3.0,2.5,3.0
+30171,06Y07,Paulsen-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Steglitz,2025/26,14.0,13.0,1.0,2.6,2.4,3.0
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2010/11,9.5,7.9,1.7,2.6,2.0,2.3
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2011/12,7.8,6.9,0.9,2.4,1.9,2.1
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2012/13,8.5,7.4,1.1,2.5,1.6,2.1
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2013/14,7.4,6.5,0.9,2.3,1.6,2.1
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2014/15,8.2,6.7,1.5,2.2,1.6,2.0
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2015/16,7.9,6.9,0.9,2.0,1.4,2.0
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2016/17,8.2,7.0,1.2,2.0,1.7,2.2
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2017/18,7.9,6.1,1.7,2.1,1.8,2.1
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2018/19,7.0,5.6,1.4,2.0,1.9,2.1
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2019/20,7.3,5.8,1.5,2.2,1.9,2.2
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2020/21,4.4,3.0,1.3,1.7,1.4,1.5
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2021/22,8.6,6.3,2.3,2.7,2.6,2.6
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2022/23,8.1,5.8,2.3,3.2,2.7,3.1
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2023/24,4.5,3.0,1.5,3.2,2.7,3.3
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2024/25,9.0,6.5,2.5,3.0,2.5,3.0
+30783,03Y14,Primo-Levi-Gymnasium,Gymnasien,Pankow,Weißensee,2025/26,8.9,6.5,2.4,2.6,2.5,3.0
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2010/11,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2011/12,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2012/13,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2013/14,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2014/15,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2015/16,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2016/17,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2017/18,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2018/19,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2019/20,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2020/21,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2021/22,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2022/23,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2023/24,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2024/25,,,,,,
+29986,12P07,Private Goethe-Schulen,Gymnasien,Reinickendorf,Wittenau,2025/26,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2010/11,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2011/12,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2012/13,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2013/14,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2014/15,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2015/16,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2016/17,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2017/18,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2018/19,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2019/20,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2020/21,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2021/22,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2022/23,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2023/24,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2024/25,,,,,,
+31325,04P47,Privates Europa-Gymnasium Berlin,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2025/26,,,,,,
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2010/11,,,,,,
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2011/12,,,,,,
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2012/13,,,,,,
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2013/14,,,,,,
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2014/15,,,,,,
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2015/16,,,,,,
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2016/17,,,,,,
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2017/18,,,,,,
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2018/19,,,,,,
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2019/20,,,,,,
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2020/21,,,,,,
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2021/22,,,,,,
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2022/23,,,,,,
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2023/24,15.4,7.8,7.6,3.2,3.1,3.3
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2024/25,17.7,11.1,6.6,3.0,3.0,3.0
+31309,09Y12,Rachel-Carson-Gymnasium,Gymnasien,Treptow-Köpenick,Baumschulenweg,2025/26,18.5,10.6,7.9,2.6,2.9,3.0
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2010/11,9.3,5.8,3.4,2.6,2.5,2.3
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2011/12,9.8,6.2,3.6,2.4,2.7,2.1
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2012/13,9.7,6.6,3.1,2.5,2.5,2.1
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2013/14,7.5,4.9,2.5,2.3,2.4,2.1
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2014/15,4.7,3.2,1.5,2.2,2.4,2.0
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2015/16,4.5,3.2,1.3,2.0,2.7,2.0
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2016/17,6.7,4.3,2.5,2.0,2.6,2.2
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2017/18,10.3,8.0,2.3,2.1,2.5,2.1
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2018/19,11.0,7.9,3.1,2.0,2.6,2.1
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2019/20,11.3,5.2,6.1,2.2,2.5,2.2
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2020/21,11.7,5.5,6.3,1.7,1.7,1.5
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2021/22,10.5,6.2,4.3,2.7,2.7,2.6
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2022/23,12.6,8.4,4.2,3.2,3.1,3.1
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2023/24,13.0,8.4,4.6,3.2,3.5,3.3
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2024/25,12.8,6.2,6.6,3.0,3.6,3.0
+29993,07Y03,Rheingau-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Friedenau,2025/26,12.6,7.7,4.9,2.6,3.6,3.0
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2010/11,9.2,6.8,2.3,2.6,2.5,2.3
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2011/12,9.1,6.3,2.8,2.4,2.7,2.1
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2012/13,10.3,7.2,3.1,2.5,2.5,2.1
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2013/14,9.3,6.4,2.9,2.3,2.4,2.1
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2014/15,9.7,6.6,3.1,2.2,2.4,2.0
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2015/16,9.6,6.9,2.7,2.0,2.7,2.0
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2016/17,10.3,7.6,2.7,2.0,2.6,2.2
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2017/18,7.8,5.2,2.6,2.1,2.5,2.1
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2018/19,10.4,7.5,3.0,2.0,2.6,2.1
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2019/20,10.9,8.2,2.7,2.2,2.5,2.2
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2020/21,9.4,5.9,3.5,1.7,1.7,1.5
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2021/22,12.6,4.2,8.4,2.7,2.7,2.6
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2022/23,7.5,3.8,3.7,3.2,3.1,3.1
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2023/24,8.0,3.7,4.3,3.2,3.5,3.3
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2024/25,6.2,3.3,2.9,3.0,3.6,3.0
+29991,07Y01,Robert-Blum-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2025/26,7.3,3.4,3.9,2.6,3.6,3.0
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2010/11,,,,,,
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2011/12,,,,,,
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2012/13,,,,,,
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2013/14,7.0,5.6,1.4,2.3,1.6,2.1
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2014/15,5.5,4.7,0.8,2.2,1.6,2.0
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2015/16,6.1,5.1,1.0,2.0,1.4,2.0
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2016/17,6.3,5.4,0.8,2.0,1.7,2.2
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2017/18,6.2,5.5,0.7,2.1,1.8,2.1
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2018/19,6.3,5.4,0.9,2.0,1.9,2.1
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2019/20,6.3,5.4,0.9,2.2,1.9,2.2
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2020/21,4.3,3.5,0.8,1.7,1.4,1.5
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2021/22,7.0,5.8,1.2,2.7,2.6,2.6
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2022/23,7.4,6.1,1.3,3.2,2.7,3.1
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2023/24,10.0,8.0,2.0,3.2,2.7,3.3
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2024/25,9.1,6.8,2.3,3.0,2.5,3.0
+31048,03Y16,Robert-Havemann-Gymnasium,Gymnasien,Pankow,Karow,2025/26,7.9,6.4,1.5,2.6,2.5,3.0
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2010/11,11.6,6.9,4.7,2.6,2.7,2.3
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2011/12,10.2,5.9,4.3,2.4,2.2,2.1
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2012/13,11.1,6.5,4.6,2.5,1.8,2.1
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2013/14,9.4,6.1,3.3,2.3,1.9,2.1
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2014/15,11.6,7.7,3.9,2.2,2.0,2.0
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2015/16,10.0,6.8,3.2,2.0,1.7,2.0
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2016/17,8.9,5.9,3.0,2.0,2.0,2.2
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2017/18,9.1,6.5,2.6,2.1,1.8,2.1
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2018/19,9.7,7.1,2.5,2.0,1.8,2.1
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2019/20,10.6,7.6,3.0,2.2,1.9,2.2
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2020/21,7.3,5.2,2.1,1.7,1.4,1.5
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2021/22,11.3,6.4,4.9,2.7,2.5,2.6
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2022/23,12.2,7.7,4.5,3.2,3.1,3.1
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2023/24,18.6,13.5,5.1,3.2,3.9,3.3
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2024/25,21.6,16.7,4.9,3.0,3.0,3.0
+30587,02Y07,Robert-Koch-Gymnasium,Gymnasien,Friedrichshain-Kreuzberg,Kreuzberg,2025/26,13.7,11.2,2.5,2.6,3.0,3.0
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2010/11,9.4,7.3,2.1,2.6,2.5,2.3
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2011/12,7.8,6.0,1.8,2.4,1.5,2.1
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2012/13,9.1,7.4,1.7,2.5,2.7,2.1
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2013/14,10.0,7.9,2.1,2.3,2.3,2.1
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2014/15,9.0,7.1,1.9,2.2,2.0,2.0
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2015/16,8.4,6.7,1.7,2.0,2.2,2.0
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2016/17,9.6,7.3,2.3,2.0,2.4,2.2
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2017/18,9.2,7.1,2.1,2.1,2.2,2.1
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2018/19,9.7,7.8,1.9,2.0,2.5,2.1
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2019/20,10.2,7.9,2.3,2.2,3.2,2.2
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2020/21,7.3,4.5,2.8,1.7,1.9,1.5
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2021/22,9.8,7.2,2.7,2.7,2.9,2.6
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2022/23,10.0,7.3,2.7,3.2,3.4,3.1
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2023/24,9.3,7.3,2.0,3.2,3.2,3.3
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2024/25,10.9,8.4,2.5,3.0,3.4,3.0
+30872,12Y07,Romain-Rolland-Gymnasium,Gymnasien,Reinickendorf,Wittenau,2025/26,11.6,8.9,2.7,2.6,3.1,3.0
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2010/11,,,,,,
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2011/12,,,,,,
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2012/13,,,,,,
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2013/14,,,,,,
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2014/15,,,,,,
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2015/16,,,,,,
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2016/17,,,,,,
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2017/18,,,,,,
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2018/19,,,,,,
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2019/20,,,,,,
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2020/21,,,,,,
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2021/22,,,,,,
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2022/23,,,,,,
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2023/24,,,,,,
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2024/25,11.2,5.4,5.8,3.0,2.7,3.0
+31327,01Y13,Rosalind-Franklin-Gymnasium,Gymnasien,Mitte,Moabit,2025/26,8.7,6.5,2.2,2.6,2.6,3.0
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2010/11,7.4,5.2,2.2,2.6,2.0,2.3
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2011/12,7.3,4.6,2.6,2.4,1.9,2.1
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2012/13,8.1,5.2,3.0,2.5,1.6,2.1
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2013/14,8.1,5.9,2.2,2.3,1.6,2.1
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2014/15,8.3,5.8,2.5,2.2,1.6,2.0
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2015/16,8.3,6.3,2.0,2.0,1.4,2.0
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2016/17,7.4,6.2,1.1,2.0,1.7,2.2
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2017/18,8.1,6.7,1.4,2.1,1.8,2.1
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2018/19,6.8,5.5,1.3,2.0,1.9,2.1
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2019/20,7.5,5.7,1.8,2.2,1.9,2.2
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2020/21,3.8,3.5,0.3,1.7,1.4,1.5
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2021/22,6.4,6.0,0.4,2.7,2.6,2.6
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2022/23,8.7,7.3,1.4,3.2,2.7,3.1
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2023/24,8.9,7.3,1.6,3.2,2.7,3.3
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2024/25,7.5,6.0,1.5,3.0,2.5,3.0
+30650,03Y10,Rosa-Luxemburg-Gymnasium,Gymnasien,Pankow,Pankow,2025/26,6.4,4.9,1.5,2.6,2.5,3.0
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2010/11,9.7,3.9,5.8,2.6,2.5,2.3
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2011/12,8.4,5.2,3.3,2.4,2.7,2.1
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2012/13,9.8,6.3,3.6,2.5,2.5,2.1
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2013/14,10.6,7.4,3.3,2.3,2.4,2.1
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2014/15,10.8,7.2,3.6,2.2,2.4,2.0
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2015/16,10.3,7.2,3.1,2.0,2.7,2.0
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2016/17,10.5,6.5,4.0,2.0,2.6,2.2
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2017/18,12.1,9.3,2.8,2.1,2.5,2.1
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2018/19,21.4,15.4,6.0,2.0,2.6,2.1
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2019/20,12.4,8.4,4.0,2.2,2.5,2.2
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2020/21,8.8,6.3,2.5,1.7,1.7,1.5
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2021/22,13.4,5.6,7.8,2.7,2.7,2.6
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2022/23,15.0,9.0,6.0,3.2,3.1,3.1
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2023/24,13.6,5.6,8.0,3.2,3.5,3.3
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2024/25,16.2,8.1,8.1,3.0,3.6,3.0
+29992,07Y02,Rückert-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Schöneberg,2025/26,16.8,8.0,8.8,2.6,3.6,3.0
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2010/11,10.8,8.5,2.3,2.6,1.8,2.3
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2011/12,10.2,8.2,2.0,2.4,1.7,2.1
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2012/13,11.7,9.6,2.2,2.5,2.0,2.1
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2013/14,9.8,7.9,1.9,2.3,1.8,2.1
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2014/15,8.8,6.8,2.1,2.2,2.0,2.0
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2015/16,9.7,7.7,2.0,2.0,2.0,2.0
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2016/17,10.9,8.7,2.2,2.0,2.3,2.2
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2017/18,12.2,9.8,2.3,2.1,1.9,2.1
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2018/19,13.6,11.2,2.4,2.0,1.9,2.1
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2019/20,16.8,13.7,3.1,2.2,2.0,2.2
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2020/21,10.0,8.5,1.5,1.7,1.2,1.5
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2021/22,12.3,10.6,1.7,2.7,2.3,2.6
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2022/23,11.3,9.2,2.2,3.2,3.4,3.1
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2023/24,11.6,4.4,7.2,3.2,4.4,3.3
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2024/25,17.9,13.8,4.1,3.0,3.9,3.0
+30846,10Y08,Sartre-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Hellersdorf,2025/26,13.5,12.7,0.8,2.6,3.8,3.0
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2010/11,7.9,7.0,0.9,2.6,2.0,2.3
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2011/12,7.4,6.4,1.0,2.4,1.9,2.1
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2012/13,9.4,8.0,1.4,2.5,1.7,2.1
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2013/14,9.2,7.5,1.7,2.3,1.9,2.1
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2014/15,8.6,7.1,1.5,2.2,1.7,2.0
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2015/16,9.1,8.2,0.9,2.0,1.8,2.0
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2016/17,8.8,8.3,0.5,2.0,1.8,2.2
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2017/18,8.1,7.5,0.6,2.1,1.8,2.1
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2018/19,10.2,9.4,0.7,2.0,1.9,2.1
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2019/20,8.6,8.0,0.6,2.2,1.7,2.2
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2020/21,5.1,4.7,0.4,1.7,1.2,1.5
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2021/22,10.6,9.7,0.9,2.7,2.3,2.6
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2022/23,10.7,9.8,0.9,3.2,2.6,3.1
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2023/24,10.5,9.9,0.6,3.2,2.7,3.3
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2024/25,9.9,9.4,0.5,3.0,2.5,3.0
+29932,06Y01,Schadow-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Zehlendorf,2025/26,9.7,9.2,0.5,2.6,2.4,3.0
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2010/11,15.9,10.4,5.5,2.6,3.0,2.3
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2011/12,8.9,6.8,2.1,2.4,2.4,2.1
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2012/13,10.3,7.8,2.5,2.5,2.3,2.1
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2013/14,12.2,9.7,2.5,2.3,2.3,2.1
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2014/15,13.5,10.7,2.8,2.2,2.2,2.0
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2015/16,12.8,11.2,1.6,2.0,2.0,2.0
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2016/17,13.4,11.2,2.1,2.0,2.3,2.2
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2017/18,13.4,11.3,2.1,2.1,1.8,2.1
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2018/19,13.2,11.4,1.8,2.0,1.9,2.1
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2019/20,12.3,10.6,1.7,2.2,2.1,2.2
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2020/21,10.8,10.2,0.6,1.7,1.6,1.5
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2021/22,16.5,15.1,1.5,2.7,2.3,2.6
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2022/23,18.0,15.5,2.5,3.2,3.6,3.1
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2023/24,18.8,15.1,3.7,3.2,3.2,3.3
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2024/25,16.2,13.7,2.5,3.0,3.1,3.0
+30756,04Y01,Schiller-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2025/26,17.0,14.0,3.0,2.6,3.1,3.0
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2010/11,6.8,5.8,1.0,2.6,1.4,2.3
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2011/12,8.0,6.6,1.4,2.4,2.1,2.1
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2012/13,11.0,8.5,2.5,2.5,2.0,2.1
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2013/14,13.7,10.4,3.2,2.3,1.3,2.1
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2014/15,6.7,6.4,3.2,2.2,1.6,2.0
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2015/16,4.9,4.8,0.1,2.0,1.2,2.0
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2016/17,4.8,4.6,0.2,2.0,1.8,2.2
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2017/18,4.9,4.6,0.3,2.1,2.2,2.1
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2018/19,8.0,7.0,1.1,2.0,2.5,2.1
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2019/20,16.1,15.2,0.9,2.2,3.2,2.2
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2020/21,5.3,4.3,1.0,1.7,1.9,1.5
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2021/22,20.0,5.6,14.4,2.7,2.9,2.6
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2022/23,8.1,6.3,1.9,3.2,3.4,3.1
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2023/24,8.4,6.8,1.6,3.2,3.2,3.3
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2024/25,7.1,5.8,1.3,3.0,3.4,3.0
+30865,12Y06,Schulfarm Insel Scharfenberg,Gymnasien,Reinickendorf,Tegel,2025/26,7.9,6.4,1.5,2.6,3.1,3.0
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2010/11,7.9,5.7,2.2,2.6,3.0,2.3
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2011/12,6.9,5.2,1.7,2.4,2.4,2.1
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2012/13,7.1,5.3,1.8,2.5,2.3,2.1
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2013/14,6.1,4.2,1.8,2.3,2.3,2.1
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2014/15,5.5,4.1,1.5,2.2,2.2,2.0
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2015/16,5.6,4.2,1.4,2.0,2.0,2.0
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2016/17,5.9,4.5,1.4,2.0,2.3,2.2
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2017/18,6.2,4.5,1.7,2.1,1.8,2.1
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2018/19,6.5,5.4,1.1,2.0,1.9,2.1
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2019/20,6.7,4.8,1.9,2.2,2.1,2.2
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2020/21,4.2,2.9,1.3,1.7,1.6,1.5
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2021/22,8.3,5.9,2.4,2.7,2.3,2.6
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2022/23,8.5,5.0,3.6,3.2,3.6,3.1
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2023/24,10.6,5.8,4.8,3.2,3.2,3.3
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2024/25,6.3,4.3,2.0,3.0,3.1,3.0
+30758,04Y03,Sophie-Charlotte-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Charlottenburg,2025/26,6.4,4.2,2.2,2.6,3.1,3.0
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2010/11,7.2,4.2,3.0,2.6,1.8,2.3
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2011/12,7.5,5.0,2.5,2.4,1.7,2.1
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2012/13,9.6,6.3,3.3,2.5,2.0,2.1
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2013/14,7.7,4.8,2.9,2.3,1.8,2.1
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2014/15,8.4,5.7,2.7,2.2,2.0,2.0
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2015/16,8.2,5.0,3.2,2.0,2.0,2.0
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2016/17,9.9,5.6,4.3,2.0,2.3,2.2
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2017/18,7.9,4.9,3.0,2.1,1.9,2.1
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2018/19,9.8,5.9,3.9,2.0,1.9,2.1
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2019/20,9.2,5.0,4.2,2.2,2.0,2.2
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2020/21,4.7,1.3,3.3,1.7,1.2,1.5
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2021/22,9.8,6.6,3.2,2.7,2.3,2.6
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2022/23,11.3,6.7,4.6,3.2,3.4,3.1
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2023/24,13.0,8.7,4.3,3.2,4.4,3.3
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2024/25,15.3,10.1,5.2,3.0,3.9,3.0
+30799,10Y01,Tagore-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Marzahn,2025/26,9.2,7.8,1.4,2.6,3.8,3.0
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2010/11,11.6,8.3,3.3,2.6,2.5,2.3
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2011/12,9.6,6.5,3.0,2.4,2.1,2.1
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2012/13,7.9,5.1,2.8,2.5,2.7,2.1
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2013/14,8.3,5.7,2.6,2.3,2.3,2.1
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2014/15,8.5,6.3,2.2,2.2,2.0,2.0
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2015/16,8.5,6.4,2.1,2.0,2.2,2.0
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2016/17,9.1,6.5,2.6,2.0,2.4,2.2
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2017/18,8.3,6.1,2.2,2.1,2.2,2.1
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2018/19,8.6,6.7,1.9,2.0,2.5,2.1
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2019/20,9.1,6.9,2.2,2.2,3.2,2.2
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2020/21,5.1,3.7,1.4,1.7,1.9,1.5
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2021/22,10.8,7.7,3.1,2.7,2.9,2.6
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2022/23,12.1,8.5,3.6,3.2,3.4,3.1
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2023/24,11.1,7.6,3.5,3.2,3.2,3.3
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2024/25,11.1,7.9,3.2,3.0,3.4,3.0
+30866,12Y08,Thomas-Mann-Gymnasium,Gymnasien,Reinickendorf,Märkisches Viertel,2025/26,11.1,8.7,2.4,2.6,3.1,3.0
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2010/11,9.0,5.1,3.9,2.6,2.5,2.3
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2011/12,7.4,3.7,3.7,2.4,2.7,2.1
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2012/13,7.9,4.2,3.7,2.5,2.5,2.1
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2013/14,8.5,4.6,3.9,2.3,2.4,2.1
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2014/15,9.2,5.3,3.9,2.2,2.4,2.0
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2015/16,8.4,5.0,3.3,2.0,2.7,2.0
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2016/17,11.8,8.3,3.5,2.0,2.6,2.2
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2017/18,12.2,8.4,3.8,2.1,2.5,2.1
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2018/19,12.2,9.1,3.1,2.0,2.6,2.1
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2019/20,15.7,10.3,5.4,2.2,2.5,2.2
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2020/21,8.1,5.8,2.3,1.7,1.7,1.5
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2021/22,8.4,6.5,1.9,2.7,2.7,2.6
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2022/23,16.8,13.1,3.7,3.2,3.1,3.1
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2023/24,13.0,9.7,3.3,3.2,3.5,3.3
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2024/25,15.0,12.0,3.0,3.0,3.6,3.0
+30169,07Y08,Ulrich-von-Hutten-Gymnasium,Gymnasien,Tempelhof-Schöneberg,Lichtenrade,2025/26,13.6,10.4,3.2,2.6,3.6,3.0
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2010/11,7.0,5.2,1.8,2.6,3.0,2.3
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2011/12,7.2,5.5,1.6,2.4,2.4,2.1
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2012/13,9.7,7.8,1.8,2.5,2.3,2.1
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2013/14,10.4,8.0,2.4,2.3,2.3,2.1
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2014/15,9.3,7.0,2.3,2.2,2.2,2.0
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2015/16,7.9,5.9,1.9,2.0,2.0,2.0
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2016/17,8.6,6.5,2.1,2.0,2.3,2.2
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2017/18,9.4,6.7,2.7,2.1,1.8,2.1
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2018/19,6.6,4.3,2.3,2.0,1.9,2.1
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2019/20,8.4,5.4,3.0,2.2,2.1,2.2
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2020/21,5.8,4.1,1.7,1.7,1.6,1.5
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2021/22,8.1,5.5,2.6,2.7,2.3,2.6
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2022/23,8.1,5.3,2.8,3.2,3.6,3.1
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2023/24,8.8,5.4,3.4,3.2,3.2,3.3
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2024/25,7.3,6.0,1.3,3.0,3.1,3.0
+30757,04Y02,Wald-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Westend,2025/26,6.4,5.3,1.1,2.6,3.1,3.0
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2010/11,19.0,12.7,6.3,2.6,3.0,2.3
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2011/12,18.0,11.7,6.3,2.4,2.4,2.1
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2012/13,18.7,14.1,4.5,2.5,2.3,2.1
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2013/14,11.5,8.9,2.6,2.3,2.3,2.1
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2014/15,15.8,12.5,3.4,2.2,2.2,2.0
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2015/16,11.7,8.7,3.0,2.0,2.0,2.0
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2016/17,16.2,14.1,2.1,2.0,2.3,2.2
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2017/18,14.5,12.5,2.0,2.1,1.8,2.1
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2018/19,26.3,25.5,0.8,2.0,1.9,2.1
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2019/20,23.7,21.3,2.4,2.2,2.1,2.2
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2020/21,16.8,6.3,10.5,1.7,1.6,1.5
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2021/22,22.4,13.6,8.8,2.7,2.3,2.6
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2022/23,28.5,21.6,6.9,3.2,3.6,3.1
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2023/24,15.6,10.8,4.8,3.2,3.2,3.3
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2024/25,16.0,9.4,6.6,3.0,3.1,3.0
+30136,04Y09,Walther-Rathenau-Gymnasium,Gymnasien,Charlottenburg-Wilmersdorf,Grunewald,2025/26,11.9,9.3,2.6,2.6,3.1,3.0
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2010/11,8.8,6.7,2.1,2.6,2.0,2.3
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2011/12,9.7,6.9,2.8,2.4,1.9,2.1
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2012/13,10.7,8.5,2.2,2.5,1.7,2.1
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2013/14,11.0,8.3,2.6,2.3,1.9,2.1
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2014/15,10.5,8.1,2.4,2.2,1.7,2.0
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2015/16,12.8,10.3,2.5,2.0,1.8,2.0
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2016/17,15.0,13.3,1.7,2.0,1.8,2.2
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2017/18,14.8,12.8,2.1,2.1,1.8,2.1
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2018/19,14.9,13.1,1.8,2.0,1.9,2.1
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2019/20,17.4,14.8,2.6,2.2,1.7,2.2
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2020/21,10.8,9.3,1.5,1.7,1.2,1.5
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2021/22,15.4,11.4,4.0,2.7,2.3,2.6
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2022/23,18.9,14.0,4.9,3.2,2.6,3.1
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2023/24,16.1,12.5,3.6,3.2,2.7,3.3
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2024/25,18.1,16.6,1.5,3.0,2.5,3.0
+29953,06Y05,Werner-von-Siemens-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Nikolassee,2025/26,10.6,8.0,2.6,2.6,2.4,3.0
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2010/11,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2011/12,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2012/13,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2013/14,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2014/15,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2015/16,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2016/17,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2017/18,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2018/19,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2019/20,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2020/21,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2021/22,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2022/23,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2023/24,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2024/25,,,,,,
+30457,05P13,Wilhelmstadt Schulen,Gymnasien,Spandau,Wilhelmstadt,2025/26,,,,,,
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2010/11,9.7,8.6,1.1,2.6,1.8,2.3
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2011/12,9.5,9.0,0.5,2.4,1.7,2.1
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2012/13,12.2,11.3,0.9,2.5,2.0,2.1
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2013/14,13.2,11.8,1.4,2.3,1.8,2.1
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2014/15,10.7,9.6,1.1,2.2,2.0,2.0
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2015/16,13.2,11.7,1.5,2.0,2.0,2.0
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2016/17,11.6,10.4,1.2,2.0,2.3,2.2
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2017/18,14.4,12.2,2.2,2.1,1.9,2.1
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2018/19,13.1,11.9,1.2,2.0,1.9,2.1
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2019/20,15.7,13.6,2.1,2.2,2.0,2.2
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2020/21,8.8,8.1,0.7,1.7,1.2,1.5
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2021/22,13.8,13.1,0.7,2.7,2.3,2.6
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2022/23,14.0,12.8,1.2,3.2,3.4,3.1
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2023/24,14.9,12.8,2.1,3.2,4.4,3.3
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2024/25,13.8,13.5,0.3,3.0,3.9,3.0
+30991,10Y03,Wilhelm-von-Siemens-Gymnasium,Gymnasien,Marzahn-Hellersdorf,Biesdorf,2025/26,12.2,11.8,0.4,2.6,3.8,3.0
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2010/11,5.5,3.5,2.0,2.6,2.0,2.3
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2011/12,6.2,4.1,2.1,2.4,1.9,2.1
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2012/13,6.6,4.6,2.0,2.5,1.7,2.1
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2013/14,7.1,5.1,2.0,2.3,1.9,2.1
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2014/15,7.8,5.6,2.2,2.2,1.7,2.0
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2015/16,9.1,6.6,2.4,2.0,1.8,2.0
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2016/17,9.2,7.2,1.9,2.0,1.8,2.2
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2017/18,7.5,6.7,0.8,2.1,1.8,2.1
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2018/19,10.1,8.0,2.1,2.0,1.9,2.1
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2019/20,12.0,10.1,1.9,2.2,1.7,2.2
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2020/21,6.8,5.0,1.8,1.7,1.2,1.5
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2021/22,9.2,8.0,1.2,2.7,2.3,2.6
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2022/23,11.4,10.2,1.2,3.2,2.6,3.1
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2023/24,13.5,12.5,1.0,3.2,2.7,3.3
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2024/25,11.7,9.0,2.7,3.0,2.5,3.0
+30936,06Y12,Willi-Graf-Gymnasium,Gymnasien,Steglitz-Zehlendorf,Lichterfelde,2025/26,11.2,8.6,2.6,2.6,2.4,3.0

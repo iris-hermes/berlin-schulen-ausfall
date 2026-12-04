@@ -39,12 +39,22 @@ jobs:
         with:
           python-version: '3.12'
 
+      # Ein Lauf ueber alle Schulen: die drei Seiten filtern daraus ihre Schulart
+      # bzw. aggregieren je Schulart. Rund 24.000 Abrufe, deshalb grosszuegiges
+      # Zeitlimit (die Standardgrenze des Jobs liegt bei 6 Stunden).
       - name: Daten scrapen (nur beim geplanten Lauf oder manuell)
         if: github.event_name != 'push'
-        run: python3 scrape.py --schulart Gemeinschaftsschule
+        timeout-minutes: 300
+        run: python3 scrape.py --all --out data/vertretungen-alle.csv --delay 0.1
 
-      - name: Seite bauen
-        run: python3 build.py --schulart Gemeinschaftsschule --metrik ausfall_pct
+      - name: Seiten bauen
+        run: |
+          python3 build.py --csv data/vertretungen-alle.csv \
+            --schulart Gemeinschaftsschule --metrik ausfall_pct --out dist/index.html
+          python3 build.py --csv data/vertretungen-alle.csv \
+            --schulart Gymnasien --metrik ausfall_pct --out dist/gymnasien.html
+          python3 build.py --modus uebersicht --csv data/vertretungen-alle.csv \
+            --metrik ausfall_pct --out dist/uebersicht.html
 
       - name: Daten zurückschreiben
         if: github.event_name != 'push'

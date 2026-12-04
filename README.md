@@ -1,27 +1,35 @@
-# Unterrichtsausfall an Berliner Gemeinschaftsschulen
+# Unterrichtsausfall an Berliner Schulen
 
-Eine einzelne, in sich geschlossene HTML-Seite, die den Verlauf des
-**Unterrichtsausfalls** aller Berliner Gemeinschaftsschulen über 16 Schuljahre
-zeigt – zusammen mit dem amtlichen Mittelwert der Schulart, dem amtlichen
-Berliner Mittelwert und dem aus den Einzelschulen berechneten **Median**.
+Drei in sich geschlossene HTML-Seiten aus einer Datenquelle: der Verlauf des
+**Unterrichtsausfalls** an Berliner Schulen über 16 Schuljahre (2010/11 bis
+2025/26) – für zwei einzelne Schularten und als Übersicht über alle Schularten.
+
+| Seite | Inhalt | Adresse |
+|---|---|---|
+| `index.html` | alle Gemeinschaftsschulen einzeln, mit amtlichem Schulart-Wert, Berlin-Wert und Median | <https://iris-hermes.github.io/berlin-schulen-ausfall/> |
+| `gymnasien.html` | dasselbe für die Gymnasien (95 Schulen) | <https://iris-hermes.github.io/berlin-schulen-ausfall/gymnasien.html> |
+| `uebersicht.html` | **keine** Einzelschulen: je Schulart ein Paar aus amtlichem Wert (durchgezogen) und Median der Schulen (gestrichelt), dazu eine Berlin-Linie | <https://iris-hermes.github.io/berlin-schulen-ausfall/uebersicht.html> |
 
 Datenquelle: Berliner Schulverzeichnis, Schulporträt →
 „Management und Professionalität › Vertretungsunterricht".
 <https://www.bildung.berlin.de/Schulverzeichnis/>
 
-Veröffentlicht unter <https://iris-hermes.github.io/berlin-schulen-ausfall/>.
-
 ## Struktur
 
 ```
 scrape.py                     Daten aus dem Schulverzeichnis holen
-build.py                      CSV -> dist/index.html (self-contained)
-data/vertretungen.csv         Rohdaten, eine Zeile pro Schule und Schuljahr
-dist/index.html               die fertige Seite (~1,2 MB, inkl. Plotly)
-dist/vertretungen.csv         Kopie der Rohdaten für den Download-Link
-src/template.html             HTML-Gerüst mit Platzhaltern
-src/style.css                 Styles
-src/app.js                    Diagramm, Legende, Interaktion, Export
+build.py                      CSV -> dist/*.html (self-contained), drei Ziele
+data/vertretungen-alle.csv    Rohdaten aller Schulen, eine Zeile pro Schule und Schuljahr
+data/vertretungen-alle.meta.json  Abrufzeitpunkt (schreibt scrape.py)
+dist/index.html               Gemeinschaftsschulen   (~1,2 MB, inkl. Plotly)
+dist/gymnasien.html           Gymnasien
+dist/uebersicht.html          Übersicht aller Schularten
+dist/vertretungen-*.csv       die Daten der jeweiligen Seite für den Download-Link
+src/template.html             HTML-Gerüst der Schulseiten (Platzhalter)
+src/template-uebersicht.html  HTML-Gerüst der Übersichtsseite
+src/style.css                 Styles, Hell/Dunkel über prefers-color-scheme
+src/app.js                    Diagramm, Legende, Interaktion, Export (Schulseiten)
+src/app-uebersicht.js         dasselbe für die Übersichtsseite (Paare statt Schulen)
 vendor/plotly-basic.min.js    Plotly (basic build, lokal – kein CDN)
 .github/workflows/update.yml  jährliches Nachscrapen + Deploy auf GitHub Pages
 ```
@@ -31,23 +39,34 @@ Keine Abhängigkeiten außer der Python-Standardbibliothek (getestet mit 3.12+).
 ## Benutzen
 
 ```bash
-python3 scrape.py                     # alle Gemeinschaftsschulen, ~10 min
-python3 build.py                      # -> dist/index.html
+python3 scrape.py --all --out data/vertretungen-alle.csv   # alle 1433 Einträge
+python3 build.py --schulart Gemeinschaftsschule --out dist/index.html
+python3 build.py --schulart Gymnasien --out dist/gymnasien.html
+python3 build.py --modus uebersicht --out dist/uebersicht.html
 open dist/index.html
 ```
 
-Optionen:
+`build.py` liest standardmäßig `data/vertretungen-alle.csv`; `--csv` zeigt auf
+eine andere Datei, `--out` bestimmt das Ziel (die Navigation zwischen den drei
+Seiten ergibt sich aus dem Dateinamen). `--metrik` kennt drei Kennzahlen:
+`ausfall_pct` (Standard), `vertretung_pct`, `anfall_pct`. Für andere Kennzahlen
+als `ausfall_pct` fehlen die amtlichen Referenzlinien, weil die Quelle sie nur
+für den Ausfall ausweist.
 
-```bash
-python3 scrape.py --schulart Grundschule --delay 0.2
-python3 scrape.py --all               # alle 1433 Einträge (dauert lange)
-python3 build.py --schulart Grundschule --metrik vertretung_pct
-```
+### Wie lange der Scrape dauert
 
-`build.py` kennt drei Kennzahlen: `ausfall_pct` (Standard),
-`vertretung_pct`, `anfall_pct`. Für andere Kennzahlen als `ausfall_pct`
-fehlen die amtlichen Referenzlinien, weil die Quelle sie nur für den Ausfall
-ausweist.
+Ein vollständiger Lauf sind **1433 Listeneinträge × 17 Abrufe ≈ 24.000
+Requests** (je Schule ein Portrait-Aufruf für das Session-Cookie, dann ein
+Aufruf pro Schuljahr). Seriell mit `--delay 0.1` dauert das **gut zwei
+Stunden**; das ist der Preis dafür, dass der Schulserver nur eine Verbindung
+sieht. Für eine einzelne Schulart geht es entsprechend schneller (Gymnasien:
+116 Einträge, ~15 Minuten).
+
+Der Scraper ist **nicht resumierbar** – er schreibt die CSV von vorn. Ein
+abgebrochener Lauf muss also wiederholt werden. Wer nur einzelne Schularten
+braucht, schreibt sie in eigene Dateien (`--schulart`, oder `--schularten "A|B"`
+für mehrere) und baut daraus; für die Übersichtsseite werden aber alle
+Schularten mit Daten gebraucht.
 
 ### Plotly aktualisieren
 
@@ -61,12 +80,43 @@ Der `basic`-Build (~1,2 MB) reicht für Linien-, Hover- und Export-Funktionen.
 Der volle Build wäre ~3,5 MB – für eine Seite, die auch per Link auf dem Handy
 geöffnet wird, unnötig.
 
+## Die Übersichtsseite: warum nur eine Schulart farbig ist
+
+15 Schularten mit Daten ergeben 15 Linienpaare. Alle gleichzeitig in 15 Farben
+zu zeichnen ist nicht lesbar – 30 Linien überlagern sich, und keine Palette der
+Welt hält 15 Farben in einem Diagramm auseinander. Deshalb:
+
+- **Alle Paare stehen gedämpft grau im Diagramm.** Der Unterschied innerhalb
+  eines Paares ist die Strichart: durchgezogen = amtlicher Wert der Schulart,
+  gestrichelt = Median ihrer Schulen. Weil das Paar dieselbe Farbe trägt,
+  gehört es sichtbar zusammen.
+- **Genau ein Paar ist farbig** – das, über dessen Legendenzeile der Zeiger
+  steht (Vorschau) oder das angeklickt wurde (bleibt). Alle anderen blenden
+  dabei weiter ab. So ist immer nur eine Farbe im Spiel.
+- **Die Legende ist die Rangliste**: je Schulart der aktuelle Median (fett),
+  der amtliche Wert (klein darunter), die Gruppenzugehörigkeit und die Zahl der
+  Schulen. Sortiert nach Wert oder A–Z, Reihenfolge im Diagramm kommt aus
+  `build.py`.
+- **Die Berlin-Linie ist neutral grau** und gilt für alle Schularten; sie lässt
+  sich wie alles andere ausblenden.
+
+Verworfen wurden: 15 Farbpaare mit Filter „allgemeinbildend/beruflich" (7 bzw.
+8 Farben bleiben grenzwertig, und der Filter versteckt genau den Vergleich, um
+den es geht), zwei getrennte Diagramme (zwei Achsen, zwei Bildhälften) und
+kleine Vielfache in 15 Feldern (lesbar, aber auf dem Handy eine sehr lange
+Spalte und viel Code für wenig Zusatznutzen).
+
+Im Bild-Export steht die Legende für das hervorgehobene Paar; ohne Hervorhebung
+für ein Musterpaar mit allgemeiner Beschriftung.
+
 ## Bedienung
 
-Die Seite folgt automatisch dem Hell-/Dunkelmodus von System bzw. Browser
-(`prefers-color-scheme`) und schaltet live um, ohne Neuladen. Der Bild-Export
+Alle Seiten folgen automatisch dem Hell-/Dunkelmodus von System bzw. Browser
+(`prefers-color-scheme`) und schalten live um, ohne Neuladen. Der Bild-Export
 ist dagegen immer hell – ein PNG mit dunklem Hintergrund druckt schlecht und
 sieht in Mailprogrammen wie ein Fehler aus.
+
+### Schulseiten (Gemeinschaftsschulen, Gymnasien)
 
 Jede Schule hat genau drei Zustände:
 
@@ -90,16 +140,40 @@ Bildes erhalten. Ist genau **eine** Schule hervorgehoben, erscheint sie im
 Bild zusätzlich als Legendeneintrag; bei mehreren bewusst nicht, weil die
 Zuordnung ohne eigene Farbe nicht lesbar wäre (siehe Idee unten).
 
+### Übersichtsseite
+
+| Desktop | Mobil |
+|---|---|
+| Hover in der Legende → Paar tritt farbig hervor | – |
+| Klick in die Zeile → Paar bleibt farbig | Tipp auf die Zeile |
+| Häkchen → Paar ausblenden | dito |
+| Häkchen bei „Schularten (n)" → alle ein-/ausblenden | dito |
+| Sortierung „Wert ↓" / „A–Z" | dito |
+
+Die Hervorhebung steht im URL-Fragment: `uebersicht.html#a=ISS` öffnet die
+Seite mit hervorgehobener Schulart.
+
+### Gemeinsam
+
 Weitere Funktionen im Chart-Fuß:
 
 - **Bild (PNG)** – 2× Auflösung, mit Titel, Untertitel, Legende und Quellenzeile;
   immer im hellen Schema, unabhängig vom Systemmodus
 - **Bild (SVG)** – vektoriell, zum Weiterbearbeiten
-- **Daten (CSV)** – die aktuell sichtbaren Schulen, Semikolon + Dezimalkomma
-  (deutsches Excel), inklusive Median-, Mittelwert- und n-Zeile
+- **Daten (CSV)** – die aktuell sichtbaren Schulen bzw. Schularten, Semikolon +
+  Dezimalkomma (deutsches Excel); auf den Schulseiten inklusive Median-,
+  Mittelwert- und n-Zeile
 
-Die geteilte Ansicht steht im URL-Fragment: `…#s=09K02` öffnet die Seite mit
-hervorgehobener Schule 09K02, mehrere gehen mit Komma (`#s=09K02,02K02`).
+### y-Achse bei vielen Schulen
+
+Bei den Gymnasien reißt eine einzelne Schule mit 25 % Ausfall im Jahr 2022/23
+die Achse so weit auf, dass alle übrigen 94 Linien unten zusammenkleben. Die
+Achse endet deshalb standardmäßig beim 99. Perzentil (auf gerade Prozentwerte
+aufgerundet, mindestens 4 %, nie unter der höchsten Referenzlinie). Der Knopf
+**„Skala 0–n %"** im Chart-Fuß schaltet auf die volle Achse um; im Bild steht
+die gewählte Skala in der Fußzeile. Liegt der größte Wert nur wenig über der
+Grenze (weniger als ein Viertel), wird gar nicht beschnitten – die
+Gemeinschaftsschulen-Seite bleibt dadurch unverändert.
 
 ## Offene Idee: mehrere Schulen unterscheidbar hervorheben
 
@@ -136,7 +210,7 @@ git init --object-format=sha256
 git config --local user.name  "ih-bot"
 git config --local user.email "ih-bot@iris-hermes.invalid"
 git add .
-git commit -m "Unterrichtsausfall an Berliner Gemeinschaftsschulen"
+git commit -m "Unterrichtsausfall an Berliner Schulen"
 git branch -M main
 git remote add origin github-ausfall:iris-hermes/berlin-schulen-ausfall.git
 git push -u origin main
@@ -161,8 +235,10 @@ diesem Konto zugeschrieben.
 
 Danach läuft `.github/workflows/update.yml`:
 
-- **jährlich am 15. November**: neu scrapen, Seite bauen, CSV zurück ins Repo
-  committen, deployen. Committet wird nur, wenn sich die Daten geändert haben.
+- **jährlich am 15. November**: alle Schulen neu scrapen, alle drei Seiten
+  bauen, CSV zurück ins Repo committen, deployen. Committet wird nur, wenn sich
+  die Daten geändert haben. Der Scrape-Schritt hat ein Zeitlimit von 300
+  Minuten; die Standardgrenze des Jobs liegt bei 6 Stunden.
 - **bei Push auf `main`**: nur bauen und deployen (kein Scrape)
 
 Zur Einordnung des Termins: die Statistik für das Schuljahr **X/X+1**
@@ -176,27 +252,50 @@ Manuell auslösbar über *Actions → Daten aktualisieren und veröffentlichen �
 
 Hinweis: Der Scrape-Lauf in der GitHub-Action kommt von einer
 Rechenzentrums-IP. Falls die Quelle das blockiert, bricht der Job mit einer
-Fehlermeldung ab – dann lokal scrapen, `data/vertretungen.csv` committen und
-pushen; der Deploy-Schritt läuft trotzdem.
+Fehlermeldung ab – dann lokal scrapen, `data/vertretungen-alle.csv` committen
+und pushen; der Deploy-Schritt läuft trotzdem.
 
 ## Datenqualität und Lesart
 
-- Alle Werte sind **Prozent des Unterrichtsbedarfs**. Geprüfte Invariante:
-  `Anfall = Vertretung + Ausfall` (stimmt in allen Zeilen auf 0,1 Prozentpunkte).
-- **Nicht alle Schulen haben Daten.** Von 50 Einträgen der Schulart
-  „Gemeinschaftsschule" liefern 27 Werte. Private Schulen (Schulnummern wie
-  `12P11`) und einzelne Schulzweige führen keine Vertretungsstatistik im
-  Schulporträt.
-- **n steigt über die Jahre** (2010/11: 14 Schulen, 2025/26: 27), weil nach und
-  nach mehr Schulen aufgenommen wurden. Median und Mittelwert beziehen sich
-  immer auf die Schulen *mit* Wert im jeweiligen Jahr – deshalb steht n im
-  Tooltip.
+- Alle Werte sind **Prozent des Unterrichtsbedarfs**. Die Invariante
+  `Anfall = Vertretung + Ausfall` gilt **ab 2016/17** in allen Zeilen auf
+  0,1 Prozentpunkte. In den Jahren 2010/11 bis 2015/16 weichen 1.523 Zeilen ab
+  (vor allem Grund- und Förderschulen, bis zu 2,9 pp): Die Quelle rechnete
+  damals offenbar mit weiteren Kategorien. `ausfall_pct` und `vertretung_pct`
+  sind davon nicht betroffen, `anfall_pct` ist für diese Jahre mit Vorsicht zu
+  lesen.
+- **Nicht alle Schulen haben Daten.** Die Schulliste hat 1433 Einträge
+  (1095 verschiedene Schulnummern – Schulzweige stehen mehrfach in der Liste).
+  Davon liefern 950 Einträge Werte; das sind **716 verschiedene Schulen** in
+  15 Schularten. Ohne Werte bleiben private Schulen (Schulnummern wie `12P11`),
+  Schulpraktische Seminare, künstlerische und sonstige Ergänzungsschulen.
+- **Die amtliche „Schulart“-Referenz ist ein Feld pro Schule und gilt für die
+  Statistikgruppe, nicht für die Listenschulart.** Die 15 Schularten mit Daten
+  bilden nur **7 verschiedene Referenzreihen**: alle sechs beruflichen
+  Schularten teilen einen Wert, ISS und Gemeinschaftsschulen einen zweiten,
+  Förderschwerpunkte (Übrige, Lernen, Berufsschule mit sonderpäd. Aufgaben)
+  einen dritten, Geistige Entwicklung fast denselben. In der Übersicht liegen
+  diese durchgezogenen Linien deshalb übereinander – das ist kein Fehler.
+  Die Übersichtsseite nimmt pro Schulart und Jahr den **häufigsten Wert** ihrer
+  Schulen, weil einzelne Schulzweige eine andere Gruppe melden (ISS 2025/26:
+  107 × 3,5 %, 8 × 2,8 %, 1 × 3,4 %).
+- **Listenschulart ≠ Statistikgruppe.** „Schule am Rosenhain“ steht dreimal in
+  der Liste (Förderschwerpunkt Lernen, ISS, Förderschwerpunkt Übrige), jeweils
+  mit derselben Referenz. Für den Median werden Schulen innerhalb einer
+  Schulart nach BSN zusammengefasst, damit Schulzweige nicht doppelt zählen.
+- **n steigt über die Jahre** (Gemeinschaftsschulen 2010/11: 14 Schulen,
+  2025/26: 27), weil nach und nach mehr Schulen aufgenommen wurden. Median und
+  Mittelwert beziehen sich immer auf die Schulen *mit* Wert im jeweiligen Jahr –
+  deshalb steht n im Tooltip.
 - Die amtlichen Referenzen sind **gewichtete Mittelwerte** der Schulaufsicht,
-  der hier gezeichnete Mittelwert ist **ungewichtet**. Dass beide so nah
-  beieinanderliegen, ist ein gutes Zeichen für die Datenqualität: der Median
-  trifft den amtlichen Schulart-Wert fast punktgenau, der ungewichtete
-  Mittelwert liegt in den späteren Jahren etwas darüber (einzelne große Schulen
-  mit viel Ausfall ziehen ihn nach oben).
+  der hier gezeichnete Mittelwert ist **ungewichtet**. Der Median trifft den
+  amtlichen Schulart-Wert meist fast punktgenau, der ungewichtete Mittelwert
+  liegt in den späteren Jahren etwas darüber (einzelne große Schulen mit viel
+  Ausfall ziehen ihn nach oben).
+- **„Ausfall in Berlin" gilt für die allgemeinbildenden Schulen** ohne die
+  beruflichen Schulen (laut Hilfeseite `hilfe/Vertretungsunterricht.html`).
+  Deshalb liegt die Berlin-Linie in der Übersicht auch unter den beruflichen
+  Schularten.
 - Die Bezirksreferenz („Region") wird bewusst **nicht** als Linie gezeichnet –
   sie gilt pro Bezirk, nicht für Berlin. Im Tooltip steht der exakte Wert der
   jeweiligen Schule.
@@ -210,13 +309,18 @@ pushen; der Deploy-Schritt läuft trotzdem.
   `git config --global init.defaultObjectFormat sha256`. Das Format der
   Gegenseite zeigt
   `GIT_TRACE_PACKET=1 git ls-remote <remote> 2>&1 | grep -o 'object-format=[a-z0-9]*'`.
+  `actions/checkout` muss in solchen Repos `@v7` oder neuer sein, sonst bricht
+  der Workflow beim Auschecken ab.
 - **Deploy Keys sind in neuen Organisationen standardmäßig gesperrt** (seit
   Oktober 2024 über Org-Policy gesteuert): *Org → Settings → Member privileges
   → Deploy keys → Enabled*. Der Schalter gilt org-weit und muss **anbleiben** –
   Zurücksetzen deaktiviert alle vorhandenen Deploy Keys. Ein Deploy Key kann
   nur einem Repo zugeordnet werden; GitHub lehnt eine Wiederverwendung mit
   „already in use in another repository" ab.
-
+- `git ls-remote` funktioniert auch dann, wenn `git push` am Hash-Algorithmus
+  scheitert – es ist kein Beweis dafür, dass der Key in Ordnung ist.
+- Ein **Force-Push löst keinen Workflow-Lauf aus**; danach den Lauf manuell
+  starten.
 - Die Schule wird serverseitig über ein **Session-Cookie** gesetzt. Vor jeder
   Schule muss deshalb einmal `Schulportrait.aspx?IDSchulzweig=<id>` abgerufen
   werden, sonst liefern die Unterseiten Daten der vorherigen Schule bzw.
@@ -229,9 +333,20 @@ pushen; der Deploy-Schritt läuft trotzdem.
 - Ein Schuljahr kann leer sein, obwohl die Schule existiert (Schulartwechsel,
   Neugründung). Diese Jahre bleiben Lücken, die Linie wird dort unterbrochen
   (`connectgaps: false`).
+- **Plotly lehnt `annotations[0].font.color` im selben `relayout` ab, in dem das
+  komplette `annotations`-Array gesetzt wird** (`cannot set ... and a parent
+  attribute simultaneously`). Der Bild-Export bricht dann still ab – deshalb
+  wird der Eintrag im Export vorher gelöscht.
+- **Ein `Plotly.restyle` im `plotly_hover`-Handler zerstört den Hover selbst**:
+  der Neuaufbau der Linien löst `plotly_unhover` aus, die Hervorhebung ist
+  sofort wieder weg. Auf den Schulseiten wird beim Chart-Hover deshalb nur die
+  Legende synchronisiert, in der Übersicht färbt ausschließlich die Legende.
+- `git ls-remote` und Downloads: Chrome blockiert mehrere automatische
+  Downloads hintereinander – beim Testen des Exports einen nach dem anderen
+  auslösen.
 
 ## Datenschutz
 
-Die Seite setzt keine Cookies, lädt keine externen Ressourcen (Plotly ist
-eingebettet), enthält kein Tracking und spricht keine APIs an. Sie lässt sich
-aus dem Dateisystem (`file://`) genauso benutzen wie von einem Webserver.
+Die Seiten setzen keine Cookies, laden keine externen Ressourcen (Plotly ist
+eingebettet), enthalten kein Tracking und sprechen keine APIs an. Sie lassen
+sich aus dem Dateisystem (`file://`) genauso benutzen wie von einem Webserver.

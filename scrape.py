@@ -6,9 +6,13 @@ Die Schule wird serverseitig per Session gesetzt -> vor jeder Schule einmal
 Schulportrait.aspx?IDSchulzweig=<id> abrufen.
 
 Aufruf:
-    python3 scrape.py                     # alle Gemeinschaftsschulen
-    python3 scrape.py --schulart Grundschule
-    python3 scrape.py --all               # alle Schulen der Liste
+    python3 scrape.py                     # alle 1433 Eintraege (gut 2 Stunden)
+    python3 scrape.py --schulart Gymnasien --out data/vertretungen-gymnasien.csv
+    python3 scrape.py --schularten "Grundschule|Gymnasien"
+
+Zu jeder CSV entsteht eine gleichnamige Metadatei (vertretungen-alle.csv ->
+vertretungen-alle.meta.json), damit mehrere Seiten nebeneinander existieren
+koennen.
 """
 import argparse
 import csv
@@ -111,18 +115,33 @@ def zahl(v):
         return ""
 
 
+def meta_pfad(csv_pfad):
+    """vertretungen-gymnasien.csv -> vertretungen-gymnasien.meta.json"""
+    stamm = os.path.splitext(os.path.basename(csv_pfad))[0]
+    return os.path.join(os.path.dirname(csv_pfad), stamm + ".meta.json")
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--schulart", default="Gemeinschaftsschule")
-    ap.add_argument("--all", action="store_true")
-    ap.add_argument("--out", default="data/vertretungen.csv")
+    ap.add_argument("--schulart", default="",
+                    help="eine Schulart (Standard: alle Eintraege der Liste)")
+    ap.add_argument("--schularten", default="",
+                    help="mehrere Schularten, mit | getrennt (Reihenfolge der Liste bleibt)")
+    ap.add_argument("--all", action="store_true",
+                    help="alle Eintraege (ist bereits der Standard)")
+    ap.add_argument("--out", default="data/vertretungen-alle.csv")
     ap.add_argument("--delay", type=float, default=0.12)
     args = ap.parse_args()
 
     ziele = schulliste()
-    if not args.all:
+    arten = [a.strip() for a in args.schularten.split("|") if a.strip()]
+    if arten:
+        ziele = [z for z in ziele if z[2] in arten]
+    elif args.schulart:
         ziele = [z for z in ziele if z[2] == args.schulart]
-    print("%d Schulen (%s)" % (len(ziele), "alle" if args.all else args.schulart), flush=True)
+    print("%d Schulen (%s)" % (len(ziele),
+                                " | ".join(arten) if arten else (args.schulart or "alle")),
+          flush=True)
 
     os.makedirs(os.path.dirname(args.out), exist_ok=True)
     rows, ohne_daten, warnungen = [], [], []
@@ -163,13 +182,13 @@ def main():
 
     meta = {
         "abgerufen": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
-        "schulart": "alle" if args.all else args.schulart,
+        "schulart": (" | ".join(arten) if arten else (args.schulart or "alle")),
         "schulen_gesamt": len(ziele),
         "schulen_mit_daten": len(ziele) - len(ohne_daten),
         "jahre": JAHRE,
         "warnungen": len(warnungen),
     }
-    with open(os.path.join(os.path.dirname(args.out), "meta.json"), "w", encoding="utf-8") as fh:
+    with open(meta_pfad(args.out), "w", encoding="utf-8") as fh:
         json.dump(meta, fh, ensure_ascii=False, indent=2)
         fh.write("\n")
 

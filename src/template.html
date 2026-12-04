@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101215" media="(prefers-color-scheme: dark)">
 <title>{{TITEL}} – Schulverzeichnis-Daten</title>
-<meta name="description" content="Verlauf des Unterrichtsausfalls an Berliner Gemeinschaftsschulen im Vergleich zum amtlichen Mittelwert und zum Median der Schulen.">
+<meta name="description" content="{{BESCHREIBUNG}}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{TITEL}}">
 <meta property="og:description" content="{{UNTERTITEL}}">
@@ -20,6 +20,7 @@
 <body>
 
 <header class="top">
+  <nav class="pnav" aria-label="Seiten dieser Auswertung">{{NAV}}</nav>
   <h1>{{TITEL}}</h1>
   <p class="sub">{{UNTERTITEL}}</p>
 </header>
@@ -37,6 +38,7 @@
         das <b>Häkchen</b> blendet sie aus.</span>
       </p>
       <div class="acts">
+        <button type="button" id="skala" hidden>Skala</button>
         <button type="button" data-dl="png">Bild (PNG)</button>
         <button type="button" data-dl="svg">Bild (SVG)</button>
         <button type="button" data-dl="csv">Daten (CSV)</button>
@@ -64,15 +66,8 @@
   <p><b>Quelle:</b> Senatsverwaltung für Bildung, Jugend und Familie, Berliner Schulverzeichnis,
      Schulporträt → „Management und Professionalität › Vertretungsunterricht".
      Datenstand {{STAND}}, Quelle abgerufen am {{ABGERUFEN}}.</p>
-  <p><b>Lesart:</b> „Ausfall von Unterricht“ = Anteil der ersatzlos ausgefallenen Unterrichtsstunden
-     am Unterrichtsbedarf. Die amtlichen Referenzwerte (Schulart, Berlin) sind Mittelwerte der
-     Schulaufsicht; der <b>Median</b> ist aus den Einzelschulen dieser Seite berechnet und daher
-     robuster gegen Ausreißer. <b>n</b> = Zahl der Schulen mit Wert im jeweiligen Jahr – sie steigt
-     über die Jahre, weil nach und nach mehr Schulen in die Statistik aufgenommen wurden.</p>
-  <p><b>Hinweis:</b> Private Gemeinschaftsschulen und einzelne Schulzweige führen keine
-     Vertretungsstatistik im Schulporträt und fehlen daher. Diese Seite setzt keine Cookies,
-     lädt nichts nach außen und erhebt keine Nutzungsdaten.
-     <a href="vertretungen.csv">Rohdaten als CSV</a></p>
+  <p><b>Lesart:</b> {{LESART}}</p>
+  <p>{{HINWEIS}}</p>
 </footer>
 
 <script>

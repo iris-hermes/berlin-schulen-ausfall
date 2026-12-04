@@ -7,6 +7,7 @@
   var SCHULEN = D.schools;
   var NC = SCHULEN.length;
   var I_SCHOOLS = SCHULEN.map(function (_, i) { return i; });
+  var ART = D.meta.plural || D.meta.schulart;   // z. B. "Gymnasien"
 
   // Farbschema – folgt der System-/Browser-Einstellung (prefers-color-scheme)
   var THEME = {
@@ -41,6 +42,13 @@
   var searchEl = document.getElementById('search');
   var sortEl = document.getElementById('sort');
   var resetBtn = document.getElementById('reset');
+  var skalaBtn = document.getElementById('skala');
+
+  // Robuste y-Skala: bei vielen Schulen reisst ein einzelner Ausreisser die
+  // Achse auf und alle anderen Linien kleben unten. Die Obergrenze kommt aus
+  // build.py (99. Perzentil); liegt nichts darueber, gibt es keinen Umschalter.
+  var YM = D.meta.y || {};
+  var yCap = (YM.max && YM.ueber > 0) ? YM.max : null;
 
   // Drei Zustaende je Schule: hervorgehoben (blau), grau, ausgeblendet.
   // legendHover/hoverSchool sind nur Vorschau und werden nicht gespeichert.
@@ -49,6 +57,7 @@
     highlighted: new Set(),
     legendHover: null,
     hoverSchool: null,
+    skala: yCap ? 'robust' : 'auto',
     show: { median: true, schulart: true, berlin: true }
   };
 
@@ -95,7 +104,7 @@
     '<span style="opacity:.7">%{customdata[2]}</span><br>' +
     '<span style="font-size:11px;color:#a8b3bd">' +
     'Schulart %{customdata[3]} · Bezirk %{customdata[4]} · Berlin %{customdata[5]}<br>' +
-    'Median GemS %{customdata[6]} · Mittel %{customdata[7]} (n=%{customdata[8]})' +
+    'Median %{customdata[6]} · Mittel %{customdata[7]} (n=%{customdata[8]})' +
     '</span><extra></extra>';
 
   var HOVER_REF =
@@ -121,11 +130,11 @@
   });
 
   traces.push({
-    type: 'scatter', mode: 'lines', name: 'Median Gemeinschaftsschulen',
+    type: 'scatter', mode: 'lines', name: 'Median der ' + ART,
     x: YEARS, y: D.agg.median, connectgaps: false,
     line: { color: pal().median, width: 2.8, shape: 'spline', smoothing: 0.4 },
     hovertemplate: HOVER_REF,
-    customdata: refCustom('Median der Gemeinschaftsschulen', D.agg.median,
+    customdata: refCustom('Median der ' + ART, D.agg.median,
       'berechnet aus den Einzelschulen · robuster gegen Ausreißer')
   });
   traces.push({
@@ -134,7 +143,7 @@
     line: { color: pal().schulart, width: 2, shape: 'spline', smoothing: 0.4 },
     hovertemplate: HOVER_REF,
     customdata: refCustom('Referenz Schulart (amtlich)', D.refs.schulart,
-      'Mittelwert der Schulaufsicht für Gemeinschaftsschulen')
+      'Mittelwert der Schulaufsicht für ' + ART)
   });
   traces.push({
     type: 'scatter', mode: 'lines', name: 'Referenz Berlin (amtlich)',
@@ -187,7 +196,8 @@
       ticksuffix: ' %',
       dtick: 2,
       tickfont: { size: 11, color: P.tick },
-      fixedrange: true, automargin: true
+      fixedrange: true, automargin: true,
+      range: yCap ? [0, yCap] : undefined
     }
   };
 
@@ -294,7 +304,7 @@
   // ---------- Legende ----------
 
   var REFS = [
-    { key: 'median', cls: 'median', name: 'Median Gemeinschaftsschulen', note: 'berechnet, robust gegen Ausreißer', arr: function () { return D.agg.median; } },
+    { key: 'median', cls: 'median', name: 'Median der ' + ART, note: 'berechnet, robust gegen Ausreißer', arr: function () { return D.agg.median; } },
     { key: 'schulart', cls: 'schulart', name: 'Referenz Schulart', note: 'amtlicher Mittelwert', arr: function () { return D.refs.schulart; } },
     { key: 'berlin', cls: 'berlin', name: 'Referenz Berlin', note: 'amtlicher Mittelwert', arr: function () { return D.refs.berlin; } }
   ];
@@ -533,7 +543,7 @@
   // ---------- Export ----------
 
   function fileBase() {
-    return 'unterrichtsausfall-gemeinschaftsschulen-' + D.meta.stand.replace('/', '-');
+    return 'unterrichtsausfall-' + D.meta.seite + '-' + D.meta.stand.replace('/', '-');
   }
 
   function download(blob, name) {
@@ -565,11 +575,14 @@
   };
 
   // Titel + Untertitel nur für den Bild-Export einblenden, danach wieder entfernen
-  var EXPORT_TITLE = 'Unterrichtsausfall an Berliner ' + D.meta.schulart + 'n';
+  var EXPORT_TITLE = D.meta.titel;
   var EXPORT_SUB = D.meta.metrik + ' · ' + YEARS[0] + ' bis ' + YEARS[N - 1] +
     ' · ' + NC + ' Schulen · Quelle: Berliner Schulverzeichnis';
-  var EXPORT_NOTE = 'Datenstand ' + D.meta.stand +
-    ' · Werte in % des Unterrichtsbedarfs · n = Schulen mit Wert';
+  function exportNote() {
+    return 'Datenstand ' + D.meta.stand +
+      ' · Werte in % des Unterrichtsbedarfs · n = Schulen mit Wert' +
+      (S.skala === 'robust' ? ' · Skala 0–' + yCap + ' %' : '');
+  }
 
   var EXPORT_TOP = 62, EXPORT_BOTTOM = 76;
 
@@ -598,7 +611,7 @@
     var plotH = Math.max(80, h - EXPORT_TOP - EXPORT_BOTTOM);
 
     var kopf = [
-      noteAnno(EXPORT_NOTE, -46 / plotH, L.ann),
+      noteAnno(exportNote(), -46 / plotH, L.ann),
       noteAnno('', -0.105, L.ann),
       {
         xref: 'paper', yref: 'paper', x: 0, y: 1 + (EXPORT_TOP - 8) / plotH,
@@ -685,13 +698,13 @@
     var sichtbar = SCHULEN.filter(function (s) { return !S.hidden.has(s.id); });
     var head = ['schulname', 'bsn', 'bezirk'].concat(YEARS);
     var lines = [head.join(';')];
-    var de = function (v) { return v == null ? '' : String(v).replace('.', ','); };
+    var de = function (v) { return v == null ? '' : v.toFixed(1).replace('.', ','); };
     sichtbar.forEach(function (s) {
       lines.push([q(s.name), q(s.bsn || ''), q(s.bezirk || '')]
         .concat(s.v.map(de)).join(';'));
     });
-    lines.push(['MEDIAN Gemeinschaftsschulen', '', ''].concat(D.agg.median.map(de)).join(';'));
-    lines.push(['MITTELWERT Gemeinschaftsschulen', '', ''].concat(D.agg.mean.map(de)).join(';'));
+    lines.push(['MEDIAN ' + ART, '', ''].concat(D.agg.median.map(de)).join(';'));
+    lines.push(['MITTELWERT ' + ART, '', ''].concat(D.agg.mean.map(de)).join(';'));
     lines.push(['n (Schulen mit Wert)', '', ''].concat(D.agg.n.map(String)).join(';'));
     lines.push(['REFERENZ Schulart (amtlich)', '', ''].concat(D.refs.schulart.map(de)).join(';'));
     lines.push(['REFERENZ Berlin (amtlich)', '', ''].concat(D.refs.berlin.map(de)).join(';'));
@@ -732,6 +745,37 @@
   });
 
   // ---------- Boot ----------
+
+  // ---------- y-Skala ----------
+
+  function skalaLabel() {
+    if (!skalaBtn) return;
+    var robust = S.skala === 'robust';
+    skalaBtn.textContent = robust ? 'Skala 0–' + yCap + ' %' : 'Skala auto';
+    skalaBtn.title = robust
+      ? YM.ueber + ' Werte liegen über ' + yCap + ' % und sind in dieser Skala abgeschnitten. ' +
+        'Klick zeigt die volle Achse.'
+      : 'Volle Achse inklusive Ausreißer. Klick begrenzt auf 0–' + yCap + ' %.';
+  }
+
+  function setSkala(modus) {
+    S.skala = modus;
+    if (!gd || !gd.data) return;
+    if (modus === 'robust') {
+      Plotly.relayout(gd, { 'yaxis.range': [0, yCap], 'yaxis.autorange': false });
+    } else {
+      Plotly.relayout(gd, { 'yaxis.autorange': true });
+    }
+    skalaLabel();
+  }
+
+  if (skalaBtn && yCap) {
+    skalaBtn.hidden = false;
+    skalaBtn.addEventListener('click', function () {
+      setSkala(S.skala === 'robust' ? 'auto' : 'robust');
+    });
+    skalaLabel();
+  }
 
   function resizePlot() {
     if (!gd || !gd.data) return;

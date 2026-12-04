@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101215" media="(prefers-color-scheme: dark)">
 <title>Unterrichtsausfall an Berliner Gemeinschaftsschulen – Schulverzeichnis-Daten</title>
-<meta name="description" content="Verlauf des Unterrichtsausfalls an Berliner Gemeinschaftsschulen im Vergleich zum amtlichen Mittelwert und zum Median der Schulen.">
+<meta name="description" content="Verlauf des Unterrichtsausfalls an Berliner Gemeinschaftsschulen im Vergleich zum amtlichen Mittelwert der Schulart und zum Median der Schulen.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Unterrichtsausfall an Berliner Gemeinschaftsschulen">
 <meta property="og:description" content="Ausfall von Unterricht · 2010/11 bis 2025/26 · 27 Schulen · Quelle: Berliner Schulverzeichnis">
@@ -74,6 +74,17 @@ body { padding: 20px clamp(12px, 3vw, 34px) 34px; }
 }
 
 header.top { max-width: 1500px; margin: 0 auto 14px; }
+
+/* Navigation zwischen den Seiten dieser Auswertung */
+.pnav {
+  font-size: 12.5px;
+  margin-bottom: 7px;
+  color: var(--ink-3);
+}
+.pnav a { color: var(--ink-2); text-decoration: none; }
+.pnav a:hover, .pnav a:focus-visible { color: var(--accent); text-decoration: underline; }
+.pnav .cur { color: var(--ink); font-weight: 600; }
+.pnav .trenner { color: var(--ink-3); margin: 0 7px; }
 
 h1 {
   margin: 0 0 4px;
@@ -249,6 +260,26 @@ main {
 .row.ref.off { opacity: .38; }
 
 .row .sw { width: 11px; height: 11px; border-radius: 3px; background: var(--school); }
+
+/* Übersichtsseite: ein Paar = eine Farbe, Unterschied ist die Strichart.
+   Diese Zeilen haben vier Spalten (Häkchen, Strichmuster, Text, Wert). */
+.row.paar { grid-template-columns: 18px 16px minmax(0, 1fr) auto; }
+.row.paar .vv b { font-weight: 600; color: var(--ink); }
+
+.sw2 {
+  width: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  justify-content: center;
+}
+.sw2 i { display: block; height: 2px; border-radius: 1px; }
+.sw2 i.d { height: 0; border-top: 2px dashed currentColor; }
+
+.row .sw.berlin-neutral { background: #374151; }
+@media (prefers-color-scheme: dark) {
+  .row .sw.berlin-neutral { background: #cbd5e1; }
+}
 .row .sw.median { background: var(--median); }
 .row .sw.schulart { background: var(--schulart); }
 .row .sw.berlin { background: var(--berlin); }
@@ -269,7 +300,16 @@ main {
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-.row .vv { font-size: 12.5px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.row .vv {
+  font-size: 12.5px;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.3;
+}
+.row .vv .amt { font-size: 11px; color: var(--ink-3); }
 
 .row.ref { cursor: pointer; }
 .row.ref .nm { font-size: 13px; font-weight: 500; }
@@ -337,6 +377,7 @@ footer.foot b { color: var(--ink-2); font-weight: 600; }
 <body>
 
 <header class="top">
+  <nav class="pnav" aria-label="Seiten dieser Auswertung"><a href="index.html">Gemeinschaftsschulen</a><span class="trenner">·</span><a href="gymnasien.html">Gymnasien</a><span class="trenner">·</span><a href="uebersicht.html">Alle Schularten</a></nav>
   <h1>Unterrichtsausfall an Berliner Gemeinschaftsschulen</h1>
   <p class="sub">Ausfall von Unterricht · 2010/11 bis 2025/26 · 27 Schulen · Quelle: Berliner Schulverzeichnis</p>
 </header>
@@ -354,6 +395,7 @@ footer.foot b { color: var(--ink-2); font-weight: 600; }
         das <b>Häkchen</b> blendet sie aus.</span>
       </p>
       <div class="acts">
+        <button type="button" id="skala" hidden>Skala</button>
         <button type="button" data-dl="png">Bild (PNG)</button>
         <button type="button" data-dl="svg">Bild (SVG)</button>
         <button type="button" data-dl="csv">Daten (CSV)</button>
@@ -380,20 +422,13 @@ footer.foot b { color: var(--ink-2); font-weight: 600; }
 <footer class="foot">
   <p><b>Quelle:</b> Senatsverwaltung für Bildung, Jugend und Familie, Berliner Schulverzeichnis,
      Schulporträt → „Management und Professionalität › Vertretungsunterricht".
-     Datenstand 2025/26, Quelle abgerufen am 03.12.2026.</p>
-  <p><b>Lesart:</b> „Ausfall von Unterricht“ = Anteil der ersatzlos ausgefallenen Unterrichtsstunden
-     am Unterrichtsbedarf. Die amtlichen Referenzwerte (Schulart, Berlin) sind Mittelwerte der
-     Schulaufsicht; der <b>Median</b> ist aus den Einzelschulen dieser Seite berechnet und daher
-     robuster gegen Ausreißer. <b>n</b> = Zahl der Schulen mit Wert im jeweiligen Jahr – sie steigt
-     über die Jahre, weil nach und nach mehr Schulen in die Statistik aufgenommen wurden.</p>
-  <p><b>Hinweis:</b> Private Gemeinschaftsschulen und einzelne Schulzweige führen keine
-     Vertretungsstatistik im Schulporträt und fehlen daher. Diese Seite setzt keine Cookies,
-     lädt nichts nach außen und erhebt keine Nutzungsdaten.
-     <a href="vertretungen.csv">Rohdaten als CSV</a></p>
+     Datenstand 2025/26, Quelle abgerufen am 04.12.2026.</p>
+  <p><b>Lesart:</b> „Ausfall von Unterricht“ = Anteil der ersatzlos ausgefallenen Unterrichtsstunden am Unterrichtsbedarf. Die amtlichen Referenzwerte (Schulart, Berlin) sind Mittelwerte der Schulaufsicht; der <b>Median</b> ist aus den Einzelschulen dieser Seite berechnet und daher robuster gegen Ausreißer. <b>n</b> = Zahl der Schulen mit Wert im jeweiligen Jahr – sie steigt über die Jahre, weil nach und nach mehr Schulen in die Statistik aufgenommen wurden.</p>
+  <p><b>Hinweis:</b> Von 50 Schulen dieser Schulart führen 23 keine Vertretungsstatistik im Schulporträt (private Schulen, einzelne Schulzweige) und fehlen daher. Diese Seite setzt keine Cookies, lädt nichts nach außen und erhebt keine Nutzungsdaten. <a href="vertretungen-gemeinschaftsschulen.csv">Rohdaten als CSV</a></p>
 </footer>
 
 <script>
-window.__DATA__ = {"meta":{"schulart":"Gemeinschaftsschule","metrik":"Ausfall von Unterricht","jahre":["2010/11","2011/12","2012/13","2013/14","2014/15","2015/16","2016/17","2017/18","2018/19","2019/20","2020/21","2021/22","2022/23","2023/24","2024/25","2025/26"],"stand":"2025/26","erzeugt":"2026-12-04","quelle":"Senatsverwaltung für Bildung, Jugend und Familie – Schulverzeichnis, Schulporträt „Management und Professionalität › Vertretungsunterricht“","quelle_url":"https://www.bildung.berlin.de/Schulverzeichnis/","hinweis":"Alle Werte in Prozent des Unterrichtsbedarfs. Die amtlichen Referenzwerte sind Mittelwerte; der Median ist aus den Einzelschulen berechnet. n = Schulen mit Wert im jeweiligen Jahr.","abgerufen":"2026-12-03T20:20:34+01:00"},"years":["2010/11","2011/12","2012/13","2013/14","2014/15","2015/16","2016/17","2017/18","2018/19","2019/20","2020/21","2021/22","2022/23","2023/24","2024/25","2025/26"],"schools":[{"id":"31201","bsn":"06K11","name":"Anna-Essinger-Gemeinschaftsschule","bezirk":"Steglitz-Zehlendorf","ortsteil":"Lichterfelde","v":[null,null,null,null,null,null,2.2,2.2,3.4,2.9,1.6,3.9,1.9,2.2,1.6,1.3],"rr":[null,null,null,null,null,null,1.8,1.8,1.9,1.7,1.2,2.3,2.6,2.7,2.5,2.4],"label":"Anna-Essinger-Gemeinschaftsschule","sub":"06K11 · Steglitz-Zehlendorf"},{"id":"30124","bsn":"09K02","name":"Anna-Seghers-Schule (Gemeinschaftsschule)","bezirk":"Treptow-Köpenick","ortsteil":"Adlershof","v":[2.6,2.1,2.0,1.2,1.4,2.5,2.6,2.5,1.9,1.3,1.0,2.4,3.0,3.1,3.6,3.3],"rr":[1.8,1.9,2.2,2.0,1.7,1.8,2.5,2.3,2.3,2.1,1.6,2.7,3.3,3.1,3.0,2.9],"label":"Anna-Seghers-Schule (Gemeinschaftsschule)","sub":"09K02 · Treptow-Köpenick"},{"id":"30405","bsn":"05K05","name":"B.-Traven-Gemeinschaftsschule","bezirk":"Spandau","ortsteil":"Falkenhagener Feld","v":[4.2,1.2,1.7,1.1,1.6,1.4,1.5,1.2,1.5,1.6,0.9,3.4,4.1,2.7,2.4,1.8],"rr":[3.1,2.7,2.7,2.5,2.1,2.0,2.3,2.0,2.0,2.2,1.3,2.3,2.9,2.8,2.5,2.6],"label":"B.-Traven-Gemeinschaftsschule","sub":"05K05 · Spandau"},{"id":"30590","bsn":"02K04","name":"Bergmannkiez-Gemeinschaftsschule","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Kreuzberg","v":[1.7,1.5,2.1,2.2,1.7,2.4,2.2,1.5,1.3,1.7,0.0,0.0,2.9,1.6,3.1,4.0],"rr":[2.7,2.2,1.8,1.9,2.0,1.7,2.0,1.8,1.8,1.9,1.4,2.5,3.1,3.9,3.0,3.0],"label":"Bergmannkiez-Gemeinschaftsschule","sub":"02K04 · Friedrichshain-Kreuzberg"},{"id":"31171","bsn":"12K12","name":"Campus Hannah Höch (Gemeinschaftsschule)","bezirk":"Reinickendorf","ortsteil":"Märkisches Viertel","v":[null,null,null,null,3.7,1.3,1.6,0.5,1.3,2.6,1.4,3.1,4.1,5.0,1.8,1.6],"rr":[null,null,null,null,2.0,2.2,2.4,2.2,2.5,3.2,1.9,2.9,3.4,3.2,3.4,3.1],"label":"Campus Hannah Höch (Gemeinschaftsschule)","sub":"12K12 · Reinickendorf"},{"id":"30588","bsn":"02K02","name":"Carl-von-Ossietzky-Gemeinschaftsschule","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Kreuzberg","v":[null,7.1,3.3,3.6,2.0,3.3,2.8,2.2,2.4,2.2,2.0,6.5,2.3,5.4,5.3,5.6],"rr":[null,2.2,1.8,1.9,2.0,1.7,2.0,1.8,1.8,1.9,1.4,2.5,3.1,3.9,3.0,3.0],"label":"Carl-von-Ossietzky-Gemeinschaftsschule","sub":"02K02 · Friedrichshain-Kreuzberg"},{"id":"30410","bsn":"02K06","name":"Emanuel-Lasker-Schule (Gemeinschaftsschule)","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Friedrichshain","v":[4.0,3.3,3.3,2.9,3.6,2.3,2.0,2.9,2.9,2.3,2.2,2.8,7.2,5.9,7.2,6.4],"rr":[2.7,2.2,1.8,1.9,2.0,1.7,2.0,1.8,1.8,1.9,1.4,2.5,3.1,3.9,3.0,3.0],"label":"Emanuel-Lasker-Schule (Gemeinschaftsschule)","sub":"02K06 · Friedrichshain-Kreuzberg"},{"id":"31109","bsn":"07K12","name":"Friedenauer Gemeinschaftsschule","bezirk":"Tempelhof-Schöneberg","ortsteil":"Schöneberg","v":[null,null,1.3,2.1,1.9,1.6,2.6,2.9,1.5,1.4,0.7,3.3,5.2,8.3,5.3,3.7],"rr":[null,null,2.5,2.4,2.4,2.7,2.6,2.5,2.6,2.5,1.7,2.7,3.1,3.5,3.6,3.6],"label":"Friedenauer Gemeinschaftsschule","sub":"07K12 · Tempelhof-Schöneberg"},{"id":"30052","bsn":"08K06","name":"Fritz-Karsen-Schule (Gemeinschaftsschule)","bezirk":"Neukölln","ortsteil":"Britz","v":[3.7,2.8,2.8,3.3,2.9,2.4,2.9,2.4,3.2,2.9,2.6,3.3,6.1,6.5,6.9,9.5],"rr":[2.6,2.3,2.3,2.5,2.1,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3],"label":"Fritz-Karsen-Schule (Gemeinschaftsschule)","sub":"08K06 · Neukölln"},{"id":"31047","bsn":"08K08","name":"Gemeinschaftsschule auf dem Campus Rütli","bezirk":"Neukölln","ortsteil":"Neukölln","v":[1.3,1.5,1.2,1.6,2.3,2.3,2.7,2.3,3.6,3.3,2.4,4.1,2.8,3.5,0.9,0.8],"rr":[2.6,2.3,2.3,2.5,2.1,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3],"label":"Gemeinschaftsschule auf dem Campus Rütli","sub":"08K08 · Neukölln"},{"id":"31187","bsn":"08K13","name":"Gemeinschaftsschule Campus Efeuweg","bezirk":"Neukölln","ortsteil":"Gropiusstadt","v":[null,null,null,null,null,2.3,2.2,0.7,1.0,1.7,1.2,1.5,2.0,4.3,5.2,4.2],"rr":[null,null,null,null,null,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3],"label":"Gemeinschaftsschule Campus Efeuweg","sub":"08K13 · Neukölln"},{"id":"31228","bsn":"10K12","name":"Gretel-Bergmann-Gemeinschaftsschule","bezirk":"Marzahn-Hellersdorf","ortsteil":"Marzahn","v":[null,null,null,null,null,null,null,2.4,2.2,3.0,1.4,4.6,7.0,3.5,3.5,2.4],"rr":[null,null,null,null,null,null,null,1.9,1.9,2.0,1.2,2.3,3.4,4.4,3.9,3.8],"label":"Gretel-Bergmann-Gemeinschaftsschule","sub":"10K12 · Marzahn-Hellersdorf"},{"id":"30643","bsn":"09K09","name":"Grünauer Gemeinschaftsschule","bezirk":"Treptow-Köpenick","ortsteil":"Grünau","v":[0.5,0.3,0.7,1.8,2.0,1.9,2.1,2.7,2.5,2.7,3.1,3.4,4.7,4.2,3.7,3.5],"rr":[1.8,1.9,2.2,2.0,1.7,1.8,2.5,2.3,2.3,2.1,1.6,2.7,3.3,3.1,3.0,2.9],"label":"Grünauer Gemeinschaftsschule","sub":"09K09 · Treptow-Köpenick"},{"id":"30629","bsn":"11K10","name":"Grüner Campus Malchow (Gemeinschaftsschule)","bezirk":"Lichtenberg","ortsteil":"Malchow","v":[null,0.6,0.5,1.2,2.3,1.5,2.7,1.8,1.5,1.4,1.2,3.4,3.7,4.2,4.5,3.8],"rr":[null,1.5,1.6,1.8,1.9,2.1,2.2,2.3,2.2,2.4,1.5,3.0,3.4,3.2,3.3,3.0],"label":"Grüner Campus Malchow (Gemeinschaftsschule)","sub":"11K10 · Lichtenberg"},{"id":"30357","bsn":"01K04","name":"Heinrich-von-Stephan-Gemeinschaftsschule","bezirk":"Mitte","ortsteil":"Moabit","v":[0.9,0.9,2.2,1.0,1.6,3.3,3.5,3.2,3.0,1.3,1.4,10.2,3.6,4.6,3.5,3.5],"rr":[1.9,1.9,1.8,1.8,2.0,2.0,2.2,2.2,2.3,1.9,1.4,3.1,3.0,3.2,2.7,2.6],"label":"Heinrich-von-Stephan-Gemeinschaftsschule","sub":"01K04 · Mitte"},{"id":"31181","bsn":"10K11","name":"Marcana-Schule (Gemeinschaftsschule)","bezirk":"Marzahn-Hellersdorf","ortsteil":"Marzahn","v":[null,null,null,null,null,1.2,0.6,0.7,0.8,1.2,3.9,1.6,3.1,11.9,8.4,2.3],"rr":[null,null,null,null,null,2.0,2.3,1.9,1.9,2.0,1.2,2.3,3.4,4.4,3.9,3.8],"label":"Marcana-Schule (Gemeinschaftsschule)","sub":"10K11 · Marzahn-Hellersdorf"},{"id":"31188","bsn":"11K12","name":"Paul-und-Charlotte-Kniese-Schule (Gemeinschaftsschule)","bezirk":"Lichtenberg","ortsteil":"Friedrichsfelde","v":[null,null,null,null,null,10.3,6.7,5.1,6.6,5.7,3.1,9.2,14.0,4.1,8.7,7.1],"rr":[null,null,null,null,null,2.1,2.2,2.3,2.2,2.4,1.5,3.0,3.4,3.2,3.3,3.0],"label":"Paul-und-Charlotte-Kniese-Schule (Gemeinschaftsschule)","sub":"11K12 · Lichtenberg"},{"id":"30774","bsn":"04K05","name":"Paula-Fürst-Schule (Gemeinschaftsschule)","bezirk":"Charlottenburg-Wilmersdorf","ortsteil":"Charlottenburg","v":[9.4,2.4,2.2,2.2,3.6,3.2,2.5,2.5,2.7,2.9,2.6,2.6,6.3,6.1,5.8,5.3],"rr":[3.0,2.4,2.3,2.3,2.2,2.0,2.3,1.8,1.9,2.1,1.6,2.3,3.6,3.2,3.1,3.1],"label":"Paula-Fürst-Schule (Gemeinschaftsschule)","sub":"04K05 · Charlottenburg-Wilmersdorf"},{"id":"31333","bsn":"09K10","name":"10. Schule (Gemeinschaftsschule)","bezirk":"Treptow-Köpenick","ortsteil":"Johannisthal","v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,5.2],"rr":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,2.9],"label":"Schule 09K10","sub":"Treptow-Köpenick"},{"id":"31322","bsn":"10K14","name":"14. Schule (Gemeinschaftsschule)","bezirk":"Marzahn-Hellersdorf","ortsteil":"Mahlsdorf","v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,11.8,0.0],"rr":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,3.9,3.8],"label":"Schule 10K14","sub":"Marzahn-Hellersdorf"},{"id":"30116","bsn":"09K07","name":"Sophie-Brahe-Gemeinschaftsschule","bezirk":"Treptow-Köpenick","ortsteil":"Plänterwald","v":[2.6,4.7,3.4,4.0,5.1,4.3,6.8,6.4,7.1,7.4,5.6,9.8,8.5,7.5,7.1,5.1],"rr":[1.8,1.9,2.2,2.0,1.7,1.8,2.5,2.3,2.3,2.1,1.6,2.7,3.3,3.1,3.0,2.9],"label":"Sophie-Brahe-Gemeinschaftsschule","sub":"09K07 · Treptow-Köpenick"},{"id":"31338","bsn":"02K11","name":"Temple-Grandin-Schule (Gemeinschaftsschule)","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Friedrichshain","v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,1.5],"rr":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,3.0],"label":"Temple-Grandin-Schule (Gemeinschaftsschule)","sub":"02K11 · Friedrichshain-Kreuzberg"},{"id":"30461","bsn":"03K07","name":"Tesla-Schule (Gemeinschaftsschule)","bezirk":"Pankow","ortsteil":"Prenzlauer Berg","v":[1.6,2.8,1.2,1.0,0.5,0.4,0.1,0.0,0.4,0.2,0.0,0.6,8.8,1.2,1.4,5.8],"rr":[2.0,1.9,1.6,1.6,1.6,1.4,1.7,1.8,1.9,1.9,1.4,2.6,2.7,2.7,2.5,2.5],"label":"Tesla-Schule (Gemeinschaftsschule)","sub":"03K07 · Pankow"},{"id":"31145","bsn":"01K10","name":"Theodor-Heuss-Gemeinschaftsschule","bezirk":"Mitte","ortsteil":"Moabit","v":[null,null,null,0.3,3.7,0.3,2.0,3.6,2.3,1.9,1.4,8.2,4.1,0.6,1.6,2.8],"rr":[null,null,null,1.8,2.0,2.0,2.2,2.2,2.3,1.9,1.4,3.1,3.0,3.2,2.7,2.6],"label":"Theodor-Heuss-Gemeinschaftsschule","sub":"01K10 · Mitte"},{"id":"30053","bsn":"08K01","name":"Walter-Gropius-Schule (Gemeinschaftsschule)","bezirk":"Neukölln","ortsteil":"Gropiusstadt","v":[2.6,2.2,2.8,2.1,1.8,2.5,2.4,2.6,2.3,2.2,1.1,2.6,2.9,2.1,1.5,1.5],"rr":[2.6,2.3,2.3,2.5,2.1,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3],"label":"Walter-Gropius-Schule (Gemeinschaftsschule)","sub":"08K01 · Neukölln"},{"id":"30558","bsn":"03K11","name":"Wilhelm-von-Humboldt-Gemeinschaftsschule","bezirk":"Pankow","ortsteil":"Prenzlauer Berg","v":[0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.5,1.5,0.7,0.5,3.0,3.6,3.2,1.5,1.6],"rr":[2.0,1.9,1.6,1.6,1.6,1.4,1.7,1.8,1.9,1.9,1.4,2.6,2.7,2.7,2.5,2.5],"label":"Wilhelm-von-Humboldt-Gemeinschaftsschule","sub":"03K11 · Pankow"},{"id":"30926","bsn":"10K10","name":"Wolfgang-Amadeus-Mozart-Schule (Gemeinschaftsschule)","bezirk":"Marzahn-Hellersdorf","ortsteil":"Hellersdorf","v":[3.2,1.2,1.7,2.0,1.4,3.6,2.3,0.8,0.8,0.7,0.4,0.4,0.5,0.4,0.9,1.0],"rr":[1.8,1.7,2.0,1.8,2.0,2.0,2.3,1.9,1.9,2.0,1.2,2.3,3.4,4.4,3.9,3.8],"label":"Wolfgang-Amadeus-Mozart-Schule (Gemeinschaftsschule)","sub":"10K10 · Marzahn-Hellersdorf"}],"agg":{"median":[2.6,1.8,2.0,1.9,2.0,2.3,2.3,2.3,2.2,2.0,1.4,3.3,3.9,4.2,3.6,3.5],"mean":[2.7,2.2,1.9,1.9,2.3,2.5,2.5,2.2,2.4,2.3,1.7,3.9,4.7,4.3,4.3,3.5],"n":[14,16,17,18,19,22,23,24,24,24,24,24,24,24,25,27]},"refs":{"schulart":[2.9,2.7,2.5,2.4,2.3,2.4,2.5,2.3,2.4,2.5,1.8,3.3,3.9,3.8,3.6,3.5],"berlin":[2.3,2.1,2.1,2.1,2.0,2.0,2.2,2.1,2.1,2.2,1.5,2.6,3.1,3.3,3.0,3.0]}};
+window.__DATA__ = {"meta":{"schulart":"Gemeinschaftsschule","plural":"Gemeinschaftsschulen","metrik":"Ausfall von Unterricht","schulen_gesamt":50,"schulen_ohne_daten":23,"y":{"max":null,"ueber":0},"jahre":["2010/11","2011/12","2012/13","2013/14","2014/15","2015/16","2016/17","2017/18","2018/19","2019/20","2020/21","2021/22","2022/23","2023/24","2024/25","2025/26"],"stand":"2025/26","erzeugt":"2026-12-04","quelle":"Senatsverwaltung für Bildung, Jugend und Familie – Schulverzeichnis, Schulporträt „Management und Professionalität › Vertretungsunterricht“","quelle_url":"https://www.bildung.berlin.de/Schulverzeichnis/","hinweis":"Alle Werte in Prozent des Unterrichtsbedarfs. Die amtlichen Referenzwerte sind Mittelwerte; der Median ist aus den Einzelschulen berechnet. n = Schulen mit Wert im jeweiligen Jahr.","abgerufen":"2026-12-04T11:50:55+01:00","titel":"Unterrichtsausfall an Berliner Gemeinschaftsschulen","seite":"gemeinschaftsschulen","csv":"vertretungen-gemeinschaftsschulen.csv"},"years":["2010/11","2011/12","2012/13","2013/14","2014/15","2015/16","2016/17","2017/18","2018/19","2019/20","2020/21","2021/22","2022/23","2023/24","2024/25","2025/26"],"schools":[{"id":"31201","bsn":"06K11","name":"Anna-Essinger-Gemeinschaftsschule","bezirk":"Steglitz-Zehlendorf","ortsteil":"Lichterfelde","v":[null,null,null,null,null,null,2.2,2.2,3.4,2.9,1.6,3.9,1.9,2.2,1.6,1.3],"rr":[null,null,null,null,null,null,1.8,1.8,1.9,1.7,1.2,2.3,2.6,2.7,2.5,2.4],"label":"Anna-Essinger-Gemeinschaftsschule","sub":"06K11 · Steglitz-Zehlendorf"},{"id":"30124","bsn":"09K02","name":"Anna-Seghers-Schule (Gemeinschaftsschule)","bezirk":"Treptow-Köpenick","ortsteil":"Adlershof","v":[2.6,2.1,2.0,1.2,1.4,2.5,2.6,2.5,1.9,1.3,1.0,2.4,3.0,3.1,3.6,3.3],"rr":[1.8,1.9,2.2,2.0,1.7,1.8,2.5,2.3,2.3,2.1,1.6,2.7,3.3,3.1,3.0,2.9],"label":"Anna-Seghers-Schule (Gemeinschaftsschule)","sub":"09K02 · Treptow-Köpenick"},{"id":"30405","bsn":"05K05","name":"B.-Traven-Gemeinschaftsschule","bezirk":"Spandau","ortsteil":"Falkenhagener Feld","v":[4.2,1.2,1.7,1.1,1.6,1.4,1.5,1.2,1.5,1.6,0.9,3.4,4.1,2.7,2.4,1.8],"rr":[3.1,2.7,2.7,2.5,2.1,2.0,2.3,2.0,2.0,2.2,1.3,2.3,2.9,2.8,2.5,2.6],"label":"B.-Traven-Gemeinschaftsschule","sub":"05K05 · Spandau"},{"id":"30590","bsn":"02K04","name":"Bergmannkiez-Gemeinschaftsschule","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Kreuzberg","v":[1.7,1.5,2.1,2.2,1.7,2.4,2.2,1.5,1.3,1.7,0.0,0.0,2.9,1.6,3.1,4.0],"rr":[2.7,2.2,1.8,1.9,2.0,1.7,2.0,1.8,1.8,1.9,1.4,2.5,3.1,3.9,3.0,3.0],"label":"Bergmannkiez-Gemeinschaftsschule","sub":"02K04 · Friedrichshain-Kreuzberg"},{"id":"31171","bsn":"12K12","name":"Campus Hannah Höch (Gemeinschaftsschule)","bezirk":"Reinickendorf","ortsteil":"Märkisches Viertel","v":[null,null,null,null,3.7,1.3,1.6,0.5,1.3,2.6,1.4,3.1,4.1,5.0,1.8,1.6],"rr":[null,null,null,null,2.0,2.2,2.4,2.2,2.5,3.2,1.9,2.9,3.4,3.2,3.4,3.1],"label":"Campus Hannah Höch (Gemeinschaftsschule)","sub":"12K12 · Reinickendorf"},{"id":"30588","bsn":"02K02","name":"Carl-von-Ossietzky-Gemeinschaftsschule","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Kreuzberg","v":[null,7.1,3.3,3.6,2.0,3.3,2.8,2.2,2.4,2.2,2.0,6.5,2.3,5.4,5.3,5.6],"rr":[null,2.2,1.8,1.9,2.0,1.7,2.0,1.8,1.8,1.9,1.4,2.5,3.1,3.9,3.0,3.0],"label":"Carl-von-Ossietzky-Gemeinschaftsschule","sub":"02K02 · Friedrichshain-Kreuzberg"},{"id":"30410","bsn":"02K06","name":"Emanuel-Lasker-Schule (Gemeinschaftsschule)","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Friedrichshain","v":[4.0,3.3,3.3,2.9,3.6,2.3,2.0,2.9,2.9,2.3,2.2,2.8,7.2,5.9,7.2,6.4],"rr":[2.7,2.2,1.8,1.9,2.0,1.7,2.0,1.8,1.8,1.9,1.4,2.5,3.1,3.9,3.0,3.0],"label":"Emanuel-Lasker-Schule (Gemeinschaftsschule)","sub":"02K06 · Friedrichshain-Kreuzberg"},{"id":"31109","bsn":"07K12","name":"Friedenauer Gemeinschaftsschule","bezirk":"Tempelhof-Schöneberg","ortsteil":"Schöneberg","v":[null,null,1.3,2.1,1.9,1.6,2.6,2.9,1.5,1.4,0.7,3.3,5.2,8.3,5.3,3.7],"rr":[null,null,2.5,2.4,2.4,2.7,2.6,2.5,2.6,2.5,1.7,2.7,3.1,3.5,3.6,3.6],"label":"Friedenauer Gemeinschaftsschule","sub":"07K12 · Tempelhof-Schöneberg"},{"id":"30052","bsn":"08K06","name":"Fritz-Karsen-Schule (Gemeinschaftsschule)","bezirk":"Neukölln","ortsteil":"Britz","v":[3.7,2.8,2.8,3.3,2.9,2.4,2.9,2.4,3.2,2.9,2.6,3.3,6.1,6.5,6.9,9.5],"rr":[2.6,2.3,2.3,2.5,2.1,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3],"label":"Fritz-Karsen-Schule (Gemeinschaftsschule)","sub":"08K06 · Neukölln"},{"id":"31047","bsn":"08K08","name":"Gemeinschaftsschule auf dem Campus Rütli","bezirk":"Neukölln","ortsteil":"Neukölln","v":[1.3,1.5,1.2,1.6,2.3,2.3,2.7,2.3,3.6,3.3,2.4,4.1,2.8,3.5,0.9,0.8],"rr":[2.6,2.3,2.3,2.5,2.1,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3],"label":"Gemeinschaftsschule auf dem Campus Rütli","sub":"08K08 · Neukölln"},{"id":"31187","bsn":"08K13","name":"Gemeinschaftsschule Campus Efeuweg","bezirk":"Neukölln","ortsteil":"Gropiusstadt","v":[null,null,null,null,null,2.3,2.2,0.7,1.0,1.7,1.2,1.5,2.0,4.3,5.2,4.2],"rr":[null,null,null,null,null,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3],"label":"Gemeinschaftsschule Campus Efeuweg","sub":"08K13 · Neukölln"},{"id":"31228","bsn":"10K12","name":"Gretel-Bergmann-Gemeinschaftsschule","bezirk":"Marzahn-Hellersdorf","ortsteil":"Marzahn","v":[null,null,null,null,null,null,null,2.4,2.2,3.0,1.4,4.6,7.0,3.5,3.5,2.4],"rr":[null,null,null,null,null,null,null,1.9,1.9,2.0,1.2,2.3,3.4,4.4,3.9,3.8],"label":"Gretel-Bergmann-Gemeinschaftsschule","sub":"10K12 · Marzahn-Hellersdorf"},{"id":"30643","bsn":"09K09","name":"Grünauer Gemeinschaftsschule","bezirk":"Treptow-Köpenick","ortsteil":"Grünau","v":[0.5,0.3,0.7,1.8,2.0,1.9,2.1,2.7,2.5,2.7,3.1,3.4,4.7,4.2,3.7,3.5],"rr":[1.8,1.9,2.2,2.0,1.7,1.8,2.5,2.3,2.3,2.1,1.6,2.7,3.3,3.1,3.0,2.9],"label":"Grünauer Gemeinschaftsschule","sub":"09K09 · Treptow-Köpenick"},{"id":"30629","bsn":"11K10","name":"Grüner Campus Malchow (Gemeinschaftsschule)","bezirk":"Lichtenberg","ortsteil":"Malchow","v":[null,0.6,0.5,1.2,2.3,1.5,2.7,1.8,1.5,1.4,1.2,3.4,3.7,4.2,4.5,3.8],"rr":[null,1.5,1.6,1.8,1.9,2.1,2.2,2.3,2.2,2.4,1.5,3.0,3.4,3.2,3.3,3.0],"label":"Grüner Campus Malchow (Gemeinschaftsschule)","sub":"11K10 · Lichtenberg"},{"id":"30357","bsn":"01K04","name":"Heinrich-von-Stephan-Gemeinschaftsschule","bezirk":"Mitte","ortsteil":"Moabit","v":[0.9,0.9,2.2,1.0,1.6,3.3,3.5,3.2,3.0,1.3,1.4,10.2,3.6,4.6,3.5,3.5],"rr":[1.9,1.9,1.8,1.8,2.0,2.0,2.2,2.2,2.3,1.9,1.4,3.1,3.0,3.2,2.7,2.6],"label":"Heinrich-von-Stephan-Gemeinschaftsschule","sub":"01K04 · Mitte"},{"id":"31181","bsn":"10K11","name":"Marcana-Schule (Gemeinschaftsschule)","bezirk":"Marzahn-Hellersdorf","ortsteil":"Marzahn","v":[null,null,null,null,null,1.2,0.6,0.7,0.8,1.2,3.9,1.6,3.1,11.9,8.4,2.3],"rr":[null,null,null,null,null,2.0,2.3,1.9,1.9,2.0,1.2,2.3,3.4,4.4,3.9,3.8],"label":"Marcana-Schule (Gemeinschaftsschule)","sub":"10K11 · Marzahn-Hellersdorf"},{"id":"31188","bsn":"11K12","name":"Paul-und-Charlotte-Kniese-Schule (Gemeinschaftsschule)","bezirk":"Lichtenberg","ortsteil":"Friedrichsfelde","v":[null,null,null,null,null,10.3,6.7,5.1,6.6,5.7,3.1,9.2,14.0,4.1,8.7,7.1],"rr":[null,null,null,null,null,2.1,2.2,2.3,2.2,2.4,1.5,3.0,3.4,3.2,3.3,3.0],"label":"Paul-und-Charlotte-Kniese-Schule (Gemeinschaftsschule)","sub":"11K12 · Lichtenberg"},{"id":"30774","bsn":"04K05","name":"Paula-Fürst-Schule (Gemeinschaftsschule)","bezirk":"Charlottenburg-Wilmersdorf","ortsteil":"Charlottenburg","v":[9.4,2.4,2.2,2.2,3.6,3.2,2.5,2.5,2.7,2.9,2.6,2.6,6.3,6.1,5.8,5.3],"rr":[3.0,2.4,2.3,2.3,2.2,2.0,2.3,1.8,1.9,2.1,1.6,2.3,3.6,3.2,3.1,3.1],"label":"Paula-Fürst-Schule (Gemeinschaftsschule)","sub":"04K05 · Charlottenburg-Wilmersdorf"},{"id":"31333","bsn":"09K10","name":"10. Schule (Gemeinschaftsschule)","bezirk":"Treptow-Köpenick","ortsteil":"Johannisthal","v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,5.2],"rr":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,2.9],"label":"Schule 09K10","sub":"Treptow-Köpenick"},{"id":"31322","bsn":"10K14","name":"14. Schule (Gemeinschaftsschule)","bezirk":"Marzahn-Hellersdorf","ortsteil":"Mahlsdorf","v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,11.8,0.0],"rr":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,3.9,3.8],"label":"Schule 10K14","sub":"Marzahn-Hellersdorf"},{"id":"30116","bsn":"09K07","name":"Sophie-Brahe-Gemeinschaftsschule","bezirk":"Treptow-Köpenick","ortsteil":"Plänterwald","v":[2.6,4.7,3.4,4.0,5.1,4.3,6.8,6.4,7.1,7.4,5.6,9.8,8.5,7.5,7.1,5.1],"rr":[1.8,1.9,2.2,2.0,1.7,1.8,2.5,2.3,2.3,2.1,1.6,2.7,3.3,3.1,3.0,2.9],"label":"Sophie-Brahe-Gemeinschaftsschule","sub":"09K07 · Treptow-Köpenick"},{"id":"31338","bsn":"02K11","name":"Temple-Grandin-Schule (Gemeinschaftsschule)","bezirk":"Friedrichshain-Kreuzberg","ortsteil":"Friedrichshain","v":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,1.5],"rr":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,3.0],"label":"Temple-Grandin-Schule (Gemeinschaftsschule)","sub":"02K11 · Friedrichshain-Kreuzberg"},{"id":"30461","bsn":"03K07","name":"Tesla-Schule (Gemeinschaftsschule)","bezirk":"Pankow","ortsteil":"Prenzlauer Berg","v":[1.6,2.8,1.2,1.0,0.5,0.4,0.1,0.0,0.4,0.2,0.0,0.6,8.8,1.2,1.4,5.8],"rr":[2.0,1.9,1.6,1.6,1.6,1.4,1.7,1.8,1.9,1.9,1.4,2.6,2.7,2.7,2.5,2.5],"label":"Tesla-Schule (Gemeinschaftsschule)","sub":"03K07 · Pankow"},{"id":"31145","bsn":"01K10","name":"Theodor-Heuss-Gemeinschaftsschule","bezirk":"Mitte","ortsteil":"Moabit","v":[null,null,null,0.3,3.7,0.3,2.0,3.6,2.3,1.9,1.4,8.2,4.1,0.6,1.6,2.8],"rr":[null,null,null,1.8,2.0,2.0,2.2,2.2,2.3,1.9,1.4,3.1,3.0,3.2,2.7,2.6],"label":"Theodor-Heuss-Gemeinschaftsschule","sub":"01K10 · Mitte"},{"id":"30053","bsn":"08K01","name":"Walter-Gropius-Schule (Gemeinschaftsschule)","bezirk":"Neukölln","ortsteil":"Gropiusstadt","v":[2.6,2.2,2.8,2.1,1.8,2.5,2.4,2.6,2.3,2.2,1.1,2.6,2.9,2.1,1.5,1.5],"rr":[2.6,2.3,2.3,2.5,2.1,1.9,2.3,2.1,2.4,2.3,1.6,2.6,3.2,3.8,2.9,3.3],"label":"Walter-Gropius-Schule (Gemeinschaftsschule)","sub":"08K01 · Neukölln"},{"id":"30558","bsn":"03K11","name":"Wilhelm-von-Humboldt-Gemeinschaftsschule","bezirk":"Pankow","ortsteil":"Prenzlauer Berg","v":[0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.5,1.5,0.7,0.5,3.0,3.6,3.2,1.5,1.6],"rr":[2.0,1.9,1.6,1.6,1.6,1.4,1.7,1.8,1.9,1.9,1.4,2.6,2.7,2.7,2.5,2.5],"label":"Wilhelm-von-Humboldt-Gemeinschaftsschule","sub":"03K11 · Pankow"},{"id":"30926","bsn":"10K10","name":"Wolfgang-Amadeus-Mozart-Schule (Gemeinschaftsschule)","bezirk":"Marzahn-Hellersdorf","ortsteil":"Hellersdorf","v":[3.2,1.2,1.7,2.0,1.4,3.6,2.3,0.8,0.8,0.7,0.4,0.4,0.5,0.4,0.9,1.0],"rr":[1.8,1.7,2.0,1.8,2.0,2.0,2.3,1.9,1.9,2.0,1.2,2.3,3.4,4.4,3.9,3.8],"label":"Wolfgang-Amadeus-Mozart-Schule (Gemeinschaftsschule)","sub":"10K10 · Marzahn-Hellersdorf"}],"agg":{"median":[2.6,1.8,2.0,1.9,2.0,2.3,2.3,2.3,2.2,2.0,1.4,3.3,3.9,4.2,3.6,3.5],"mean":[2.7,2.2,1.9,1.9,2.3,2.5,2.5,2.2,2.4,2.3,1.7,3.9,4.7,4.3,4.3,3.5],"n":[14,16,17,18,19,22,23,24,24,24,24,24,24,24,25,27]},"refs":{"schulart":[2.9,2.7,2.5,2.4,2.3,2.4,2.5,2.3,2.4,2.5,1.8,3.3,3.9,3.8,3.6,3.5],"berlin":[2.3,2.1,2.1,2.1,2.0,2.0,2.2,2.1,2.1,2.2,1.5,2.6,3.1,3.3,3.0,3.0]}};
 </script>
 <script>
 /**
@@ -457,6 +492,7 @@ return Plotly;
   var SCHULEN = D.schools;
   var NC = SCHULEN.length;
   var I_SCHOOLS = SCHULEN.map(function (_, i) { return i; });
+  var ART = D.meta.plural || D.meta.schulart;   // z. B. "Gymnasien"
 
   // Farbschema – folgt der System-/Browser-Einstellung (prefers-color-scheme)
   var THEME = {
@@ -491,6 +527,13 @@ return Plotly;
   var searchEl = document.getElementById('search');
   var sortEl = document.getElementById('sort');
   var resetBtn = document.getElementById('reset');
+  var skalaBtn = document.getElementById('skala');
+
+  // Robuste y-Skala: bei vielen Schulen reisst ein einzelner Ausreisser die
+  // Achse auf und alle anderen Linien kleben unten. Die Obergrenze kommt aus
+  // build.py (99. Perzentil); liegt nichts darueber, gibt es keinen Umschalter.
+  var YM = D.meta.y || {};
+  var yCap = (YM.max && YM.ueber > 0) ? YM.max : null;
 
   // Drei Zustaende je Schule: hervorgehoben (blau), grau, ausgeblendet.
   // legendHover/hoverSchool sind nur Vorschau und werden nicht gespeichert.
@@ -499,6 +542,7 @@ return Plotly;
     highlighted: new Set(),
     legendHover: null,
     hoverSchool: null,
+    skala: yCap ? 'robust' : 'auto',
     show: { median: true, schulart: true, berlin: true }
   };
 
@@ -545,7 +589,7 @@ return Plotly;
     '<span style="opacity:.7">%{customdata[2]}</span><br>' +
     '<span style="font-size:11px;color:#a8b3bd">' +
     'Schulart %{customdata[3]} · Bezirk %{customdata[4]} · Berlin %{customdata[5]}<br>' +
-    'Median GemS %{customdata[6]} · Mittel %{customdata[7]} (n=%{customdata[8]})' +
+    'Median %{customdata[6]} · Mittel %{customdata[7]} (n=%{customdata[8]})' +
     '</span><extra></extra>';
 
   var HOVER_REF =
@@ -571,11 +615,11 @@ return Plotly;
   });
 
   traces.push({
-    type: 'scatter', mode: 'lines', name: 'Median Gemeinschaftsschulen',
+    type: 'scatter', mode: 'lines', name: 'Median der ' + ART,
     x: YEARS, y: D.agg.median, connectgaps: false,
     line: { color: pal().median, width: 2.8, shape: 'spline', smoothing: 0.4 },
     hovertemplate: HOVER_REF,
-    customdata: refCustom('Median der Gemeinschaftsschulen', D.agg.median,
+    customdata: refCustom('Median der ' + ART, D.agg.median,
       'berechnet aus den Einzelschulen · robuster gegen Ausreißer')
   });
   traces.push({
@@ -584,7 +628,7 @@ return Plotly;
     line: { color: pal().schulart, width: 2, shape: 'spline', smoothing: 0.4 },
     hovertemplate: HOVER_REF,
     customdata: refCustom('Referenz Schulart (amtlich)', D.refs.schulart,
-      'Mittelwert der Schulaufsicht für Gemeinschaftsschulen')
+      'Mittelwert der Schulaufsicht für ' + ART)
   });
   traces.push({
     type: 'scatter', mode: 'lines', name: 'Referenz Berlin (amtlich)',
@@ -637,7 +681,8 @@ return Plotly;
       ticksuffix: ' %',
       dtick: 2,
       tickfont: { size: 11, color: P.tick },
-      fixedrange: true, automargin: true
+      fixedrange: true, automargin: true,
+      range: yCap ? [0, yCap] : undefined
     }
   };
 
@@ -744,7 +789,7 @@ return Plotly;
   // ---------- Legende ----------
 
   var REFS = [
-    { key: 'median', cls: 'median', name: 'Median Gemeinschaftsschulen', note: 'berechnet, robust gegen Ausreißer', arr: function () { return D.agg.median; } },
+    { key: 'median', cls: 'median', name: 'Median der ' + ART, note: 'berechnet, robust gegen Ausreißer', arr: function () { return D.agg.median; } },
     { key: 'schulart', cls: 'schulart', name: 'Referenz Schulart', note: 'amtlicher Mittelwert', arr: function () { return D.refs.schulart; } },
     { key: 'berlin', cls: 'berlin', name: 'Referenz Berlin', note: 'amtlicher Mittelwert', arr: function () { return D.refs.berlin; } }
   ];
@@ -983,7 +1028,7 @@ return Plotly;
   // ---------- Export ----------
 
   function fileBase() {
-    return 'unterrichtsausfall-gemeinschaftsschulen-' + D.meta.stand.replace('/', '-');
+    return 'unterrichtsausfall-' + D.meta.seite + '-' + D.meta.stand.replace('/', '-');
   }
 
   function download(blob, name) {
@@ -1015,11 +1060,14 @@ return Plotly;
   };
 
   // Titel + Untertitel nur für den Bild-Export einblenden, danach wieder entfernen
-  var EXPORT_TITLE = 'Unterrichtsausfall an Berliner ' + D.meta.schulart + 'n';
+  var EXPORT_TITLE = D.meta.titel;
   var EXPORT_SUB = D.meta.metrik + ' · ' + YEARS[0] + ' bis ' + YEARS[N - 1] +
     ' · ' + NC + ' Schulen · Quelle: Berliner Schulverzeichnis';
-  var EXPORT_NOTE = 'Datenstand ' + D.meta.stand +
-    ' · Werte in % des Unterrichtsbedarfs · n = Schulen mit Wert';
+  function exportNote() {
+    return 'Datenstand ' + D.meta.stand +
+      ' · Werte in % des Unterrichtsbedarfs · n = Schulen mit Wert' +
+      (S.skala === 'robust' ? ' · Skala 0–' + yCap + ' %' : '');
+  }
 
   var EXPORT_TOP = 62, EXPORT_BOTTOM = 76;
 
@@ -1048,7 +1096,7 @@ return Plotly;
     var plotH = Math.max(80, h - EXPORT_TOP - EXPORT_BOTTOM);
 
     var kopf = [
-      noteAnno(EXPORT_NOTE, -46 / plotH, L.ann),
+      noteAnno(exportNote(), -46 / plotH, L.ann),
       noteAnno('', -0.105, L.ann),
       {
         xref: 'paper', yref: 'paper', x: 0, y: 1 + (EXPORT_TOP - 8) / plotH,
@@ -1135,13 +1183,13 @@ return Plotly;
     var sichtbar = SCHULEN.filter(function (s) { return !S.hidden.has(s.id); });
     var head = ['schulname', 'bsn', 'bezirk'].concat(YEARS);
     var lines = [head.join(';')];
-    var de = function (v) { return v == null ? '' : String(v).replace('.', ','); };
+    var de = function (v) { return v == null ? '' : v.toFixed(1).replace('.', ','); };
     sichtbar.forEach(function (s) {
       lines.push([q(s.name), q(s.bsn || ''), q(s.bezirk || '')]
         .concat(s.v.map(de)).join(';'));
     });
-    lines.push(['MEDIAN Gemeinschaftsschulen', '', ''].concat(D.agg.median.map(de)).join(';'));
-    lines.push(['MITTELWERT Gemeinschaftsschulen', '', ''].concat(D.agg.mean.map(de)).join(';'));
+    lines.push(['MEDIAN ' + ART, '', ''].concat(D.agg.median.map(de)).join(';'));
+    lines.push(['MITTELWERT ' + ART, '', ''].concat(D.agg.mean.map(de)).join(';'));
     lines.push(['n (Schulen mit Wert)', '', ''].concat(D.agg.n.map(String)).join(';'));
     lines.push(['REFERENZ Schulart (amtlich)', '', ''].concat(D.refs.schulart.map(de)).join(';'));
     lines.push(['REFERENZ Berlin (amtlich)', '', ''].concat(D.refs.berlin.map(de)).join(';'));
@@ -1182,6 +1230,37 @@ return Plotly;
   });
 
   // ---------- Boot ----------
+
+  // ---------- y-Skala ----------
+
+  function skalaLabel() {
+    if (!skalaBtn) return;
+    var robust = S.skala === 'robust';
+    skalaBtn.textContent = robust ? 'Skala 0–' + yCap + ' %' : 'Skala auto';
+    skalaBtn.title = robust
+      ? YM.ueber + ' Werte liegen über ' + yCap + ' % und sind in dieser Skala abgeschnitten. ' +
+        'Klick zeigt die volle Achse.'
+      : 'Volle Achse inklusive Ausreißer. Klick begrenzt auf 0–' + yCap + ' %.';
+  }
+
+  function setSkala(modus) {
+    S.skala = modus;
+    if (!gd || !gd.data) return;
+    if (modus === 'robust') {
+      Plotly.relayout(gd, { 'yaxis.range': [0, yCap], 'yaxis.autorange': false });
+    } else {
+      Plotly.relayout(gd, { 'yaxis.autorange': true });
+    }
+    skalaLabel();
+  }
+
+  if (skalaBtn && yCap) {
+    skalaBtn.hidden = false;
+    skalaBtn.addEventListener('click', function () {
+      setSkala(S.skala === 'robust' ? 'auto' : 'robust');
+    });
+    skalaLabel();
+  }
 
   function resizePlot() {
     if (!gd || !gd.data) return;

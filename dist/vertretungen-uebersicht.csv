@@ -1,0 +1,47 @@
+﻿kennzahl;schulart;gruppe;schulzahl;2010/11;2011/12;2012/13;2013/14;2014/15;2015/16;2016/17;2017/18;2018/19;2019/20;2020/21;2021/22;2022/23;2023/24;2024/25;2025/26
+MEDIAN;Fachschule;beruflich;17;2,6;2,5;2,9;1,8;2,5;2,4;2,5;2,2;2,2;2,0;1,9;2,7;3,9;3,9;3,9;3,9
+REFERENZ;Fachschule;beruflich;17;2,3;2,5;2,4;2,3;2,4;2,4;2,4;2,5;2,4;2,3;1,8;2,8;4,1;4,1;3,8;3,4
+n;Fachschule;beruflich;17;16;16;16;16;16;17;17;17;17;17;17;17;17;17;17;17
+MEDIAN;Gemeinschaftsschule;allgemeinbildend;27;2,6;1,8;2,0;1,9;2,0;2,3;2,3;2,3;2,2;2,0;1,4;3,3;3,9;4,2;3,6;3,5
+REFERENZ;Gemeinschaftsschule;allgemeinbildend;27;2,9;2,7;2,5;2,4;2,3;2,4;2,5;2,3;2,4;2,5;1,8;3,3;3,9;3,8;3,6;3,5
+n;Gemeinschaftsschule;allgemeinbildend;27;14;16;17;18;19;22;23;24;24;24;24;24;24;24;25;27
+MEDIAN;Berufliches Gymnasium;beruflich;21;2,4;2,2;2,4;2,5;2,5;2,3;2,5;2,7;2,5;2,0;1,7;2,9;3,7;4,0;3,9;3,4
+REFERENZ;Berufliches Gymnasium;beruflich;21;2,3;2,5;2,4;2,3;2,4;2,4;2,4;2,5;2,4;2,3;1,8;2,8;4,1;4,1;3,8;3,4
+n;Berufliches Gymnasium;beruflich;21;20;20;20;20;20;20;20;21;21;21;21;21;21;21;21;21
+MEDIAN;Berufsoberschule;beruflich;26;2,0;2,1;2,3;2,4;2,5;2,4;2,3;2,6;2,4;2,0;1,8;2,9;3,6;3,8;3,7;3,3
+REFERENZ;Berufsoberschule;beruflich;26;2,3;2,5;2,4;2,3;2,4;2,4;2,4;2,5;2,4;2,3;1,8;2,8;4,1;4,1;3,8;3,4
+n;Berufsoberschule;beruflich;26;24;24;24;24;24;25;25;26;26;26;26;26;26;26;26;26
+MEDIAN;Berufsschule;beruflich;42;2,2;2,2;2,3;2,3;2,2;2,3;2,4;2,3;2,5;2,4;1,6;2,9;3,4;3,9;3,5;3,3
+REFERENZ;Berufsschule;beruflich;42;2,3;2,5;2,4;2,3;2,4;2,4;2,4;2,5;2,4;2,3;1,8;2,8;4,1;4,1;3,8;3,4
+n;Berufsschule;beruflich;42;40;40;40;40;40;41;41;42;42;42;41;41;41;41;41;41
+MEDIAN;Fachoberschule;beruflich;36;2,2;2,2;2,3;2,3;2,3;2,4;2,5;2,5;2,6;2,5;1,8;2,9;3,8;3,9;3,7;3,3
+REFERENZ;Fachoberschule;beruflich;36;2,3;2,5;2,4;2,3;2,4;2,4;2,4;2,5;2,4;2,3;1,8;2,8;4,1;4,1;3,8;3,4
+n;Fachoberschule;beruflich;36;34;34;34;34;34;35;35;36;36;36;36;36;36;36;36;36
+MEDIAN;Berufsfachschule;beruflich;42;2,1;2,1;2,2;2,3;1,9;2,2;2,4;2,2;2,4;2,0;1,5;2,9;3,2;3,9;3,5;2,8
+REFERENZ;Berufsfachschule;beruflich;42;2,3;2,5;2,4;2,3;2,4;2,4;2,4;2,5;2,4;2,3;1,8;2,8;4,1;4,1;3,8;3,4
+n;Berufsfachschule;beruflich;42;39;40;40;40;40;41;41;42;42;42;41;41;41;41;41;41
+MEDIAN;Integrierte Sekundarschule;allgemeinbildend;119;2,3;2,4;2,2;2,2;2,1;2,1;2,4;2,2;2,1;2,2;1,4;2,6;2,9;3,1;2,8;2,8
+REFERENZ;Integrierte Sekundarschule;allgemeinbildend;119;2,9;2,7;2,5;2,4;2,3;2,4;2,5;2,3;2,4;2,5;1,8;3,3;3,9;3,8;3,6;3,5
+n;Integrierte Sekundarschule;allgemeinbildend;119;96;107;109;110;110;110;111;110;113;114;114;113;115;113;114;116
+MEDIAN;Gymnasien;allgemeinbildend;95;2,3;2,1;2,2;2,2;2,2;2,0;2,0;2,1;1,9;2,0;1,6;2,5;3,0;3,0;2,6;2,5
+REFERENZ;Gymnasien;allgemeinbildend;95;2,6;2,4;2,5;2,3;2,2;2,0;2,0;2,1;2,0;2,2;1,7;2,7;3,2;3,2;3,0;2,6
+n;Gymnasien;allgemeinbildend;95;88;88;89;90;90;90;91;91;91;91;91;91;91;92;94;95
+MEDIAN;Förderschwerp. - Übrige;allgemeinbildend;41;1,3;1,5;1,5;1,4;1,6;1,6;2,3;1,8;1,9;2,0;0,9;1,6;2,0;2,8;2,8;2,4
+REFERENZ;Förderschwerp. - Übrige;allgemeinbildend;41;1,4;1,6;1,3;1,3;1,5;1,8;2,1;1,6;1,7;2,3;1,0;2,0;2,1;3,4;2,7;2,8
+n;Förderschwerp. - Übrige;allgemeinbildend;41;38;38;38;38;39;39;39;39;40;39;39;37;37;34;34;35
+MEDIAN;Zweiter Bildungsweg;allgemeinbildend;17;3,0;1,8;2,1;2,0;2,1;2,0;1,9;2,3;1,7;1,7;1,2;2,4;2,1;2,7;1,9;2,4
+REFERENZ;Zweiter Bildungsweg;allgemeinbildend;17;3,0;2,4;2,8;2,3;2,6;2,4;2,5;2,4;2,2;1,7;1,5;1,7;1,6;1,8;1,9;1,6
+n;Zweiter Bildungsweg;allgemeinbildend;17;15;15;15;16;16;16;16;15;16;16;16;17;17;17;17;17
+MEDIAN;Grundschule;allgemeinbildend;390;1,5;1,4;1,5;1,5;1,5;1,4;1,7;1,7;1,7;1,5;0,9;1,7;2,1;2,3;1,9;2,2
+REFERENZ;Grundschule;allgemeinbildend;390;1,8;1,7;1,8;1,9;1,8;1,7;2,1;2,0;2,1;1,9;1,3;2,2;2,7;3,0;2,8;2,9
+n;Grundschule;allgemeinbildend;390;350;354;354;357;361;362;362;364;366;368;370;373;377;381;384;388
+MEDIAN;Förderschwerp. - Geistige Entwicklung;allgemeinbildend;49;0,8;1,4;1,3;1,1;0,8;0,9;1,1;1,1;0,9;0,9;0,3;1,0;1,1;2,3;1,8;1,9
+REFERENZ;Förderschwerp. - Geistige Entwicklung;allgemeinbildend;49;1,4;1,6;1,3;1,3;1,5;1,8;2,1;1,6;1,7;2,3;1,0;2,0;2,1;3,0;2,8;2,9
+n;Förderschwerp. - Geistige Entwicklung;allgemeinbildend;49;41;40;41;42;43;43;43;42;42;43;42;42;42;30;31;31
+MEDIAN;Förderschwerp. - Lernen;allgemeinbildend;16;1,2;1,6;1,3;1,4;1,5;1,6;1,6;2,2;3,0;2,3;0,6;2,7;2,1;2,8;1,8;1,7
+REFERENZ;Förderschwerp. - Lernen;allgemeinbildend;16;1,4;1,6;1,3;1,3;1,5;1,8;2,1;1,6;1,7;2,3;1,0;2,0;2,1;3,4;2,7;2,8
+n;Förderschwerp. - Lernen;allgemeinbildend;16;14;14;14;15;15;15;15;15;16;15;15;13;13;13;13;13
+MEDIAN;Berufsschule mit sonderpäd. Aufgaben;beruflich;12;1,1;1,2;0,8;0,9;1,0;1,2;1,5;1,2;1,4;1,4;0,4;1,1;1,6;1,9;1,8;1,5
+REFERENZ;Berufsschule mit sonderpäd. Aufgaben;beruflich;12;1,4;1,6;1,3;1,3;1,5;1,8;2,1;1,6;1,7;2,3;1,0;2,0;2,1;3,4;2,7;2,8
+n;Berufsschule mit sonderpäd. Aufgaben;beruflich;12;11;11;11;11;11;11;11;11;11;11;10;10;10;10;10;11
+REFERENZ;Berlin (amtlich);;;2,3;2,1;2,1;2,1;2,0;2,0;2,2;2,1;2,1;2,2;1,5;2,6;3,1;3,3;3,0;3,0
