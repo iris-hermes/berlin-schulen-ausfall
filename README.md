@@ -79,7 +79,8 @@ sieht in Mailprogrammen wie ein Fehler aus.
 
 Weitere Funktionen im Chart-Fuß:
 
-- **Bild (PNG)** – 2× Auflösung, mit Titel, Legende und Quellenzeile
+- **Bild (PNG)** – 2× Auflösung, mit Titel, Untertitel, Legende und Quellenzeile;
+  immer im hellen Schema, unabhängig vom Systemmodus
 - **Bild (SVG)** – vektoriell, zum Weiterbearbeiten
 - **Daten (CSV)** – die aktuell sichtbaren Schulen, Semikolon + Dezimalkomma
   (deutsches Excel), inklusive Median-, Mittelwert- und n-Zeile

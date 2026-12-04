@@ -170,11 +170,6 @@
       xanchor: 'right', yanchor: 'top', showarrow: false,
       text: quelleText(),
       font: { size: 10, color: P.ann }
-    }, {
-      xref: 'paper', yref: 'paper', x: 0, y: -0.105,
-      xanchor: 'left', yanchor: 'top', showarrow: false,
-      text: '',
-      font: { size: 10, color: P.ann }
     }],
     xaxis: {
       showgrid: false, zeroline: false,
@@ -273,8 +268,7 @@
       'yaxis.gridcolor': P.grid,
       'yaxis.zerolinecolor': P.zero,
       'yaxis.tickfont.color': P.tick,
-      'annotations[0].font.color': P.ann,
-      'annotations[1].font.color': P.ann
+      'annotations[0].font.color': P.ann
     };
   }
 
@@ -520,32 +514,79 @@
 
   // Titel + Untertitel nur für den Bild-Export einblenden, danach wieder entfernen
   var EXPORT_TITLE = 'Unterrichtsausfall an Berliner ' + D.meta.schulart + 'n';
-  var EXPORT_SUB = YEARS[0] + ' – ' + YEARS[N - 1] + ' · ' + NC + ' Schulen';
+  var EXPORT_SUB = D.meta.metrik + ' · ' + YEARS[0] + ' bis ' + YEARS[N - 1] +
+    ' · ' + NC + ' Schulen · Quelle: Berliner Schulverzeichnis';
+  var EXPORT_NOTE = 'Datenstand ' + D.meta.stand +
+    ' · Werte in % des Unterrichtsbedarfs · n = Schulen mit Wert';
 
+  var EXPORT_TOP = 62, EXPORT_BOTTOM = 64;
+
+  function noteAnno(text, y, color) {
+    return {
+      xref: 'paper', yref: 'paper', x: 1, y: y,
+      xanchor: 'right', yanchor: 'top', showarrow: false,
+      text: text, font: { size: 10, color: color }
+    };
+  }
+
+  // Kopfblock + Fußzeile fürs Bild; die Annotationen des Live-Diagramms
+  // (Quellenzeile) werden dafür ersetzt und danach wiederhergestellt.
   function mitTitel(fn) {
     var L = THEME.light;
     var upd = themeRelayout(L);
+    // Das komplette annotations-Array wird unten gesetzt; ein zusätzlicher
+    // Zugriff auf annotations[0].font.color im selben Aufruf lehnt Plotly ab.
+    delete upd['annotations[0].font.color'];
     Plotly.restyle(gd, { 'line.color': [L.median, L.schulart, L.berlin] },
       [I_MEDIAN, I_SCHULART, I_BERLIN]);
     applyStyles(L);
+
+    // Pixel-Abstände in Papier-Einheiten umrechnen (1 = Oberkante Plotfläche)
+    var h = wrap.getBoundingClientRect().height || 340;
+    var plotH = Math.max(80, h - EXPORT_TOP - EXPORT_BOTTOM);
+
+    var kopf = [
+      noteAnno(EXPORT_NOTE, -34 / plotH, L.ann),
+      noteAnno('', -0.105, L.ann),
+      {
+        xref: 'paper', yref: 'paper', x: 0, y: 1 + (EXPORT_TOP - 8) / plotH,
+        xanchor: 'left', yanchor: 'top', showarrow: false,
+        text: '<b>' + EXPORT_TITLE + '</b>',
+        font: { size: 15, color: L.ink }
+      },
+      {
+        xref: 'paper', yref: 'paper', x: 0, y: 1 + (EXPORT_TOP - 34) / plotH,
+        xanchor: 'left', yanchor: 'top', showarrow: false,
+        text: EXPORT_SUB,
+        font: { size: 11, color: L.ann }
+      }
+    ];
+
     Plotly.relayout(gd, Object.assign(upd, {
-      'title.text': EXPORT_TITLE,
-      'title.x': 0, 'title.xanchor': 'left', 'title.y': 0.99, 'title.yanchor': 'top',
-      'title.font': { size: 15, color: L.ink },
-      'margin.t': 36,
-      'annotations[1].text': EXPORT_SUB,
+      'margin.t': EXPORT_TOP,
+      'annotations': kopf,
       'showlegend': true,
-      'legend.x': 1, 'legend.xanchor': 'right',
-      'legend.y': 1.0, 'legend.yanchor': 'bottom',
+      'legend.x': 0, 'legend.xanchor': 'left',
+      'legend.y': -12 / plotH, 'legend.yanchor': 'top',
       'legend.orientation': 'h',
       'legend.font': { size: 11, color: '#57606a' },
       'legend.bgcolor': 'rgba(255,255,255,0)'
     })).then(fn).then(function () {
       Plotly.relayout(gd, {
-        'title.text': '', 'margin.t': 8,
-        'annotations[1].text': '', 'showlegend': false
+        'margin.t': 8,
+        'annotations': [noteAnno(quelleText(), -0.105, pal().ann)],
+        'showlegend': false
       });
       applyTheme();
+    }).catch(function (err) {
+      // Layout zurücksetzen und den Fehler sichtbar machen, statt still nichts zu tun
+      Plotly.relayout(gd, {
+        'margin.t': 8,
+        'annotations': [noteAnno(quelleText(), -0.105, pal().ann)],
+        'showlegend': false
+      });
+      applyTheme();
+      window.alert('Bild-Export fehlgeschlagen: ' + (err && err.message ? err.message : err));
     });
   }
 
