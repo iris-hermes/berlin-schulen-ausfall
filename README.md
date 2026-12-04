@@ -259,11 +259,13 @@ und pushen; der Deploy-Schritt läuft trotzdem.
 
 - Alle Werte sind **Prozent des Unterrichtsbedarfs**. Die Invariante
   `Anfall = Vertretung + Ausfall` gilt **ab 2016/17** in allen Zeilen auf
-  0,1 Prozentpunkte. In den Jahren 2010/11 bis 2015/16 weichen 1.523 Zeilen ab
-  (vor allem Grund- und Förderschulen, bis zu 2,9 pp): Die Quelle rechnete
-  damals offenbar mit weiteren Kategorien. `ausfall_pct` und `vertretung_pct`
-  sind davon nicht betroffen, `anfall_pct` ist für diese Jahre mit Vorsicht zu
-  lesen.
+  0,1 Prozentpunkte. In den Jahren 2010/11 bis 2015/16 weichen 1.523 Zeilen ab,
+  vor allem Grund- und Förderschulen; die größten Abweichungen stehen bei
+  Förderschulen mit sehr kleinem Unterrichtsbedarf, wo einzelne Stunden den
+  Prozentwert verschieben (Beispiel Nils-Holgersson-Schule 2010/11: Anfall
+  46,5 %, Vertretung 0,8 %, Ausfall 0,0 % – so steht es in der Quelle, geprüft).
+  `ausfall_pct` und `vertretung_pct` sind davon nicht betroffen, `anfall_pct`
+  ist für diese Jahre mit Vorsicht zu lesen.
 - **Nicht alle Schulen haben Daten.** Die Schulliste hat 1433 Einträge
   (1095 verschiedene Schulnummern – Schulzweige stehen mehrfach in der Liste).
   Davon liefern 950 Einträge Werte; das sind **716 verschiedene Schulen** in
