@@ -6,7 +6,7 @@ Drei in sich geschlossene HTML-Seiten aus einer Datenquelle: der Verlauf des
 
 | Seite | Inhalt | Adresse |
 |---|---|---|
-| `index.html` | alle Gemeinschaftsschulen einzeln, mit amtlichem Schulart-Wert, Berlin-Wert und Median | <https://iris-hermes.github.io/berlin-schulen-ausfall/> |
+| `gemeinschaftsschulen.html` | alle Gemeinschaftsschulen einzeln, mit amtlichem Schulart-Wert, Berlin-Wert und Median | <https://iris-hermes.github.io/berlin-schulen-ausfall/gemeinschaftsschulen.html> |
 | `gymnasien.html` | dasselbe für die Gymnasien (95 Schulen) | <https://iris-hermes.github.io/berlin-schulen-ausfall/gymnasien.html> |
 | `uebersicht.html` | **keine** Einzelschulen: je Schulart ein Paar aus amtlichem Wert (durchgezogen) und Median der Schulen (gestrichelt), dazu eine Berlin-Linie | <https://iris-hermes.github.io/berlin-schulen-ausfall/uebersicht.html> |
 
@@ -21,7 +21,8 @@ scrape.py                     Daten aus dem Schulverzeichnis holen
 build.py                      CSV -> dist/*.html (self-contained), drei Ziele
 data/vertretungen-alle.csv    Rohdaten aller Schulen, eine Zeile pro Schule und Schuljahr
 data/vertretungen-alle.meta.json  Abrufzeitpunkt (schreibt scrape.py)
-dist/index.html               Gemeinschaftsschulen   (~1,2 MB, inkl. Plotly)
+dist/gemeinschaftsschulen.html Gemeinschaftsschulen   (~1,2 MB, inkl. Plotly)
+dist/index.html               Weiterleitung zur Gemeinschaftsschulseite
 dist/gymnasien.html           Gymnasien
 dist/uebersicht.html          Übersicht aller Schularten
 dist/vertretungen-*.csv       die Daten der jeweiligen Seite für den Download-Link
@@ -41,10 +42,10 @@ Keine Abhängigkeiten außer der Python-Standardbibliothek (getestet mit 3.12+).
 
 ```bash
 python3 scrape.py --all --out data/vertretungen-alle.csv   # alle 1433 Einträge
-python3 build.py --schulart Gemeinschaftsschule --out dist/index.html
+python3 build.py --schulart Gemeinschaftsschule --out dist/gemeinschaftsschulen.html
 python3 build.py --schulart Gymnasien --out dist/gymnasien.html
 python3 build.py --modus uebersicht --out dist/uebersicht.html
-open dist/index.html
+open dist/gemeinschaftsschulen.html
 ```
 
 `build.py` liest standardmäßig `data/vertretungen-alle.csv`; `--csv` zeigt auf

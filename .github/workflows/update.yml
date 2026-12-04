@@ -50,7 +50,7 @@ jobs:
       - name: Seiten bauen
         run: |
           python3 build.py --csv data/vertretungen-alle.csv \
-            --schulart Gemeinschaftsschule --metrik ausfall_pct --out dist/index.html
+            --schulart Gemeinschaftsschule --metrik ausfall_pct --out dist/gemeinschaftsschulen.html
           python3 build.py --csv data/vertretungen-alle.csv \
             --schulart Gymnasien --metrik ausfall_pct --out dist/gymnasien.html
           python3 build.py --modus uebersicht --csv data/vertretungen-alle.csv \
