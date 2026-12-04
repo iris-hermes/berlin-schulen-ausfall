@@ -453,6 +453,8 @@ def main():
     vorlage = "src/template-uebersicht.html" if args.modus == "uebersicht" else "src/template.html"
     app = "src/app-uebersicht.js" if args.modus == "uebersicht" else "src/app.js"
     html = lies_txt(vorlage)
+    # {{PALETTE}} muss vor {{APP}} eingebettet werden: app.js liest
+    # window.__PICK__ beim Start, ein spaeteres Script kaeme zu spaet.
     ersatz = {
         "{{CSS}}": lies_txt("src/style.css"),
         "{{PALETTE}}": lies_txt("src/palette.js"),
